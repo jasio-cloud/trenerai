@@ -87,6 +87,21 @@ def load(path, default=None):
         if default is None:
             raise
         return default
+    except json.JSONDecodeError as e:
+        # 30.11.2026: w state/plany/2026-11-23.json wylądował ZACOMMITOWANY konflikt
+        # gita (znaczniki <<<<<<< w środku JSON-a) i od 23.11 każdy eksport panelu
+        # padał na gołym "Expecting property name". Przez tydzień telefon pokazywał
+        # stare ciężary, a nikt nie wiedział dlaczego. Teraz błąd mówi wprost, co jest.
+        try:
+            with open(path, encoding="utf-8", errors="replace") as _f:
+                tresc = _f.read()
+        except OSError:
+            tresc = ""
+        if "<<<<<<<" in tresc or ">>>>>>>" in tresc:
+            raise ValueError(
+                "%s ma w srodku NIEROZWIAZANY KONFLIKT GITA (znaczniki <<<<<<<). "
+                "Usun jedna z wersji i zostaw poprawny JSON." % path) from e
+        raise
 
 
 def save(path, obj):
