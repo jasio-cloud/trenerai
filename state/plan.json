@@ -1,51 +1,51 @@
 {
-  "cykl": 8,
-  "od": "2026-11-23",
-  "do": "2026-11-25",
+  "cykl": 10,
+  "od": "2026-11-29",
+  "do": "2026-12-01",
   "baza": "b_bolo",
   "dni": [
     {
       "sniadanie": "q_grzanki",
-      "drugi": "d_pudding",
-      "kolacja": "q_twarog_makaron",
+      "drugi": "q_twarog_banan",
+      "kolacja": "q_twarog",
       "obiad": "b_bolo",
-      "data": "2026-11-23",
+      "data": "2026-11-29",
       "typ": 0,
       "makra": {
-        "kcal": 2435,
+        "kcal": 2325,
         "bialko": 159,
-        "tluszcz": 78,
-        "wegle": 262
+        "tluszcz": 83,
+        "wegle": 228
       }
     },
     {
-      "sniadanie": "q_omlet_marchewkowy",
+      "sniadanie": "q_tortilla_jajecznica",
       "drugi": "q_kanapki_jajko",
-      "kolacja": "q_jajka_majonez",
+      "kolacja": "d_twarog_kakao",
       "obiad": "b_bolo",
-      "data": "2026-11-24",
-      "typ": 1,
+      "data": "2026-11-30",
+      "typ": 0,
       "makra": {
-        "kcal": 2947,
-        "bialko": 184,
-        "tluszcz": 98,
-        "wegle": 310
+        "kcal": 2679,
+        "bialko": 180,
+        "tluszcz": 116,
+        "wegle": 215
       }
     },
     {
       "sniadanie": "q_gofry",
-      "drugi": "q_jogurt_orzechy",
-      "kolacja": "d_twarog_kakao",
+      "drugi": "q_kanapki_jajko",
+      "kolacja": "d_sernik",
       "obiad": "b_bolo",
-      "data": "2026-11-25",
-      "typ": 0,
+      "data": "2026-12-01",
+      "typ": 1,
       "makra": {
-        "kcal": 2258,
-        "bialko": 158,
-        "tluszcz": 87,
-        "wegle": 200
+        "kcal": 2390,
+        "bialko": 168,
+        "tluszcz": 92,
+        "wegle": 210
       }
     }
   ],
-  "wygenerowano": "2026-11-23T03:24:29+01:00"
+  "wygenerowano": "2026-11-30T19:08:25+01:00"
 }
