@@ -143,7 +143,14 @@ def zapisz_serie(cwiczenie, ciezar, powtorzenia, powt_cel=None, data=None, loguj
     if krok is None:
         krok = 5.0 if _dolna_partia(cwiczenie) else 2.5
     krok = float(krok)
-    nastepny, komentarz, nieudane = ciezar, "Zapisane.", stare.get("nieudane", 0)
+    nieudane = stare.get("nieudane", 0)
+    # 30.11.2026: licznik porazek przechodzil przez ZMIANE CIEZARU. Jasio robil
+    # 02.11 hantle 20 kg x 6/5/4 (porazka nr 1), potem 30.11 juz 17 kg x 10/9/8
+    # i system uznal to za "drugi raz ponizej zakresu", choc to inny ciezar
+    # i wyrazna poprawa - chcial zbic od razu do 15 kg. Inny ciezar = nowa proba.
+    if stare.get("ciezar") is not None and float(stare["ciezar"]) != ciezar:
+        nieudane = 0
+    nastepny, komentarz = ciezar, "Zapisane."
 
     if zakres:
         dol, gora = zakres
