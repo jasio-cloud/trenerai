@@ -2918,6 +2918,10 @@ def eksport():
         "odhaczone": dziennik.odhaczenia(d),
         "podmiany": podmiany(d),
         "ciezary": dziennik.ciezary(),
+        # Dopisane 30.11.2026: korekt NIE BYLO w eksporcie, wiec panel na
+        # telefonie liczyl ciezar sam z historii i ignorowal kazda korekte
+        # (lokiec 23.11, kolana 25.11, dom 30.11). Jasio widzial stare liczby.
+        "korekty": dziennik.korekty(),
         "ciezary_start": {k: v for k, v in CIEZARY_START.items() if not k.startswith("_")},
         "kalorie": kalorie_fazy(),
         "cel_bazowy": faza_dnia()["makra"]["kcal"],

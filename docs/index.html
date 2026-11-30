@@ -897,7 +897,17 @@ function widokTrening(){
         const st = (D.ciezary_start||{})[c.nazwa] || null;
         const mc = !!(st && st.jedn === "masa ciała");
         const jd = st && !mc ? " " + esc(st.jedn) : "";
-        const sugestia = h ? (h.nastepny ?? h.ciezar) : (st && !mc ? st.kg : null);
+        let sugestia = h ? (h.nastepny ?? h.ciezar) : (st && !mc ? st.kg : null);
+        /* Korekta narzucona z zewnatrz (bol stawu, powrot po przerwie, zmiana sprzetu)
+           wygrywa z wyliczeniem z historii, dopoki nie zapiszesz serii PO jej dacie.
+           Ta sama regula siedzi w dziennik.propozycja() - wczesniej panel jej nie mial,
+           wiec telefon pokazywal co innego niz plan w konsoli. */
+        const kor = (D.korekty || {})[c.nazwa];
+        let powodKor = null;
+        if (kor && !mc && (!h || String(kor.od) >= String(h.data || ""))) {
+          sugestia = kor.kg;
+          powodKor = kor.powod;
+        }
         const historia = mc
           ? (h ? `ostatnio ${(h.powt||[]).join(", ")} powt. — dziś spróbuj o jedno więcej`
                : "masa ciała — zapisz same powtórzenia (kg zostaw 0)")
@@ -918,7 +928,7 @@ function widokTrening(){
         ${c.serie_wstepne ? `<div class="w">rozgrzewka: ${esc(c.serie_wstepne)} — dopiero potem serie robocze</div>` : ""}
         ${c.seria_laczona ? `<div class="wariant">🔗 Seria łączona z: ${esc(c.seria_laczona)} — robisz je na zmianę, przerwa dopiero po obu.</div>` : ""}
         ${juz ? `<div class="w" style="color:var(--ok);font-weight:700">✓ Zapisane dziś: ${juz.kg} kg × ${(juz.powt || []).join(", ")}. Możesz poprawić i zapisać jeszcze raz.</div>`
-              : `<div class="w" style="color:var(--akcent)">${historia}</div>`}
+              : `<div class="w" style="color:var(--akcent)">${historia}</div>${powodKor ? `<div class="w" style="color:var(--akcent)">korekta: ${esc(powodKor)}</div>` : ""}`}
         <div class="serie-wiersz">
           <label class="serie-pole"><span>kg</span>
             <input class="pole cw-kg" type="number" step="0.5" inputmode="decimal"
