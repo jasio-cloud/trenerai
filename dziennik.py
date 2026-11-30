@@ -157,6 +157,19 @@ def zapisz_serie(cwiczenie, ciezar, powtorzenia, powt_cel=None, data=None, loguj
                 # masa ciala: nie dokladamy kilogramow, tylko przechodzimy na trudniejsza wersje
                 komentarz = ("Wszystkie serie na górnym końcu zakresu. Następnym razem weź "
                              "trudniejszą wersję ćwiczenia.")
+        elif (len(powtorzenia) >= 3
+              and sum(1 for p in powtorzenia if p < dol) == 1
+              and powtorzenia[-1] < dol):
+            # Zmierzone 30.11.2026 na 13 wpisach: w 9 ostatnia seria jest nizsza od
+            # najlepszej, ostatnio o 4 powtorzenia. Stara regula patrzyla na
+            # min(powtorzenia), wiec 8/8/8/4 przy planie 6-8 liczylo sie jako
+            # "ponizej zakresu" i drugi taki trening zbijal ciezar o 10% - mimo
+            # trzech serii na GORNYM koncu. Jedna padnieta seria koncowa nie jest
+            # sygnalem o ciezarze, tylko o zmeczeniu, wiec kary nie ma.
+            nieudane = 0
+            komentarz = ("Trzy serie w zakresie, ostatnia padla (%d) — to zmęczenie, "
+                         "nie za duży ciężar. Zostajemy przy %.1f kg."
+                         % (powtorzenia[-1], ciezar))
         elif powtorzenia and min(powtorzenia) < dol:
             nieudane += 1
             if nieudane >= 2:
