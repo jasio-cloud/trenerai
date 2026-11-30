@@ -31,9 +31,20 @@
   22.0,
   22.5
  ],
- "_do_dopytania": [
-  "czy lawka ma regulowane oparcie (wyciskanie na skosie 30 stopni)",
-  "czy hantle sa skladane z talerzami, czy stale",
-  "czy jest drazek do podciagania"
+ "lawka": {
+  "regulowane_oparcie": true,
+  "zrodlo": "Jasio, 30.11.2026"
+ },
+ "hantle": {
+  "rodzaj": "skladane z talerzami",
+  "zrodlo": "Jasio, 30.11.2026"
+ },
+ "drazek": false,
+ "wyciag": false,
+ "_czego_nie_ma": [
+  "drazek do podciagania",
+  "wyciag",
+  "asekuracja",
+  "maszyny (zadnej)"
  ]
 }
