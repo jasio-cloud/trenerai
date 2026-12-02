@@ -1,27 +1,27 @@
 {
   "stan": {
     "makaron": {
-      "ilosc": 270.0,
+      "ilosc": 430.0,
       "do": "2027-05-15"
     },
     "dzem_niskoslodzony": {
-      "ilosc": 200,
+      "ilosc": 155,
       "do": "2027-05-15"
     },
     "maslo_orzechowe": {
-      "ilosc": 6.75,
+      "ilosc": 3.25,
       "do": "2027-05-15"
     },
     "musztarda": {
-      "ilosc": 11.0,
+      "ilosc": 9.0,
       "do": "2027-05-15"
     },
     "maka": {
-      "ilosc": 550,
+      "ilosc": 505,
       "do": "2027-05-15"
     },
     "olej": {
-      "ilosc": 840.0,
+      "ilosc": 825.0,
       "do": "2027-05-15"
     },
     "orzechy": {
@@ -29,35 +29,35 @@
       "do": "2027-05-15"
     },
     "proszek_do_pieczenia": {
-      "ilosc": 10,
+      "ilosc": 8,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 15,
+      "ilosc": 14,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 35.0,
+      "ilosc": 28.0,
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 9.5,
+      "ilosc": 9.0,
       "do": "2027-05-18"
     },
     "krem_bez_cukru": {
-      "ilosc": 108,
+      "ilosc": 90,
       "do": "2027-05-21"
     },
     "kukurydza": {
-      "ilosc": 240,
+      "ilosc": 70,
       "do": "2027-05-21"
     },
     "majonez_sriracha": {
-      "ilosc": 37,
+      "ilosc": 27,
       "do": "2027-05-21"
     },
     "slodzik": {
-      "ilosc": 289.5,
+      "ilosc": 287.5,
       "do": "2027-05-21"
     },
     "cebula": {
@@ -73,24 +73,52 @@
       "do": "2027-05-21"
     },
     "tortilla": {
-      "ilosc": 2,
+      "ilosc": 1,
       "do": "2027-05-30"
     },
     "czosnek": {
-      "ilosc": 8.0,
+      "ilosc": 5.0,
       "do": "2027-06-02"
     },
     "koncentrat": {
-      "ilosc": 160.0,
+      "ilosc": 100.0,
       "do": "2027-06-02"
     },
     "miod": {
-      "ilosc": 12.0,
+      "ilosc": 10.5,
       "do": "2027-06-08"
     },
     "ketchup": {
       "ilosc": 16,
       "do": "2027-06-11"
+    },
+    "poledwica": {
+      "ilosc": 88,
+      "do": "2026-12-14"
+    },
+    "mielone_wolowe": {
+      "ilosc": 300.0,
+      "do": "2026-12-06"
+    },
+    "jaja": {
+      "ilosc": 1,
+      "do": "2026-12-14"
+    },
+    "jogurt_grecki": {
+      "ilosc": 265,
+      "do": "2026-12-14"
+    },
+    "mleko": {
+      "ilosc": 950,
+      "do": "2026-12-14"
+    },
+    "twarog": {
+      "ilosc": 285,
+      "do": "2026-12-14"
+    },
+    "chleb": {
+      "ilosc": 8,
+      "do": "2026-12-14"
     }
   },
   "log": [
@@ -291,6 +319,12 @@
       "co": "wyrzucone",
       "produkt": "jogurt_grecki",
       "ilosc": 440
+    },
+    {
+      "data": "2026-12-02",
+      "co": "cykl:2026-12-02",
+      "pozycji": 15,
+      "koszt": 110.86
     }
   ]
 }
