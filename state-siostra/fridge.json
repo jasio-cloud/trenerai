@@ -80,14 +80,6 @@
       "ilosc": 293.0,
       "do": "2027-05-24"
     },
-    "maslo": {
-      "ilosc": 193,
-      "do": "2026-12-05"
-    },
-    "chleb_tostowy": {
-      "ilosc": 18.0,
-      "do": "2026-12-05"
-    },
     "mielone_wolowe": {
       "ilosc": 100.0,
       "do": "2026-12-06"
@@ -337,6 +329,18 @@
       "co": "cykl:2026-12-05",
       "pozycji": 9,
       "koszt": 48.82
+    },
+    {
+      "data": "2026-12-06",
+      "co": "wyrzucone",
+      "produkt": "maslo",
+      "ilosc": 193
+    },
+    {
+      "data": "2026-12-06",
+      "co": "wyrzucone",
+      "produkt": "chleb_tostowy",
+      "ilosc": 18.0
     }
   ]
 }
