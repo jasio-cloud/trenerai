@@ -1,7 +1,7 @@
 {
-  "wygenerowano": "2026-12-06T03:44:12+01:00",
-  "dzis": "2026-12-06",
-  "typ_dzis": 1,
+  "wygenerowano": "2026-12-07T02:13:25+01:00",
+  "dzis": "2026-12-07",
+  "typ_dzis": 0,
   "typy": {
     "0": {
       "nazwa": "SILOWNIA",
@@ -180,90 +180,91 @@
   "bez_garnka": null,
   "agenda": [
     {
-      "czas": "07:30",
+      "czas": "06:45",
       "tytul": "Pobudka",
       "ikona": "⏰",
       "ping": false,
-      "opis": "Toaleta — za 5 minut waga."
+      "opis": "Toaleta — za 5 minut waga, wiec jeszcze nic nie pij."
     },
     {
-      "czas": "07:35",
+      "czas": "06:50",
       "tytul": "Waga",
       "ikona": "⚖️",
       "ping": false,
-      "opis": "Na czczo, po toalecie. Codziennie, nawet jak liczba sie nie podoba.",
+      "opis": "Na czczo, po toalecie, w bielieznie. Liczy sie srednia z 7 dni, nie jeden dzien.",
       "akcja": "waga"
     },
     {
-      "czas": "08:00",
+      "czas": "07:15",
       "tytul": "Sniadanie",
       "ikona": "🍳",
       "ping": false,
-      "opis": "Pierwszy posilek dnia.",
+      "opis": "Pierwszy posilek dnia, spokojnie.",
       "slot": "sniadanie",
-      "posilek": "Twaróg z bananem i miodem",
-      "posilek_id": "q_twarog_banan",
-      "porcja": 0.5,
+      "posilek": "Grzanki z serem, jajkiem i pomidorem",
+      "posilek_id": "q_grzanki",
+      "porcja": 0.7,
       "makra": {
-        "kcal": 300,
-        "bialko": 20,
-        "tluszcz": 8,
-        "wegle": 37
+        "kcal": 255,
+        "bialko": 15,
+        "tluszcz": 12,
+        "wegle": 21
       },
       "skladniki": [
         {
-          "nazwa": "Twaróg półtłusty",
-          "ile": "90 g",
-          "g": 90,
-          "kcal": 120,
-          "bialko": 16.8,
-          "tluszcz": 4.2,
-          "wegle": 3.3
+          "nazwa": "Chleb pszenny (zwykły biały)",
+          "ile": "1 kromka (35 g)",
+          "g": 35,
+          "kcal": 88,
+          "bialko": 2.8,
+          "tluszcz": 1.0,
+          "wegle": 16.4
         },
         {
-          "nazwa": "Banan",
-          "ile": "1 szt. (120 g)",
-          "g": 120,
-          "kcal": 106,
-          "bialko": 1.3,
-          "tluszcz": 0.4,
-          "wegle": 24.2
+          "nazwa": "Ser żółty w plastrach",
+          "ile": "1 plaster (20 g)",
+          "g": 20,
+          "kcal": 70,
+          "bialko": 5.1,
+          "tluszcz": 5.4,
+          "wegle": 0.1
         },
         {
-          "nazwa": "Miód",
-          "ile": "10 g",
-          "g": 10,
-          "kcal": 30,
-          "bialko": 0.0,
+          "nazwa": "Jaja",
+          "ile": "1 szt. (55 g)",
+          "g": 55,
+          "kcal": 79,
+          "bialko": 6.9,
+          "tluszcz": 5.2,
+          "wegle": 0.4
+        },
+        {
+          "nazwa": "Pomidor",
+          "ile": "60 g",
+          "g": 60,
+          "kcal": 11,
+          "bialko": 0.5,
+          "tluszcz": 0.1,
+          "wegle": 1.6
+        },
+        {
+          "nazwa": "Ketchup",
+          "ile": "8 g",
+          "g": 8,
+          "kcal": 8,
+          "bialko": 0.1,
           "tluszcz": 0.0,
-          "wegle": 8.2
-        },
-        {
-          "nazwa": "Orzechy / migdały",
-          "ile": "5 g",
-          "g": 5,
-          "kcal": 32,
-          "bialko": 1.0,
-          "tluszcz": 2.9,
-          "wegle": 0.5
-        },
-        {
-          "nazwa": "Mleko 2%",
-          "ile": "25 ml",
-          "g": 25,
-          "kcal": 12,
-          "bialko": 0.8,
-          "tluszcz": 0.5,
-          "wegle": 1.2
+          "wegle": 2.0
         }
       ],
       "jak": "przepis",
-      "czas_min": 4,
+      "czas_min": 10,
       "kroki": [
-        "Twaróg (90 g) włóż do miski, dolej mleko (25 ml) i rozgniataj widelcem ok. minuty na krem.",
-        "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
-        "Polej miodem (10 g) i posyp orzechami (5 g).",
-        "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
+        "Włącz piekarnik na 220°C z opcją grill (albo nagrzej opiekacz). Blachę wyłóż papierem do pieczenia.",
+        "Na kromki chleba (1 kromka, 35 g) połóż ser (1 plaster, 20 g), na to pomidora (60 g) pokrojonego w plastry i posól szczyptą.",
+        "Połóż kromki na blasze i piecz 6 minut na środkowej półce, aż ser się roztopi.",
+        "W tym czasie postaw patelnię z powłoką na średnim ogniu, bez tłuszczu. Wbij jajka (1 szt., 55 g) obok siebie i smaż 3–4 minuty, aż białko będzie całe białe.",
+        "Połóż jajka na grzankach i dodaj ketchup (8 g).",
         "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
       ]
     },
@@ -272,16 +273,16 @@
       "tytul": "Drugi posilek",
       "ikona": "🥪",
       "ping": false,
-      "opis": "Zjedz zanim zglodniejesz.",
+      "opis": "Zjedz zanim zglodniejesz — po poludniu latwiej o podjadanie.",
       "slot": "drugi",
-      "posilek": "Gofry proteinowe z kremem",
-      "posilek_id": "q_gofry",
-      "porcja": 0.6,
+      "posilek": "Naleśniki ze skyrem i kremem",
+      "posilek_id": "q_nalesniki",
+      "porcja": 0.5,
       "makra": {
-        "kcal": 341,
+        "kcal": 351,
         "bialko": 29,
-        "tluszcz": 12,
-        "wegle": 28
+        "tluszcz": 14,
+        "wegle": 26
       },
       "skladniki": [
         {
@@ -294,6 +295,33 @@
           "wegle": 0.4
         },
         {
+          "nazwa": "Mleko 2%",
+          "ile": "25 ml",
+          "g": 25,
+          "kcal": 12,
+          "bialko": 0.8,
+          "tluszcz": 0.5,
+          "wegle": 1.2
+        },
+        {
+          "nazwa": "Mąka pszenna",
+          "ile": "25 g",
+          "g": 25,
+          "kcal": 86,
+          "bialko": 2.5,
+          "tluszcz": 0.3,
+          "wegle": 17.8
+        },
+        {
+          "nazwa": "Słodzik w tabletkach",
+          "ile": "0 g",
+          "g": 0,
+          "kcal": 0,
+          "bialko": 0.0,
+          "tluszcz": 0.0,
+          "wegle": 0.0
+        },
+        {
           "nazwa": "Skyr naturalny (kubek 150 g)",
           "ile": "1 kubek (150 g)",
           "g": 150,
@@ -303,58 +331,32 @@
           "wegle": 5.7
         },
         {
-          "nazwa": "Mąka pszenna",
-          "ile": "30 g",
-          "g": 30,
-          "kcal": 103,
-          "bialko": 3.0,
-          "tluszcz": 0.4,
-          "wegle": 21.3
-        },
-        {
-          "nazwa": "Proszek do pieczenia",
-          "ile": "1 g",
-          "g": 1,
-          "kcal": 1,
-          "bialko": 0.0,
-          "tluszcz": 0.0,
-          "wegle": 0.1
-        },
-        {
-          "nazwa": "Słodzik w tabletkach",
-          "ile": "1 tabletka (0 g)",
-          "g": 0,
-          "kcal": 0,
-          "bialko": 0.0,
-          "tluszcz": 0.0,
-          "wegle": 0.0
-        },
-        {
           "nazwa": "Krem do smarowania bez cukru",
-          "ile": "12 g",
-          "g": 12,
-          "kcal": 62,
-          "bialko": 1.4,
-          "tluszcz": 6.0,
-          "wegle": 1.0
+          "ile": "15 g",
+          "g": 15,
+          "kcal": 78,
+          "bialko": 1.8,
+          "tluszcz": 7.5,
+          "wegle": 1.2
         }
       ],
       "jak": "przepis",
-      "czas_min": 12,
+      "czas_min": 16,
       "kroki": [
-        "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-        "Wymieszaj jajka (1 szt., 55 g), skyr (1 kubek, 150 g), mąkę (30 g), proszek do pieczenia (1 g) i słodzik (1 tabletka, 0 g) na gęste ciasto.",
-        "Nagrzej gofrownicę i piecz porcjami po ok. 4 minuty. Bez gofrownicy usmaż placki na patelni pod przykryciem.",
-        "Na wierzch krem do smarowania (12 g). Na zimno też smakują, więc idą do pojemnika.",
+        "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+        "Rozkłóć jajko (1 szt., 55 g) z mlekiem (25 ml) i 150 ml wody, dosyp mąkę (25 g) i słodzik (0 g). Ciasto ma być rzadkie jak śmietanka.",
+        "Smaż cienkie naleśniki na mocno rozgrzanej patelni, po ok. minucie z każdej strony. Wyjdą 3-4 sztuki.",
+        "Skyr (1 kubek, 150 g) rozsmaruj po naleśniku, zwiń w rulon.",
+        "Na wierzch krem do smarowania (15 g).",
         "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
       ]
     },
     {
-      "czas": "15:00",
-      "tytul": "Obiad",
+      "czas": "15:30",
+      "tytul": "Posilek przed silownia",
       "ikona": "🍽️",
       "ping": false,
-      "opis": "Najwiekszy posilek dnia wolnego.",
+      "opis": "Lzejszy, z weglami — ma dac energie, nie ciazyc.",
       "slot": "obiad",
       "posilek": "Makaron z wołowiną i pieczarkami w sosie",
       "posilek_id": "b_pieczarkowy",
@@ -439,145 +441,122 @@
           "wegle": 0.0
         }
       ],
-      "jak": "gotowanie",
-      "czas_min": 35,
+      "jak": "odgrzewanie",
+      "czas_min": 4,
       "kroki": [
-        "To przepis na cały garnek — 3 porcje, obiady na 3 dni. Ilości w krokach są na cały garnek.",
-        "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
-        "Pieczarki (280 g) opłucz pod zimną wodą, odetnij końcówki nóżek i pokrój w plasterki. Obierz cebulę (140 g) i pokrój w kostkę. Obierz czosnek (10 g) i posiekaj.",
-        "Dużą patelnię postaw na dużym ogniu na 2 minuty, bez tłuszczu. Wrzuć pieczarki i smaż 6 minut, mieszając co minutę: najpierw puszczą wodę, potem woda odparuje i zaczną się rumienić. Jeszcze ich nie sól.",
-        "Zmniejsz ogień na średni, wlej olej (10 ml, ok. 2 łyżeczki), dodaj cebulę i smaż 4 minuty.",
-        "Dodaj mięso (350 g). Rozbijaj je łopatką i smaż 8 minut, aż nie będzie różowe.",
-        "Dodaj czosnek, 1 płaską łyżeczkę soli, pół łyżeczki pieprzu, śmietanę (105 ml) i 100 ml wody. Gotuj 5 minut na małym ogniu. Wsyp starty ser (28 g) i mieszaj, aż się rozpuści.",
-        "W tym czasie w dużym garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli, wsyp makaron (170 g) i gotuj tyle minut, ile podaje opakowanie. Odcedź na durszlaku i wróć makaron do tego samego garnka.",
-        "Przełóż sos z patelni do garnka z makaronem i dokładnie wymieszaj.",
-        "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
-        "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu."
+        "Wyjmij jeden pojemnik z lodówki — to cała porcja na dziś, odważona w dniu gotowania.",
+        "Odgrzej: mikrofala 2,5 min, dolej łyżkę wody.",
+        "Przechowywanie: lodówka, 3 dni."
       ]
     },
     {
-      "czas": "17:30",
-      "tytul": "Spacer",
-      "ikona": "🚶",
+      "czas": "17:00",
+      "tytul": "SILOWNIA",
+      "ikona": "🏋️",
       "ping": false,
-      "opis": "30-45 minut. Cel 9000 krokow — to robi wiecej niz cardio na maszynie."
+      "opis": "Rozgrzewka 5 minut, potem plan z panelu. Zapisuj ciezary.",
+      "akcja": "trening_glowny"
     },
     {
-      "czas": "19:00",
+      "czas": "18:30",
+      "tytul": "Marsz na biezni",
+      "ikona": "🚶",
+      "ping": false,
+      "opis": "20 minut spokojnego marszu po treningu — spalone kalorie bez zmeczenia."
+    },
+    {
+      "czas": "19:15",
       "tytul": "Kolacja",
       "ikona": "🌙",
       "ping": false,
-      "opis": "Ostatni posilek, z bialkiem.",
+      "opis": "Najwiekszy posilek dnia, po treningu. Duzo bialka.",
       "slot": "kolacja",
-      "posilek": "Deser: sernik na zimno w kubku (bez pieczenia)",
-      "posilek_id": "d_sernik",
-      "porcja": 0.7,
+      "posilek": "Twaróg z makaronem i masłem orzechowym",
+      "posilek_id": "q_twarog_makaron",
+      "porcja": 0.6,
       "makra": {
-        "kcal": 442,
-        "bialko": 45,
-        "tluszcz": 11,
-        "wegle": 39
+        "kcal": 484,
+        "bialko": 28,
+        "tluszcz": 13,
+        "wegle": 62
       },
       "skladniki": [
         {
           "nazwa": "Twaróg półtłusty",
-          "ile": "140 g",
-          "g": 140,
-          "kcal": 186,
-          "bialko": 26.2,
-          "tluszcz": 6.6,
-          "wegle": 5.2
+          "ile": "90 g",
+          "g": 90,
+          "kcal": 120,
+          "bialko": 16.8,
+          "tluszcz": 4.2,
+          "wegle": 3.3
         },
         {
-          "nazwa": "Skyr naturalny (kubek 150 g)",
-          "ile": "1 kubek (150 g)",
-          "g": 150,
-          "kcal": 96,
-          "bialko": 17.2,
-          "tluszcz": 0.3,
-          "wegle": 5.7
+          "nazwa": "Makaron (świderki/penne)",
+          "ile": "45 g",
+          "g": 45,
+          "kcal": 160,
+          "bialko": 5.4,
+          "tluszcz": 0.7,
+          "wegle": 32.4
         },
         {
-          "nazwa": "Miód",
-          "ile": "10 g",
-          "g": 10,
-          "kcal": 30,
-          "bialko": 0.0,
-          "tluszcz": 0.0,
-          "wegle": 8.2
+          "nazwa": "Masło orzechowe 100%",
+          "ile": "1 łyżka (16 g)",
+          "g": 16,
+          "kcal": 99,
+          "bialko": 4.2,
+          "tluszcz": 8.2,
+          "wegle": 1.8
         },
         {
-          "nazwa": "Jabłko",
-          "ile": "1 szt. (170 g)",
-          "g": 170,
-          "kcal": 85,
-          "bialko": 0.5,
-          "tluszcz": 0.3,
-          "wegle": 19.4
-        },
-        {
-          "nazwa": "Orzechy / migdały",
-          "ile": "7 g",
-          "g": 7,
-          "kcal": 45,
+          "nazwa": "Banan",
+          "ile": "1 szt. (120 g)",
+          "g": 120,
+          "kcal": 106,
           "bialko": 1.3,
-          "tluszcz": 4.0,
-          "wegle": 0.7
+          "tluszcz": 0.4,
+          "wegle": 24.2
         }
       ],
       "jak": "przepis",
-      "czas_min": 6,
+      "czas_min": 14,
       "kroki": [
-        "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-        "Twaróg (140 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-        "Dodaj miód (10 g) i wymieszaj.",
-        "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-        "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (7 g).",
-        "Wstaw na co najmniej godzinę do lodówki.",
+        "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+        "Ugotuj makaron (45 g), odcedź, przestudź.",
+        "Twaróg (90 g) rozgnieć widelcem z odrobiną wody, aż będzie kremowy.",
+        "Połącz z makaronem, dodaj masło orzechowe (1 łyżka, 16 g) i banana (1 szt., 120 g) w plastrach.",
         "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
       ]
     },
     {
-      "czas": "19:45",
+      "czas": "20:00",
       "tytul": "KUCHNIA — 20 minut",
       "ikona": "🍳",
       "ping": false,
-      "opis": "Przygotujesz: garnek: Makaron z wołowiną i pieczarkami w sosie, Twaróg z bananem i miodem, Gofry proteinowe z kremem, Deser: sernik na zimno w kubku (bez pieczenia). Potem do jutra tylko sięgasz do lodówki.",
+      "opis": "Przygotujesz: Grzanki z serem, jajkiem i pomidorem, Naleśniki ze skyrem i kremem, Twaróg z makaronem i masłem orzechowym. Potem do jutra tylko sięgasz do lodówki.",
       "akcja": "kuchnia",
       "kroki": [
-        "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), cebula 140 g, czosnek 10 g, jabłko 1 szt. (170 g), jaja 1 szt. (55 g), krem do smarowania bez cukru 12 g, mąka pszenna 30 g, makaron 170 g, wołowina świeżo mielona 350 g, miód 1 łyżka (20 g), mleko 2% 25 ml, olej rzepakowy 10 ml, orzechy / migdały 12 g, pieczarki 280 g, proszek do pieczenia 1 g, ser żółty starty 28 g, skyr naturalny 2 kubki (300 g), słodzik w tabletkach 1 tabletka (0 g), śmietana 18% 105 ml, twaróg półtłusty 230 g.",
-        "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:00 — kolacja.",
-        "▸ Garnek: Makaron z wołowiną i pieczarkami w sosie — zaczynasz od niego, bo najdłużej się gotuje.",
-        "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
-        "Pieczarki (280 g) opłucz pod zimną wodą, odetnij końcówki nóżek i pokrój w plasterki. Obierz cebulę (140 g) i pokrój w kostkę. Obierz czosnek (10 g) i posiekaj.",
-        "Dużą patelnię postaw na dużym ogniu na 2 minuty, bez tłuszczu. Wrzuć pieczarki i smaż 6 minut, mieszając co minutę: najpierw puszczą wodę, potem woda odparuje i zaczną się rumienić. Jeszcze ich nie sól.",
-        "Zmniejsz ogień na średni, wlej olej (10 ml, ok. 2 łyżeczki), dodaj cebulę i smaż 4 minuty.",
-        "Dodaj mięso (350 g). Rozbijaj je łopatką i smaż 8 minut, aż nie będzie różowe.",
-        "Dodaj czosnek, 1 płaską łyżeczkę soli, pół łyżeczki pieprzu, śmietanę (105 ml) i 100 ml wody. Gotuj 5 minut na małym ogniu. Wsyp starty ser (28 g) i mieszaj, aż się rozpuści.",
-        "W tym czasie w dużym garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli, wsyp makaron (170 g) i gotuj tyle minut, ile podaje opakowanie. Odcedź na durszlaku i wróć makaron do tego samego garnka.",
-        "Przełóż sos z patelni do garnka z makaronem i dokładnie wymieszaj.",
-        "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
-        "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu.",
-        "▸ Kiedy garnek się gotuje, robisz resztę — od najczystszych produktów do tych, po których myjesz nóż i deskę:",
-        "▸ Deser: sernik na zimno w kubku (bez pieczenia)",
-        "Twaróg (140 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-        "Dodaj miód (10 g) i wymieszaj.",
-        "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-        "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (7 g).",
-        "Wstaw na co najmniej godzinę do lodówki.",
-        "Przełóż do pojemnika „dziś 19:00 — kolacja”.",
-        "▸ Gofry proteinowe z kremem",
-        "Wymieszaj jajka (1 szt., 55 g), skyr (1 kubek, 150 g), mąkę (30 g), proszek do pieczenia (1 g) i słodzik (1 tabletka, 0 g) na gęste ciasto.",
-        "Nagrzej gofrownicę i piecz porcjami po ok. 4 minuty. Bez gofrownicy usmaż placki na patelni pod przykryciem.",
-        "Na wierzch krem do smarowania (12 g). Na zimno też smakują, więc idą do pojemnika.",
+        "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), chleb pszenny 1 kromka (35 g), jaja 2 szt. (110 g), ketchup 8 g, krem do smarowania bez cukru 15 g, mąka pszenna 25 g, makaron 45 g, masło orzechowe 100% 1 łyżka (16 g), mleko 2% 25 ml, pomidor 60 g, przyprawy 1 porcja (2 g), ser żółty w plastrach 1 plaster (20 g), skyr naturalny 1 kubek (150 g), słodzik w tabletkach 0 g, twaróg półtłusty 90 g.",
+        "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:15 — kolacja.",
+        "Włącz piekarnik na 200°C, grzanie góra-dół — nagrzewa się ok. 10 minut, w tym czasie robisz resztę.",
+        "▸ Twaróg z makaronem i masłem orzechowym",
+        "Ugotuj makaron (45 g), odcedź, przestudź.",
+        "Twaróg (90 g) rozgnieć widelcem z odrobiną wody, aż będzie kremowy.",
+        "Połącz z makaronem, dodaj masło orzechowe (1 łyżka, 16 g) i banana (1 szt., 120 g) w plastrach.",
+        "Przełóż do pojemnika „dziś 19:15 — kolacja”.",
+        "▸ Naleśniki ze skyrem i kremem",
+        "Rozkłóć jajko (1 szt., 55 g) z mlekiem (25 ml) i 150 ml wody, dosyp mąkę (25 g) i słodzik (0 g). Ciasto ma być rzadkie jak śmietanka.",
+        "Smaż cienkie naleśniki na mocno rozgrzanej patelni, po ok. minucie z każdej strony. Wyjdą 3-4 sztuki.",
+        "Skyr (1 kubek, 150 g) rozsmaruj po naleśniku, zwiń w rulon.",
+        "Na wierzch krem do smarowania (15 g).",
         "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
-        "▸ Twaróg z bananem i miodem",
-        "Twaróg (90 g) włóż do miski, dolej mleko (25 ml) i rozgniataj widelcem ok. minuty na krem.",
-        "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
-        "Polej miodem (10 g) i posyp orzechami (5 g).",
-        "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
+        "▸ Grzanki z serem, jajkiem i pomidorem",
+        "Blachę wyłóż papierem do pieczenia.",
+        "Na kromki chleba (1 kromka, 35 g) połóż ser (1 plaster, 20 g), na to pomidora (60 g) pokrojonego w plastry i posól szczyptą.",
+        "Połóż kromki na blasze i piecz 6 minut na środkowej półce, aż ser się roztopi.",
+        "W tym czasie postaw patelnię z powłoką na średnim ogniu, bez tłuszczu. Wbij jajka (1 szt., 55 g) obok siebie i smaż 3–4 minuty, aż białko będzie całe białe.",
+        "Połóż jajka na grzankach i dodaj ketchup (8 g).",
         "To zjadasz od razu, na koniec bloku.",
-        "▸ Wróć do garnka: Makaron z wołowiną i pieczarkami w sosie",
         "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
       ],
       "jak": "kuchnia",
@@ -588,14 +567,14 @@
       "tytul": "Telefon w dol",
       "ikona": "📵",
       "ping": false,
-      "opis": "Ekran w dol."
+      "opis": "Ekran w dol. Sen to polowa efektu redukcji."
     },
     {
       "czas": "23:00",
       "tytul": "Sen",
       "ikona": "😴",
       "ping": false,
-      "opis": "Siedem-osiem godzin."
+      "opis": "Siedem-osiem godzin. Przy krotszym snie glod nastepnego dnia jest wyrazny."
     }
   ],
   "zakupy": {
@@ -961,10 +940,6 @@
       "ilosc": 293.0,
       "do": "2027-05-24"
     },
-    "mielone_wolowe": {
-      "ilosc": 100.0,
-      "do": "2026-12-06"
-    },
     "jaja": {
       "ilosc": 3,
       "do": "2026-12-14"
@@ -993,29 +968,87 @@
       "ilosc": 0.2,
       "do": "2027-06-20"
     },
-    "pieczarki": {
-      "ilosc": 240.0,
-      "do": "2026-12-06"
-    },
-    "pomidor": {
-      "ilosc": 0.5,
-      "do": "2026-12-06"
-    },
     "chleb": {
       "ilosc": 8,
       "do": "2026-12-14"
     }
   },
   "trening": {
-    "rodzaj": "wolne",
+    "rodzaj": "glowny",
     "trening": {
-      "nazwa": "Dzien bez silowni",
-      "zasada": "Ruch, ktory nie meczy: marsz, rower, basen.",
-      "mikro": [
-        "Spacer 30-45 minut (cel 9000 krokow)",
-        "5 minut rozciagania bioder i plecow",
-        "Dwa litry wody"
-      ]
+      "id": "fbw_a",
+      "nazwa": "Poniedzialek — cale cialo A (posladki i gora)",
+      "czas_min": 50,
+      "blok": "Blok 2 — Fundament",
+      "blok_opis": "Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar.",
+      "zapas": "2 powtorzenia w zapasie",
+      "rozgrzewka": [
+        "5 minut marszu na biezni albo orbitreku — ma ci sie zrobic cieplo, nie masz sie zmeczyc.",
+        "Krazenia bioder, ramion i 10 przysiadow bez ciezaru.",
+        "Dwa pierwsze cwiczenia treningu: seria 30% ciezaru na 8-12 powtorzen, potem 50% na 8, potem 75% na 2-3.",
+        "Pozostale cwiczenia: jedna seria 50% ciezaru na 5-6 powtorzen i od razu seria robocza."
+      ],
+      "cwiczenia": [
+        {
+          "nazwa": "Hip thrust ze sztanga",
+          "serie": 3,
+          "powt": "8-12",
+          "przerwa": "2-3 min",
+          "wskazowka": "Plecy oparte o lawke tuz pod lopatkami, stopy na szerokosc bioder. Wypychasz biodra do gory, na gorze mocno sciskasz posladki i zatrzymujesz na sekunde. Zebra w dol, nie wyginaj pleców.",
+          "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
+        },
+        {
+          "nazwa": "Wypychanie nogami na suwnicy",
+          "serie": 3,
+          "powt": "10-12",
+          "przerwa": "2-3 min",
+          "wskazowka": "Stopy na srodku platformy na szerokosc bioder. Schodzisz, az kolana sa pod katem prostym, plecy caly czas przylegaja do oparcia. Nie prostujesz kolan do konca na gorze.",
+          "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
+        },
+        {
+          "nazwa": "Sciaganie drazka wyciagu gornego",
+          "serie": 3,
+          "powt": "10-12",
+          "przerwa": "2 min",
+          "wskazowka": "Chwyt troche szerszy niz barki. Ciagniesz drazek do gornej czesci klatki, lokcie w dol, lopatki schodza do tylu i w dol. Nie odchylaj sie mocno do tylu.",
+          "serie_wstepne": "50% × 5-6"
+        },
+        {
+          "nazwa": "Wyciskanie hantli na lawce skosnej",
+          "serie": 3,
+          "powt": "10-12",
+          "przerwa": "2 min",
+          "wskazowka": "Lawka pod katem 30 stopni, hantle schodza do poziomu klatki, lokcie ok. 45 stopni od tulowia.",
+          "serie_wstepne": "50% × 5-6"
+        },
+        {
+          "nazwa": "Wznosy bokiem hantlami",
+          "serie": 3,
+          "powt": "12-15",
+          "przerwa": "1,5 min",
+          "wskazowka": "Lekkie hantle, unosisz na boki do wysokosci barkow, lokcie lekko ugiete. Bez bujania tulowiem.",
+          "serie_wstepne": "50% × 5-6",
+          "seria_laczona": "Prostowanie ramion na wyciagu"
+        },
+        {
+          "nazwa": "Prostowanie ramion na wyciagu",
+          "serie": 3,
+          "powt": "12-15",
+          "przerwa": "1,5 min",
+          "wskazowka": "Lokcie przy tulowiu, ruszaja tylko przedramiona. Na dole przez sekunde napinasz triceps.",
+          "serie_wstepne": "50% × 5-6",
+          "seria_laczona": "Wznosy bokiem hantlami"
+        },
+        {
+          "nazwa": "Plank",
+          "serie": 3,
+          "powt": "30-45 s",
+          "przerwa": "1 min",
+          "wskazowka": "Lokcie pod barkami, posladki napiete, biodra w linii z plecami. Jak biodra opadaja — koniec serii.",
+          "serie_wstepne": "50% × 5-6"
+        }
+      ],
+      "finisz": "Każda seria kończy się z zapasem: 2 powtorzenia w zapasie. Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar."
     }
   },
   "nawyki": [
@@ -3686,8 +3719,8 @@
     "final": "2027-06-26",
     "final_nazwa": "Poczatek wakacji",
     "tydzien": 6,
-    "dzien": 41,
-    "dni_do_finalu": 202,
+    "dzien": 42,
+    "dni_do_finalu": 201,
     "faza": {
       "id": "F1",
       "nazwa": "Redukcja",
@@ -3739,7 +3772,7 @@
       }
     ]
   },
-  "slowo": "Dziś deficyt, jutro deficyt, za miesiąc zarys brzucha.",
+  "slowo": "Nie musisz dziś wygrać roku. Wygraj godzinę.",
   "analiza": {
     "pomiary": [],
     "sila": {
@@ -3880,7 +3913,7 @@
       "id": "pierwszy_trening",
       "nazwa": "Pierwszy trening",
       "opis": "Zapisany pierwszy trening. Najtrudniejszy za tobą.",
-      "zdobyta": "2026-12-06"
+      "zdobyta": "2026-12-07"
     },
     {
       "id": "treningi_10",
@@ -3958,13 +3991,13 @@
       "id": "wioslo_40",
       "nazwa": "Wiosłowanie 40 kg",
       "opis": "Plecy zaczynają robić szerokość.",
-      "zdobyta": "2026-12-06"
+      "zdobyta": "2026-12-07"
     },
     {
       "id": "wioslo_50",
       "nazwa": "Wiosłowanie 50 kg",
       "opis": "Poziom, którego nie ma większość ludzi na siłowni.",
-      "zdobyta": "2026-12-06"
+      "zdobyta": "2026-12-07"
     },
     {
       "id": "pompki_20",
@@ -3994,7 +4027,7 @@
       "id": "dzien_30",
       "nazwa": "Miesiąc w planie",
       "opis": "30 dni od startu.",
-      "zdobyta": "2026-12-06"
+      "zdobyta": "2026-12-07"
     },
     {
       "id": "dzien_100",
@@ -4012,490 +4045,8 @@
   "minimum": false,
   "dni": [
     {
-      "data": "2026-11-29",
-      "przesuniecie": -7,
-      "typ": 1,
-      "zrodlo": "zapis",
-      "nazwa_typu": "WOLNE",
-      "emoji": "🚶",
-      "opis_typu": "Bez silowni. Spacer 30-45 minut i spokojny dzien.",
-      "agenda": [
-        {
-          "czas": "07:30",
-          "tytul": "Pobudka",
-          "ikona": "⏰",
-          "ping": false,
-          "opis": "Toaleta — za 5 minut waga."
-        },
-        {
-          "czas": "07:35",
-          "tytul": "Waga",
-          "ikona": "⚖️",
-          "ping": false,
-          "opis": "Na czczo, po toalecie. Codziennie, nawet jak liczba sie nie podoba.",
-          "akcja": "waga"
-        },
-        {
-          "czas": "08:00",
-          "tytul": "Sniadanie",
-          "ikona": "🍳",
-          "ping": false,
-          "opis": "Pierwszy posilek dnia.",
-          "slot": "sniadanie",
-          "posilek": "Omlet na słodko z jabłkiem i kremem",
-          "posilek_id": "q_omlet_jablko",
-          "porcja": 0.5,
-          "makra": {
-            "kcal": 427,
-            "bialko": 29,
-            "tluszcz": 14,
-            "wegle": 45
-          },
-          "skladniki": [
-            {
-              "nazwa": "Skyr naturalny (kubek 150 g)",
-              "ile": "1 kubek (150 g)",
-              "g": 150,
-              "kcal": 96,
-              "bialko": 17.2,
-              "tluszcz": 0.3,
-              "wegle": 5.7
-            },
-            {
-              "nazwa": "Jaja",
-              "ile": "1 szt. (55 g)",
-              "g": 55,
-              "kcal": 79,
-              "bialko": 6.9,
-              "tluszcz": 5.2,
-              "wegle": 0.4
-            },
-            {
-              "nazwa": "Jabłko",
-              "ile": "1 szt. (170 g)",
-              "g": 170,
-              "kcal": 85,
-              "bialko": 0.5,
-              "tluszcz": 0.3,
-              "wegle": 19.4
-            },
-            {
-              "nazwa": "Mąka pszenna",
-              "ile": "25 g",
-              "g": 25,
-              "kcal": 86,
-              "bialko": 2.5,
-              "tluszcz": 0.3,
-              "wegle": 17.8
-            },
-            {
-              "nazwa": "Proszek do pieczenia",
-              "ile": "1 g",
-              "g": 1,
-              "kcal": 1,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 0.1
-            },
-            {
-              "nazwa": "Krem do smarowania bez cukru",
-              "ile": "15 g",
-              "g": 15,
-              "kcal": 78,
-              "bialko": 1.8,
-              "tluszcz": 7.5,
-              "wegle": 1.2
-            },
-            {
-              "nazwa": "Przyprawa do cynamonek / cynamon",
-              "ile": "1 g",
-              "g": 1,
-              "kcal": 3,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 0.5
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 14,
-          "kroki": [
-            "Jabłko (1 szt., 170 g) zetrzyj na tarce grubych oczek albo pokrój w drobną kostkę.",
-            "Wymieszaj skyr (1 kubek, 150 g), jajko (1 szt., 55 g), mąkę (25 g) i proszek (1 g) na gęste ciasto. Dorzuć jabłko i cynamon (1 g).",
-            "Wylej na patelnię z odrobiną tłuszczu, smaż pod przykryciem ok. 4 minuty, przewróć i jeszcze 2-3 minuty.",
-            "Na wierzch krem do smarowania (15 g).",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "11:30",
-          "tytul": "Drugi posilek",
-          "ikona": "🥪",
-          "ping": false,
-          "opis": "Zjedz zanim zglodniejesz.",
-          "slot": "drugi",
-          "posilek": "Box: sałatka jajeczna z kukurydzą",
-          "posilek_id": "q_jajka_kukurydza",
-          "porcja": 0.6,
-          "makra": {
-            "kcal": 339,
-            "bialko": 24,
-            "tluszcz": 14,
-            "wegle": 27
-          },
-          "skladniki": [
-            {
-              "nazwa": "Jaja",
-              "ile": "2 szt. (110 g)",
-              "g": 110,
-              "kcal": 157,
-              "bialko": 13.9,
-              "tluszcz": 10.5,
-              "wegle": 0.8
-            },
-            {
-              "nazwa": "Kukurydza konserwowa",
-              "ile": "60 g",
-              "g": 60,
-              "kcal": 49,
-              "bialko": 1.6,
-              "tluszcz": 0.8,
-              "wegle": 7.8
-            },
-            {
-              "nazwa": "Jogurt grecki 2%",
-              "ile": "50 g",
-              "g": 50,
-              "kcal": 36,
-              "bialko": 5.0,
-              "tluszcz": 1.0,
-              "wegle": 1.6
-            },
-            {
-              "nazwa": "Musztarda",
-              "ile": "8 g",
-              "g": 8,
-              "kcal": 8,
-              "bialko": 0.4,
-              "tluszcz": 0.4,
-              "wegle": 0.6
-            },
-            {
-              "nazwa": "Chleb pszenny (zwykły biały)",
-              "ile": "1 kromka (35 g)",
-              "g": 35,
-              "kcal": 88,
-              "bialko": 2.8,
-              "tluszcz": 1.0,
-              "wegle": 16.4
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 12,
-          "kroki": [
-            "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Jajka na twardo: w małym garnku zagotuj tyle wody, żeby przykryła jajka (2 szt., 110 g). Łyżką ostrożnie włóż jajka do wrzątku i gotuj 9 minut na średnim ogniu. Odlej wrzątek, zalej zimną wodą na 3 minuty i obierz ze skorupki.",
-            "Jajka pokrój w kostkę ok. 1 cm. Kukurydzę (60 g) odsącz z zalewy na sitku.",
-            "W misce wymieszaj jajka, kukurydzę, jogurt (50 g) i musztardę (8 g). Dopraw szczyptą soli, pieprzu i słodkiej papryki.",
-            "Przełóż do pojemnika, chleb (1 kromka, 35 g) zapakuj osobno. W lodówce wytrzyma 2 dni.",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "15:00",
-          "tytul": "Obiad",
-          "ikona": "🍽️",
-          "ping": false,
-          "opis": "Najwiekszy posilek dnia wolnego.",
-          "slot": "obiad",
-          "posilek": "Makaron bolognese na wołowinie",
-          "posilek_id": "b_bolo",
-          "porcja": 1.0,
-          "makra": {
-            "kcal": 567,
-            "bialko": 32,
-            "tluszcz": 22,
-            "wegle": 56
-          },
-          "skladniki": [
-            {
-              "nazwa": "Wołowina świeżo mielona (z lady)",
-              "ile": "115 g",
-              "g": 117,
-              "kcal": 251,
-              "bialko": 21.7,
-              "tluszcz": 17.5,
-              "wegle": 0.0
-            },
-            {
-              "nazwa": "Makaron (świderki/penne)",
-              "ile": "55 g",
-              "g": 56,
-              "kcal": 199,
-              "bialko": 6.7,
-              "tluszcz": 0.8,
-              "wegle": 40.3
-            },
-            {
-              "nazwa": "Passata pomidorowa",
-              "ile": "115 g",
-              "g": 117,
-              "kcal": 36,
-              "bialko": 1.6,
-              "tluszcz": 0.2,
-              "wegle": 6.5
-            },
-            {
-              "nazwa": "Koncentrat pomidorowy",
-              "ile": "14 g",
-              "g": 14,
-              "kcal": 13,
-              "bialko": 0.6,
-              "tluszcz": 0.1,
-              "wegle": 2.4
-            },
-            {
-              "nazwa": "Cebula",
-              "ile": "47 g",
-              "g": 47,
-              "kcal": 19,
-              "bialko": 0.5,
-              "tluszcz": 0.0,
-              "wegle": 3.5
-            },
-            {
-              "nazwa": "Marchew",
-              "ile": "37 g",
-              "g": 37,
-              "kcal": 15,
-              "bialko": 0.3,
-              "tluszcz": 0.1,
-              "wegle": 2.6
-            },
-            {
-              "nazwa": "Czosnek",
-              "ile": "4 g",
-              "g": 4,
-              "kcal": 5,
-              "bialko": 0.2,
-              "tluszcz": 0.0,
-              "wegle": 1.1
-            },
-            {
-              "nazwa": "Olej rzepakowy",
-              "ile": "4 ml",
-              "g": 4,
-              "kcal": 29,
-              "bialko": 0.0,
-              "tluszcz": 3.2,
-              "wegle": 0.0
-            }
-          ],
-          "jak": "gotowanie",
-          "czas_min": 40,
-          "kroki": [
-            "To przepis na cały garnek — 3 porcje, obiady na 3 dni. Ilości w krokach są na cały garnek.",
-            "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek, i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
-            "Przygotuj: drugi garnek na makaron, deskę, nóż, tarkę, drewnianą łopatkę i durszlak.",
-            "Obierz cebulę (140 g) i pokrój ją w drobną kostkę (ok. 0,5 cm). Obierz marchew (110 g) i zetrzyj na tarce na grubych oczkach. Obierz czosnek (10 g) i posiekaj go jak najdrobniej.",
-            "Postaw duży garnek na średnim ogniu (połowa skali kuchenki) i wlej olej (10 ml, ok. 2 łyżeczki). Odczekaj 1 minutę, aż olej się rozgrzeje.",
-            "Wrzuć cebulę i marchew. Smaż 5 minut, mieszając łopatką co minutę, aż cebula zmięknie i zrobi się szklista (nie brązowa).",
-            "Dodaj mięso (350 g). Rozbijaj je łopatką na drobne kawałki i smaż 8 minut, mieszając co 1–2 minuty, aż nigdzie nie będzie różowego koloru.",
-            "Dodaj czosnek, koncentrat pomidorowy (42 g), 1 płaską łyżeczkę soli, pół łyżeczki pieprzu i 1 łyżeczkę suszonego oregano. Mieszaj 1 minutę.",
-            "Wlej passatę (350 g) i 100 ml wody (pół szklanki). Zamieszaj, zmniejsz ogień na mały (1/3 skali), przykryj pokrywką, zostawiając szparę, i gotuj 20 minut. Co 5 minut zamieszaj, żeby nic nie przywarło do dna.",
-            "W tym czasie w drugim garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli. Gdy woda mocno bulgocze, wsyp makaron (170 g), zamieszaj i gotuj tyle minut, ile podaje opakowanie (zwykle 9–11). Mieszaj co 3 minuty.",
-            "Odcedź makaron na durszlaku i od razu przełóż go do garnka z sosem. Mieszaj, aż cały makaron będzie pokryty sosem. Wyłącz kuchenkę.",
-            "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
-            "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu."
-          ]
-        },
-        {
-          "czas": "17:30",
-          "tytul": "Spacer",
-          "ikona": "🚶",
-          "ping": false,
-          "opis": "30-45 minut. Cel 9000 krokow — to robi wiecej niz cardio na maszynie."
-        },
-        {
-          "czas": "19:00",
-          "tytul": "Kolacja",
-          "ikona": "🌙",
-          "ping": false,
-          "opis": "Ostatni posilek, z bialkiem.",
-          "slot": "kolacja",
-          "posilek": "Deser: sernik na zimno w kubku (bez pieczenia)",
-          "posilek_id": "d_sernik",
-          "porcja": 0.5,
-          "makra": {
-            "kcal": 376,
-            "bialko": 37,
-            "tluszcz": 8,
-            "wegle": 37
-          },
-          "skladniki": [
-            {
-              "nazwa": "Twaróg półtłusty",
-              "ile": "100 g",
-              "g": 100,
-              "kcal": 133,
-              "bialko": 18.7,
-              "tluszcz": 4.7,
-              "wegle": 3.7
-            },
-            {
-              "nazwa": "Skyr naturalny (kubek 150 g)",
-              "ile": "1 kubek (150 g)",
-              "g": 150,
-              "kcal": 96,
-              "bialko": 17.2,
-              "tluszcz": 0.3,
-              "wegle": 5.7
-            },
-            {
-              "nazwa": "Miód",
-              "ile": "10 g",
-              "g": 10,
-              "kcal": 30,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 8.2
-            },
-            {
-              "nazwa": "Jabłko",
-              "ile": "1 szt. (170 g)",
-              "g": 170,
-              "kcal": 85,
-              "bialko": 0.5,
-              "tluszcz": 0.3,
-              "wegle": 19.4
-            },
-            {
-              "nazwa": "Orzechy / migdały",
-              "ile": "5 g",
-              "g": 5,
-              "kcal": 32,
-              "bialko": 1.0,
-              "tluszcz": 2.9,
-              "wegle": 0.5
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 6,
-          "kroki": [
-            "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Twaróg (100 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-            "Dodaj miód (10 g) i wymieszaj.",
-            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (5 g).",
-            "Wstaw na co najmniej godzinę do lodówki.",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "19:45",
-          "tytul": "KUCHNIA — 20 minut",
-          "ikona": "🍳",
-          "ping": false,
-          "opis": "Przygotujesz: garnek: Makaron bolognese na wołowinie, Omlet na słodko z jabłkiem i kremem, Box: sałatka jajeczna z kukurydzą, Deser: sernik na zimno w kubku (bez pieczenia). Potem do jutra tylko sięgasz do lodówki.",
-          "akcja": "kuchnia",
-          "kroki": [
-            "Wyjmij wszystko na blat, zanim zaczniesz: cebula 140 g, chleb pszenny 1 kromka (35 g), przyprawa do cynamonek / cynamon 1 g, czosnek 10 g, jabłko 2 szt. (340 g), jaja 3 szt. (165 g), jogurt grecki 2% 50 g, koncentrat pomidorowy 42 g, krem do smarowania bez cukru 15 g, kukurydza konserwowa 60 g, mąka pszenna 25 g, makaron 170 g, marchew 110 g, wołowina świeżo mielona 350 g, miód 10 g, musztarda 8 g, olej rzepakowy 10 ml, orzechy / migdały 5 g, passata pomidorowa 350 g, proszek do pieczenia 1 g, przyprawy 1 porcja (2 g), skyr naturalny 2 kubki (300 g), twaróg półtłusty 100 g.",
-            "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:00 — kolacja.",
-            "▸ Garnek: Makaron bolognese na wołowinie — zaczynasz od niego, bo najdłużej się gotuje.",
-            "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek, i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
-            "Przygotuj: drugi garnek na makaron, deskę, nóż, tarkę, drewnianą łopatkę i durszlak.",
-            "Obierz cebulę (140 g) i pokrój ją w drobną kostkę (ok. 0,5 cm). Obierz marchew (110 g) i zetrzyj na tarce na grubych oczkach. Obierz czosnek (10 g) i posiekaj go jak najdrobniej.",
-            "Postaw duży garnek na średnim ogniu (połowa skali kuchenki) i wlej olej (10 ml, ok. 2 łyżeczki). Odczekaj 1 minutę, aż olej się rozgrzeje.",
-            "Wrzuć cebulę i marchew. Smaż 5 minut, mieszając łopatką co minutę, aż cebula zmięknie i zrobi się szklista (nie brązowa).",
-            "Dodaj mięso (350 g). Rozbijaj je łopatką na drobne kawałki i smaż 8 minut, mieszając co 1–2 minuty, aż nigdzie nie będzie różowego koloru.",
-            "Dodaj czosnek, koncentrat pomidorowy (42 g), 1 płaską łyżeczkę soli, pół łyżeczki pieprzu i 1 łyżeczkę suszonego oregano. Mieszaj 1 minutę.",
-            "Wlej passatę (350 g) i 100 ml wody (pół szklanki). Zamieszaj, zmniejsz ogień na mały (1/3 skali), przykryj pokrywką, zostawiając szparę, i gotuj 20 minut. Co 5 minut zamieszaj, żeby nic nie przywarło do dna.",
-            "▸ Woda — postaw ją od razu, zanim zaczniesz resztę:",
-            "Jajka na twardo dla Box: sałatka jajeczna z kukurydzą (2 szt.) — razem 2 szt.: w małym garnku zagotuj wodę, łyżką włóż jajka, gotuj 9 minut na średnim ogniu, odlej wrzątek i zalej zimną wodą. Obierzesz je przy daniach.",
-            "▸ Kiedy garnek się gotuje, robisz resztę — od najczystszych produktów do tych, po których myjesz nóż i deskę:",
-            "▸ Deser: sernik na zimno w kubku (bez pieczenia)",
-            "Twaróg (100 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-            "Dodaj miód (10 g) i wymieszaj.",
-            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (5 g).",
-            "Wstaw na co najmniej godzinę do lodówki.",
-            "Przełóż do pojemnika „dziś 19:00 — kolacja”.",
-            "▸ Box: sałatka jajeczna z kukurydzą",
-            "Weź 2 szt. ugotowanych jajek z garnka z zimną wodą.",
-            "Jajka pokrój w kostkę ok. 1 cm. Kukurydzę (60 g) odsącz z zalewy na sitku.",
-            "W misce wymieszaj jajka, kukurydzę, jogurt (50 g) i musztardę (8 g). Dopraw szczyptą soli, pieprzu i słodkiej papryki.",
-            "Przełóż do pojemnika, chleb (1 kromka, 35 g) zapakuj osobno. W lodówce wytrzyma 2 dni.",
-            "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
-            "▸ Omlet na słodko z jabłkiem i kremem",
-            "Jabłko (1 szt., 170 g) zetrzyj na tarce grubych oczek albo pokrój w drobną kostkę.",
-            "Wymieszaj skyr (1 kubek, 150 g), jajko (1 szt., 55 g), mąkę (25 g) i proszek (1 g) na gęste ciasto. Dorzuć jabłko i cynamon (1 g).",
-            "Wylej na patelnię z odrobiną tłuszczu, smaż pod przykryciem ok. 4 minuty, przewróć i jeszcze 2-3 minuty.",
-            "Na wierzch krem do smarowania (15 g).",
-            "To zjadasz od razu, na koniec bloku.",
-            "▸ Wróć do garnka: Makaron bolognese na wołowinie",
-            "W tym czasie w drugim garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli. Gdy woda mocno bulgocze, wsyp makaron (170 g), zamieszaj i gotuj tyle minut, ile podaje opakowanie (zwykle 9–11). Mieszaj co 3 minuty.",
-            "Odcedź makaron na durszlaku i od razu przełóż go do garnka z sosem. Mieszaj, aż cały makaron będzie pokryty sosem. Wyłącz kuchenkę.",
-            "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
-            "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu.",
-            "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
-          ],
-          "jak": "kuchnia",
-          "czas_min": 47
-        },
-        {
-          "czas": "22:30",
-          "tytul": "Telefon w dol",
-          "ikona": "📵",
-          "ping": false,
-          "opis": "Ekran w dol."
-        },
-        {
-          "czas": "23:00",
-          "tytul": "Sen",
-          "ikona": "😴",
-          "ping": false,
-          "opis": "Siedem-osiem godzin."
-        }
-      ],
-      "makra": {
-        "kcal": 1709,
-        "bialko": 122,
-        "tluszcz": 58,
-        "wegle": 165
-      },
-      "dobitka": 0,
-      "dodatek_w": [],
-      "poza_planem": [],
-      "lzejszy": false,
-      "cel": {
-        "kcal": 1700,
-        "bialko": 130,
-        "tluszcz": 60,
-        "wegle": 160
-      },
-      "slowo": "Małe rzeczy robione codziennie wygrywają z wielkimi rzeczami robionymi czasem.",
-      "faza": "Redukcja",
-      "tydzien": 5,
-      "nadwyzka": 0,
-      "odhaczone": {},
-      "waga": null,
-      "kroki": null,
-      "serie": [],
-      "trening": {
-        "rodzaj": "wolne",
-        "trening": {
-          "nazwa": "Dzien bez silowni",
-          "zasada": "Ruch, ktory nie meczy: marsz, rower, basen.",
-          "mikro": [
-            "Spacer 30-45 minut (cel 9000 krokow)",
-            "5 minut rozciagania bioder i plecow",
-            "Dwa litry wody"
-          ]
-        }
-      }
-    },
-    {
       "data": "2026-11-30",
-      "przesuniecie": -6,
+      "przesuniecie": -7,
       "typ": 0,
       "zrodlo": "zapis",
       "nazwa_typu": "SILOWNIA",
@@ -4990,7 +4541,7 @@
     },
     {
       "data": "2026-12-01",
-      "przesuniecie": -5,
+      "przesuniecie": -6,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -5448,7 +4999,7 @@
     },
     {
       "data": "2026-12-02",
-      "przesuniecie": -4,
+      "przesuniecie": -5,
       "typ": 0,
       "zrodlo": "zapis",
       "nazwa_typu": "SILOWNIA",
@@ -5929,7 +5480,7 @@
     },
     {
       "data": "2026-12-03",
-      "przesuniecie": -3,
+      "przesuniecie": -4,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -6338,7 +5889,7 @@
     },
     {
       "data": "2026-12-04",
-      "przesuniecie": -2,
+      "przesuniecie": -3,
       "typ": 0,
       "zrodlo": "zapis",
       "nazwa_typu": "SILOWNIA",
@@ -6849,7 +6400,7 @@
     },
     {
       "data": "2026-12-05",
-      "przesuniecie": -1,
+      "przesuniecie": -2,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -7287,9 +6838,9 @@
     },
     {
       "data": "2026-12-06",
-      "przesuniecie": 0,
+      "przesuniecie": -1,
       "typ": 1,
-      "zrodlo": "dzis",
+      "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
       "emoji": "🚶",
       "opis_typu": "Bez silowni. Spacer 30-45 minut i spokojny dzien.",
@@ -7752,9 +7303,9 @@
     },
     {
       "data": "2026-12-07",
-      "przesuniecie": 1,
+      "przesuniecie": 0,
       "typ": 0,
-      "zrodlo": "plan",
+      "zrodlo": "dzis",
       "nazwa_typu": "SILOWNIA",
       "emoji": "🏋️",
       "opis_typu": "Trening po pracy. Przed nim lzejszy posilek, po nim najwiekszy.",
@@ -8262,7 +7813,7 @@
     },
     {
       "data": "2026-12-08",
-      "przesuniecie": 2,
+      "przesuniecie": 1,
       "typ": 1,
       "zrodlo": "prognoza",
       "nazwa_typu": "WOLNE",
@@ -8729,7 +8280,7 @@
     },
     {
       "data": "2026-12-09",
-      "przesuniecie": 3,
+      "przesuniecie": 2,
       "typ": 0,
       "zrodlo": "prognoza",
       "nazwa_typu": "SILOWNIA",
@@ -9214,7 +8765,7 @@
     },
     {
       "data": "2026-12-10",
-      "przesuniecie": 4,
+      "przesuniecie": 3,
       "typ": 1,
       "zrodlo": "prognoza",
       "nazwa_typu": "WOLNE",
@@ -9656,7 +9207,7 @@
     },
     {
       "data": "2026-12-11",
-      "przesuniecie": 5,
+      "przesuniecie": 4,
       "typ": 0,
       "zrodlo": "prognoza",
       "nazwa_typu": "SILOWNIA",
@@ -10157,7 +9708,7 @@
     },
     {
       "data": "2026-12-12",
-      "przesuniecie": 6,
+      "przesuniecie": 5,
       "typ": 1,
       "zrodlo": "prognoza",
       "nazwa_typu": "WOLNE",
@@ -10573,6 +10124,431 @@
         "wegle": 160
       },
       "slowo": "Rekompozycja: tłuszcz w dół, siła w górę. Na starcie to się dzieje jednocześnie — korzystaj.",
+      "faza": "Redukcja",
+      "tydzien": 7,
+      "nadwyzka": 0,
+      "odhaczone": {},
+      "waga": null,
+      "kroki": null,
+      "serie": [],
+      "trening": {
+        "rodzaj": "wolne",
+        "trening": {
+          "nazwa": "Dzien bez silowni",
+          "zasada": "Ruch, ktory nie meczy: marsz, rower, basen.",
+          "mikro": [
+            "Spacer 30-45 minut (cel 9000 krokow)",
+            "5 minut rozciagania bioder i plecow",
+            "Dwa litry wody"
+          ]
+        }
+      }
+    },
+    {
+      "data": "2026-12-13",
+      "przesuniecie": 6,
+      "typ": 1,
+      "zrodlo": "prognoza",
+      "nazwa_typu": "WOLNE",
+      "emoji": "🚶",
+      "opis_typu": "Bez silowni. Spacer 30-45 minut i spokojny dzien.",
+      "agenda": [
+        {
+          "czas": "07:30",
+          "tytul": "Pobudka",
+          "ikona": "⏰",
+          "ping": false,
+          "opis": "Toaleta — za 5 minut waga."
+        },
+        {
+          "czas": "07:35",
+          "tytul": "Waga",
+          "ikona": "⚖️",
+          "ping": false,
+          "opis": "Na czczo, po toalecie. Codziennie, nawet jak liczba sie nie podoba.",
+          "akcja": "waga"
+        },
+        {
+          "czas": "08:00",
+          "tytul": "Sniadanie",
+          "ikona": "🍳",
+          "ping": false,
+          "opis": "Pierwszy posilek dnia.",
+          "slot": "sniadanie",
+          "posilek": "Shake białkowy z bananem",
+          "posilek_id": "q_shake",
+          "porcja": 0.6,
+          "makra": {
+            "kcal": 276,
+            "bialko": 24,
+            "tluszcz": 8,
+            "wegle": 26
+          },
+          "skladniki": [
+            {
+              "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
+              "ile": "25 g",
+              "g": 25,
+              "kcal": 93,
+              "bialko": 20.5,
+              "tluszcz": 1.2,
+              "wegle": 0.4
+            },
+            {
+              "nazwa": "Banan",
+              "ile": "1 szt. (120 g)",
+              "g": 120,
+              "kcal": 106,
+              "bialko": 1.3,
+              "tluszcz": 0.4,
+              "wegle": 24.2
+            },
+            {
+              "nazwa": "Orzechy / migdały",
+              "ile": "12 g",
+              "g": 12,
+              "kcal": 77,
+              "bialko": 2.3,
+              "tluszcz": 6.8,
+              "wegle": 1.2
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 2,
+          "kroki": [
+            "Do shakera wsyp odżywkę (25 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
+            "Banana (1 szt., 120 g) i orzechy (12 g) weź osobno — zjadasz obok shake'a.",
+            "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "11:30",
+          "tytul": "Drugi posilek",
+          "ikona": "🥪",
+          "ping": false,
+          "opis": "Zjedz zanim zglodniejesz.",
+          "slot": "drugi",
+          "posilek": "Deser: twarożek kakaowy z masłem orzechowym",
+          "posilek_id": "d_twarog_kakao",
+          "porcja": 0.7,
+          "makra": {
+            "kcal": 296,
+            "bialko": 30,
+            "tluszcz": 12,
+            "wegle": 16
+          },
+          "skladniki": [
+            {
+              "nazwa": "Twaróg półtłusty",
+              "ile": "140 g",
+              "g": 140,
+              "kcal": 186,
+              "bialko": 26.2,
+              "tluszcz": 6.6,
+              "wegle": 5.2
+            },
+            {
+              "nazwa": "Kakao naturalne (bez cukru)",
+              "ile": "4 g",
+              "g": 4,
+              "kcal": 15,
+              "bialko": 0.9,
+              "tluszcz": 0.8,
+              "wegle": 0.5
+            },
+            {
+              "nazwa": "Miód",
+              "ile": "10 g",
+              "g": 10,
+              "kcal": 30,
+              "bialko": 0.0,
+              "tluszcz": 0.0,
+              "wegle": 8.2
+            },
+            {
+              "nazwa": "Masło orzechowe 100%",
+              "ile": "8 g",
+              "g": 8,
+              "kcal": 50,
+              "bialko": 2.1,
+              "tluszcz": 4.1,
+              "wegle": 0.9
+            },
+            {
+              "nazwa": "Mleko 2%",
+              "ile": "30 ml",
+              "g": 30,
+              "kcal": 15,
+              "bialko": 1.0,
+              "tluszcz": 0.6,
+              "wegle": 1.4
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 4,
+          "kroki": [
+            "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+            "Twaróg (140 g) włóż do miski, dolej mleko (30 ml) i rozgniataj widelcem ok. minuty na krem.",
+            "Dodaj kakao (4 g) i miód (10 g) i mieszaj, aż kolor będzie jednolity.",
+            "Na wierzch nałóż masło orzechowe (8 g).",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "15:00",
+          "tytul": "Obiad",
+          "ikona": "🍽️",
+          "ping": false,
+          "opis": "Najwiekszy posilek dnia wolnego.",
+          "slot": "obiad",
+          "posilek": "Makaron z wołowiną i pieczarkami w sosie",
+          "posilek_id": "b_pieczarkowy",
+          "porcja": 1.0,
+          "makra": {
+            "kcal": 620,
+            "bialko": 35,
+            "tluszcz": 31,
+            "wegle": 48
+          },
+          "skladniki": [
+            {
+              "nazwa": "Wołowina świeżo mielona (z lady)",
+              "ile": "115 g",
+              "g": 117,
+              "kcal": 251,
+              "bialko": 21.7,
+              "tluszcz": 17.5,
+              "wegle": 0.0
+            },
+            {
+              "nazwa": "Pieczarki",
+              "ile": "95 g",
+              "g": 93,
+              "kcal": 21,
+              "bialko": 2.9,
+              "tluszcz": 0.3,
+              "wegle": 2.1
+            },
+            {
+              "nazwa": "Śmietana 18%",
+              "ile": "35 ml",
+              "g": 35,
+              "kcal": 64,
+              "bialko": 0.9,
+              "tluszcz": 6.3,
+              "wegle": 1.2
+            },
+            {
+              "nazwa": "Makaron (świderki/penne)",
+              "ile": "55 g",
+              "g": 56,
+              "kcal": 199,
+              "bialko": 6.7,
+              "tluszcz": 0.8,
+              "wegle": 40.3
+            },
+            {
+              "nazwa": "Cebula",
+              "ile": "47 g",
+              "g": 47,
+              "kcal": 19,
+              "bialko": 0.5,
+              "tluszcz": 0.0,
+              "wegle": 3.5
+            },
+            {
+              "nazwa": "Czosnek",
+              "ile": "4 g",
+              "g": 4,
+              "kcal": 5,
+              "bialko": 0.2,
+              "tluszcz": 0.0,
+              "wegle": 1.1
+            },
+            {
+              "nazwa": "Ser żółty starty",
+              "ile": "9 g",
+              "g": 9,
+              "kcal": 33,
+              "bialko": 2.4,
+              "tluszcz": 2.5,
+              "wegle": 0.0
+            },
+            {
+              "nazwa": "Olej rzepakowy",
+              "ile": "4 ml",
+              "g": 4,
+              "kcal": 29,
+              "bialko": 0.0,
+              "tluszcz": 3.2,
+              "wegle": 0.0
+            }
+          ],
+          "jak": "gotowanie",
+          "czas_min": 35,
+          "kroki": [
+            "To przepis na cały garnek — 3 porcje, obiady na 3 dni. Ilości w krokach są na cały garnek.",
+            "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
+            "Pieczarki (280 g) opłucz pod zimną wodą, odetnij końcówki nóżek i pokrój w plasterki. Obierz cebulę (140 g) i pokrój w kostkę. Obierz czosnek (10 g) i posiekaj.",
+            "Dużą patelnię postaw na dużym ogniu na 2 minuty, bez tłuszczu. Wrzuć pieczarki i smaż 6 minut, mieszając co minutę: najpierw puszczą wodę, potem woda odparuje i zaczną się rumienić. Jeszcze ich nie sól.",
+            "Zmniejsz ogień na średni, wlej olej (10 ml, ok. 2 łyżeczki), dodaj cebulę i smaż 4 minuty.",
+            "Dodaj mięso (350 g). Rozbijaj je łopatką i smaż 8 minut, aż nie będzie różowe.",
+            "Dodaj czosnek, 1 płaską łyżeczkę soli, pół łyżeczki pieprzu, śmietanę (105 ml) i 100 ml wody. Gotuj 5 minut na małym ogniu. Wsyp starty ser (28 g) i mieszaj, aż się rozpuści.",
+            "W tym czasie w dużym garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli, wsyp makaron (170 g) i gotuj tyle minut, ile podaje opakowanie. Odcedź na durszlaku i wróć makaron do tego samego garnka.",
+            "Przełóż sos z patelni do garnka z makaronem i dokładnie wymieszaj.",
+            "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
+            "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu."
+          ]
+        },
+        {
+          "czas": "17:30",
+          "tytul": "Spacer",
+          "ikona": "🚶",
+          "ping": false,
+          "opis": "30-45 minut. Cel 9000 krokow — to robi wiecej niz cardio na maszynie."
+        },
+        {
+          "czas": "19:00",
+          "tytul": "Kolacja",
+          "ikona": "🌙",
+          "ping": false,
+          "opis": "Ostatni posilek, z bialkiem.",
+          "slot": "kolacja",
+          "posilek": "Twarożek na słodko z dżemem + pieczywo",
+          "posilek_id": "q_twarog",
+          "porcja": 1.0,
+          "makra": {
+            "kcal": 509,
+            "bialko": 44,
+            "tluszcz": 12,
+            "wegle": 55
+          },
+          "skladniki": [
+            {
+              "nazwa": "Twaróg półtłusty",
+              "ile": "200 g",
+              "g": 200,
+              "kcal": 266,
+              "bialko": 37.4,
+              "tluszcz": 9.4,
+              "wegle": 7.4
+            },
+            {
+              "nazwa": "Mleko 2%",
+              "ile": "20 ml",
+              "g": 20,
+              "kcal": 10,
+              "bialko": 0.7,
+              "tluszcz": 0.4,
+              "wegle": 1.0
+            },
+            {
+              "nazwa": "Dżem (np. malinowy, słoik 200 g)",
+              "ile": "40 g",
+              "g": 40,
+              "kcal": 58,
+              "bialko": 0.2,
+              "tluszcz": 0.2,
+              "wegle": 13.6
+            },
+            {
+              "nazwa": "Chleb pszenny (zwykły biały)",
+              "ile": "2 kromki (70 g)",
+              "g": 70,
+              "kcal": 175,
+              "bialko": 5.6,
+              "tluszcz": 2.1,
+              "wegle": 32.9
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 4,
+          "kroki": [
+            "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+            "Twaróg (200 g) włóż do miski i dolej mleko (20 ml).",
+            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
+            "Dżem (40 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
+            "Zjedz z chlebem (2 kromki, 70 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "19:45",
+          "tytul": "KUCHNIA — 20 minut",
+          "ikona": "🍳",
+          "ping": false,
+          "opis": "Przygotujesz: garnek: Makaron z wołowiną i pieczarkami w sosie, Shake białkowy z bananem, Deser: twarożek kakaowy z masłem orzechowym, Twarożek na słodko z dżemem + pieczywo. Potem do jutra tylko sięgasz do lodówki.",
+          "akcja": "kuchnia",
+          "kroki": [
+            "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), cebula 140 g, chleb pszenny 2 kromki (70 g), czosnek 10 g, dżem 40 g, kakao naturalne 4 g, makaron 170 g, masło orzechowe 100% 8 g, wołowina świeżo mielona 350 g, miód 10 g, mleko 2% 50 ml, odżywka białkowa wpc 80 25 g, olej rzepakowy 10 ml, orzechy / migdały 12 g, pieczarki 280 g, ser żółty starty 28 g, śmietana 18% 105 ml, twaróg półtłusty 340 g.",
+            "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:00 — kolacja.",
+            "▸ Garnek: Makaron z wołowiną i pieczarkami w sosie — zaczynasz od niego, bo najdłużej się gotuje.",
+            "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
+            "Pieczarki (280 g) opłucz pod zimną wodą, odetnij końcówki nóżek i pokrój w plasterki. Obierz cebulę (140 g) i pokrój w kostkę. Obierz czosnek (10 g) i posiekaj.",
+            "Dużą patelnię postaw na dużym ogniu na 2 minuty, bez tłuszczu. Wrzuć pieczarki i smaż 6 minut, mieszając co minutę: najpierw puszczą wodę, potem woda odparuje i zaczną się rumienić. Jeszcze ich nie sól.",
+            "Zmniejsz ogień na średni, wlej olej (10 ml, ok. 2 łyżeczki), dodaj cebulę i smaż 4 minuty.",
+            "Dodaj mięso (350 g). Rozbijaj je łopatką i smaż 8 minut, aż nie będzie różowe.",
+            "Dodaj czosnek, 1 płaską łyżeczkę soli, pół łyżeczki pieprzu, śmietanę (105 ml) i 100 ml wody. Gotuj 5 minut na małym ogniu. Wsyp starty ser (28 g) i mieszaj, aż się rozpuści.",
+            "W tym czasie w dużym garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli, wsyp makaron (170 g) i gotuj tyle minut, ile podaje opakowanie. Odcedź na durszlaku i wróć makaron do tego samego garnka.",
+            "Przełóż sos z patelni do garnka z makaronem i dokładnie wymieszaj.",
+            "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
+            "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu.",
+            "▸ Kiedy garnek się gotuje, robisz resztę — od najczystszych produktów do tych, po których myjesz nóż i deskę:",
+            "▸ Deser: twarożek kakaowy z masłem orzechowym",
+            "Twaróg (140 g) włóż do miski, dolej mleko (30 ml) i rozgniataj widelcem ok. minuty na krem.",
+            "Dodaj kakao (4 g) i miód (10 g) i mieszaj, aż kolor będzie jednolity.",
+            "Na wierzch nałóż masło orzechowe (8 g).",
+            "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
+            "▸ Twarożek na słodko z dżemem + pieczywo",
+            "Twaróg (200 g) włóż do miski i dolej mleko (20 ml).",
+            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
+            "Dżem (40 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
+            "Zjedz z chlebem (2 kromki, 70 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
+            "Przełóż do pojemnika „dziś 19:00 — kolacja”.",
+            "▸ Shake białkowy z bananem",
+            "Do shakera wsyp odżywkę (25 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
+            "Banana (1 szt., 120 g) i orzechy (12 g) weź osobno — zjadasz obok shake'a.",
+            "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
+            "To zjadasz od razu, na koniec bloku.",
+            "▸ Wróć do garnka: Makaron z wołowiną i pieczarkami w sosie",
+            "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
+          ],
+          "jak": "kuchnia",
+          "czas_min": 28
+        },
+        {
+          "czas": "22:30",
+          "tytul": "Telefon w dol",
+          "ikona": "📵",
+          "ping": false,
+          "opis": "Ekran w dol."
+        },
+        {
+          "czas": "23:00",
+          "tytul": "Sen",
+          "ikona": "😴",
+          "ping": false,
+          "opis": "Siedem-osiem godzin."
+        }
+      ],
+      "makra": {
+        "kcal": 1701,
+        "bialko": 133,
+        "tluszcz": 63,
+        "wegle": 145
+      },
+      "dobitka": 0,
+      "dodatek_w": [],
+      "poza_planem": [],
+      "lzejszy": false,
+      "cel": {
+        "kcal": 1700,
+        "bialko": 130,
+        "tluszcz": 60,
+        "wegle": 160
+      },
+      "slowo": "Nie ważysz się, żeby się ocenić. Ważysz się, żeby system wiedział, jak ci pomóc.",
       "faza": "Redukcja",
       "tydzien": 7,
       "nadwyzka": 0,
@@ -11189,69 +11165,69 @@
   "alternatywy": {
     "sniadanie": [
       {
-        "id": "q_jaja_szynka_grahamka",
-        "nazwa": "Jajka na twardo z szynką i grahamką",
-        "kcal": 500,
-        "bialko": 36,
-        "czas": 12,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_skyr_orzechy_xl",
-        "nazwa": "Duży skyr z bananem i masłem orzechowym",
-        "kcal": 520,
-        "bialko": 41,
-        "czas": 3,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_twarog",
-        "nazwa": "Twarożek na słodko z dżemem + pieczywo",
-        "kcal": 509,
-        "bialko": 44,
-        "czas": 4,
-        "bez_gotowania": false
-      },
-      {
         "id": "q_kanapki_jajko",
         "nazwa": "Kanapki z jajkiem na twardo i serem",
         "kcal": 497,
         "bialko": 31,
         "czas": 12,
         "bez_gotowania": false
-      }
-    ],
-    "drugi": [
+      },
       {
-        "id": "q_jaja_szynka_grahamka",
-        "nazwa": "Jajka na twardo z szynką i grahamką",
-        "kcal": 500,
-        "bialko": 36,
+        "id": "q_shakshuka",
+        "nazwa": "Jajka w sosie pomidorowym (shakshuka)",
+        "kcal": 525,
+        "bialko": 29,
         "czas": 12,
         "bez_gotowania": false
       },
       {
-        "id": "q_jajka_kukurydza",
-        "nazwa": "Box: sałatka jajeczna z kukurydzą",
-        "kcal": 480,
+        "id": "q_gofry",
+        "nazwa": "Gofry proteinowe z kremem",
+        "kcal": 511,
         "bialko": 35,
         "czas": 12,
         "bez_gotowania": false
       },
       {
-        "id": "q_kanapki_jajko",
-        "nazwa": "Kanapki z jajkiem na twardo i serem",
-        "kcal": 497,
-        "bialko": 31,
-        "czas": 12,
+        "id": "q_omlet",
+        "nazwa": "Omlet z serem i pomidorem",
+        "kcal": 530,
+        "bialko": 35,
+        "czas": 10,
         "bez_gotowania": false
-      },
+      }
+    ],
+    "drugi": [
       {
         "id": "q_skyr_orzechy_xl",
         "nazwa": "Duży skyr z bananem i masłem orzechowym",
         "kcal": 520,
         "bialko": 41,
         "czas": 3,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_twarog_banan",
+        "nazwa": "Twaróg z bananem i miodem",
+        "kcal": 495,
+        "bialko": 39,
+        "czas": 4,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_serek_box",
+        "nazwa": "Box: serek wiejski + jajka na twardo + ogórki",
+        "kcal": 533,
+        "bialko": 46,
+        "czas": 12,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_salatka_feta",
+        "nazwa": "Sałatka z fetą, jajkiem i pomidorem + pieczywo",
+        "kcal": 569,
+        "bialko": 31,
+        "czas": 7,
         "bez_gotowania": false
       }
     ],
@@ -11291,6 +11267,22 @@
     ],
     "kolacja": [
       {
+        "id": "q_serek_owoce",
+        "nazwa": "Serek wiejski z owocami i grahamką",
+        "kcal": 655,
+        "bialko": 44,
+        "czas": 4,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_serek_makaron",
+        "nazwa": "Serek wiejski z makaronem i bananem",
+        "kcal": 663,
+        "bialko": 43,
+        "czas": 14,
+        "bez_gotowania": false
+      },
+      {
         "id": "q_serek_box",
         "nazwa": "Box: serek wiejski + jajka na twardo + ogórki",
         "kcal": 533,
@@ -11303,22 +11295,6 @@
         "nazwa": "Twarożek na słodko z dżemem + pieczywo",
         "kcal": 509,
         "bialko": 44,
-        "czas": 4,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_serek_owoce",
-        "nazwa": "Serek wiejski z owocami i grahamką",
-        "kcal": 655,
-        "bialko": 44,
-        "czas": 4,
-        "bez_gotowania": false
-      },
-      {
-        "id": "d_twarog_kakao",
-        "nazwa": "Deser: twarożek kakaowy z masłem orzechowym",
-        "kcal": 476,
-        "bialko": 45,
         "czas": 4,
         "bez_gotowania": false
       }
