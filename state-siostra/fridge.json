@@ -104,17 +104,9 @@
       "ilosc": 3,
       "do": "2026-12-14"
     },
-    "mielone_wolowe": {
-      "ilosc": 100.0,
-      "do": "2026-12-12"
-    },
     "marchew": {
       "ilosc": 0.6,
       "do": "2027-06-26"
-    },
-    "grahamka": {
-      "ilosc": 3.5,
-      "do": "2026-12-12"
     },
     "passata": {
       "ilosc": 150.0,
@@ -383,6 +375,18 @@
       "co": "cykl:2026-12-11",
       "pozycji": 11,
       "koszt": 76.42
+    },
+    {
+      "data": "2026-12-13",
+      "co": "wyrzucone",
+      "produkt": "mielone_wolowe",
+      "ilosc": 100.0
+    },
+    {
+      "data": "2026-12-13",
+      "co": "wyrzucone",
+      "produkt": "grahamka",
+      "ilosc": 3.5
     }
   ]
 }
