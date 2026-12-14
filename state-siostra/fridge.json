@@ -1,11 +1,11 @@
 {
   "stan": {
     "czosnek": {
-      "ilosc": 0.6,
+      "ilosc": 8.5,
       "do": "2027-05-15"
     },
     "makaron": {
-      "ilosc": 253.0,
+      "ilosc": 85.0,
       "do": "2027-05-15"
     },
     "dzem_niskoslodzony": {
@@ -13,7 +13,7 @@
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 9.5,
+      "ilosc": 9.0,
       "do": "2027-05-15"
     },
     "ketchup": {
@@ -21,19 +21,19 @@
       "do": "2027-05-15"
     },
     "koncentrat": {
-      "ilosc": 138.0,
+      "ilosc": 96.0,
       "do": "2027-05-15"
     },
     "kukurydza": {
-      "ilosc": 50,
+      "ilosc": 375,
       "do": "2027-05-15"
     },
     "maslo_orzechowe": {
-      "ilosc": 4.5,
+      "ilosc": 3.0,
       "do": "2027-05-15"
     },
     "miod": {
-      "ilosc": 11.5,
+      "ilosc": 10.0,
       "do": "2027-05-15"
     },
     "musztarda": {
@@ -41,43 +41,43 @@
       "do": "2027-05-15"
     },
     "olej": {
-      "ilosc": 853.0,
+      "ilosc": 842.5,
       "do": "2027-05-15"
     },
     "orzechy": {
-      "ilosc": 40,
+      "ilosc": 8,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 11,
+      "ilosc": 10,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 30.6,
+      "ilosc": 27.5,
       "do": "2027-05-15"
     },
     "majonez_sriracha": {
-      "ilosc": 203,
+      "ilosc": 193,
       "do": "2027-05-21"
     },
     "krem_bez_cukru": {
-      "ilosc": 142,
+      "ilosc": 112,
       "do": "2027-05-24"
     },
     "maka": {
-      "ilosc": 785,
+      "ilosc": 725,
       "do": "2027-05-24"
     },
     "proszek_do_pieczenia": {
-      "ilosc": 24,
+      "ilosc": 22,
       "do": "2027-05-24"
     },
     "slodzik": {
-      "ilosc": 291.0,
+      "ilosc": 290.0,
       "do": "2027-05-24"
     },
     "mleko": {
-      "ilosc": 693,
+      "ilosc": 643,
       "do": "2026-12-14"
     },
     "ser": {
@@ -89,31 +89,27 @@
       "do": "2026-12-14"
     },
     "twarog": {
-      "ilosc": 25,
+      "ilosc": 195,
       "do": "2026-12-14"
     },
     "smietana": {
       "ilosc": 85.0,
       "do": "2026-12-14"
     },
-    "cebula": {
-      "ilosc": 0.4,
-      "do": "2027-06-20"
-    },
     "chleb": {
-      "ilosc": 3,
+      "ilosc": 2,
       "do": "2026-12-14"
     },
     "marchew": {
-      "ilosc": 0.6,
+      "ilosc": 0.2,
       "do": "2027-06-26"
     },
     "passata": {
-      "ilosc": 150.0,
+      "ilosc": 300.0,
       "do": "2027-06-26"
     },
     "jaja": {
-      "ilosc": 5,
+      "ilosc": 1,
       "do": "2026-12-23"
     },
     "jogurt_grecki": {
@@ -121,12 +117,20 @@
       "do": "2026-12-23"
     },
     "ogorek_kiszony": {
-      "ilosc": 7.0,
+      "ilosc": 6.5,
       "do": "2027-06-29"
     },
     "pieczarki": {
       "ilosc": 120.0,
       "do": "2026-12-15"
+    },
+    "mielone_wolowe": {
+      "ilosc": 50.0,
+      "do": "2026-12-18"
+    },
+    "grahamka": {
+      "ilosc": 3.5,
+      "do": "2026-12-18"
     }
   },
   "log": [
@@ -387,6 +391,12 @@
       "co": "wyrzucone",
       "produkt": "grahamka",
       "ilosc": 3.5
+    },
+    {
+      "data": "2026-12-14",
+      "co": "cykl:2026-12-14",
+      "pozycji": 12,
+      "koszt": 66.57
     }
   ]
 }

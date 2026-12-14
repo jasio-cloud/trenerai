@@ -1,51 +1,51 @@
 {
-  "cykl": 16,
-  "od": "2026-12-11",
-  "do": "2026-12-13",
-  "baza": "b_pieczarkowy",
+  "cykl": 17,
+  "od": "2026-12-14",
+  "do": "2026-12-16",
+  "baza": "b_bolo",
   "dni": [
     {
-      "sniadanie": "q_nalesniki",
-      "drugi": "q_skyr_orzechy_xl",
-      "kolacja": "q_serek_box",
-      "obiad": "b_pieczarkowy",
-      "data": "2026-12-11",
+      "sniadanie": "q_shake",
+      "drugi": "q_twarog_banan",
+      "kolacja": "d_sernik",
+      "obiad": "b_bolo",
+      "data": "2026-12-14",
       "typ": 0,
       "makra": {
-        "kcal": 2229,
-        "bialko": 162,
-        "tluszcz": 101,
-        "wegle": 159
+        "kcal": 2017,
+        "bialko": 166,
+        "tluszcz": 68,
+        "wegle": 184
+      }
+    },
+    {
+      "sniadanie": "q_omlet_jablko",
+      "drugi": "q_gofry",
+      "kolacja": "d_twarog_kakao",
+      "obiad": "b_bolo",
+      "data": "2026-12-15",
+      "typ": 1,
+      "makra": {
+        "kcal": 2130,
+        "bialko": 149,
+        "tluszcz": 84,
+        "wegle": 185
       }
     },
     {
       "sniadanie": "q_skyr",
-      "drugi": "q_jajka_kukurydza",
-      "kolacja": "d_twarog_kakao",
-      "obiad": "b_pieczarkowy",
-      "data": "2026-12-12",
-      "typ": 1,
+      "drugi": "q_serek_owoce",
+      "kolacja": "q_jajka_majonez",
+      "obiad": "b_bolo",
+      "data": "2026-12-16",
+      "typ": 0,
       "makra": {
-        "kcal": 1973,
-        "bialko": 155,
-        "tluszcz": 81,
-        "wegle": 148
-      }
-    },
-    {
-      "sniadanie": "q_twarog",
-      "drugi": "q_shake",
-      "kolacja": "d_sernik",
-      "obiad": "b_pieczarkowy",
-      "data": "2026-12-13",
-      "typ": 1,
-      "makra": {
-        "kcal": 2084,
-        "bialko": 174,
-        "tluszcz": 73,
-        "wegle": 180
+        "kcal": 2177,
+        "bialko": 144,
+        "tluszcz": 85,
+        "wegle": 195
       }
     }
   ],
-  "wygenerowano": "2026-12-11T02:51:14+01:00"
+  "wygenerowano": "2026-12-14T06:14:41+01:00"
 }
