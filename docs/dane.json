@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-15T17:30:45+01:00",
+  "wygenerowano": "2026-12-15T20:00:15+01:00",
   "dzis": "2026-12-15",
   "typ_dzis": 1,
   "typy": {
@@ -8504,7 +8504,12 @@
       "nadwyzka": 0,
       "odhaczone": {},
       "waga": null,
-      "kroki": null,
+      "kroki": {
+        "data": "2026-12-15",
+        "kroki": 1627,
+        "cel": 8000,
+        "status": "malo"
+      },
       "serie": [],
       "trening": {
         "rodzaj": "wolne",
@@ -13857,10 +13862,24 @@
         "kroki": 3439,
         "cel": 8000,
         "status": "malo"
+      },
+      {
+        "data": "2026-12-15",
+        "kroki": 1627,
+        "cel": 8000,
+        "status": "malo"
       }
     ]
   },
-  "kroki": null,
+  "kroki": {
+    "kroki": 1627,
+    "cel": 8000,
+    "brakuje": 6373,
+    "status": "malo",
+    "sugestia": "Dzisiaj odsypiasz i to jest priorytet — kroki są na drugim miejscu. Wystarczy 15 minut na świeżym powietrzu przed snem.",
+    "komentarz": "Cel 8000 kroków dziennie. Spacer po południu robi większość z tego.",
+    "procent": 20
+  },
   "kroki_cel": {
     "cel": 8000,
     "komentarz": "Cel 8000 kroków dziennie. Spacer po południu robi większość z tego."
