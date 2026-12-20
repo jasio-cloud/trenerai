@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-20T00:30:36+01:00",
+  "wygenerowano": "2026-12-20T09:37:31+01:00",
   "dzis": "2026-12-20",
   "typ_dzis": 1,
   "typy": {
@@ -877,15 +877,15 @@
     "zapas": 9.91,
     "szafka": 0,
     "na_dni": 48.33,
-    "zrobione": false
+    "zrobione": true
   },
   "lodowka": {
     "czosnek": {
-      "ilosc": 6.4,
+      "ilosc": 4.3,
       "do": "2027-05-15"
     },
     "makaron": {
-      "ilosc": 377.0,
+      "ilosc": 209.0,
       "do": "2027-05-15"
     },
     "dzem_niskoslodzony": {
@@ -893,7 +893,7 @@
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 9.0,
+      "ilosc": 8.5,
       "do": "2027-05-15"
     },
     "ketchup": {
@@ -905,35 +905,27 @@
       "do": "2027-05-15"
     },
     "kukurydza": {
-      "ilosc": 325,
-      "do": "2027-05-15"
-    },
-    "maslo_orzechowe": {
-      "ilosc": 1.5,
+      "ilosc": 275,
       "do": "2027-05-15"
     },
     "miod": {
-      "ilosc": 9.0,
-      "do": "2027-05-15"
-    },
-    "musztarda": {
-      "ilosc": 1.0,
+      "ilosc": 8.0,
       "do": "2027-05-15"
     },
     "olej": {
-      "ilosc": 832.0,
+      "ilosc": 821.5,
       "do": "2027-05-15"
     },
     "orzechy": {
-      "ilosc": 185,
+      "ilosc": 168,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 9,
+      "ilosc": 7,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 23.4,
+      "ilosc": 18.3,
       "do": "2027-05-15"
     },
     "majonez_sriracha": {
@@ -941,19 +933,19 @@
       "do": "2027-05-21"
     },
     "krem_bez_cukru": {
-      "ilosc": 102,
+      "ilosc": 72,
       "do": "2027-05-24"
     },
     "maka": {
-      "ilosc": 700,
+      "ilosc": 650,
       "do": "2027-05-24"
     },
     "proszek_do_pieczenia": {
-      "ilosc": 21,
+      "ilosc": 20,
       "do": "2027-05-24"
     },
     "slodzik": {
-      "ilosc": 289.0,
+      "ilosc": 288.5,
       "do": "2027-05-24"
     },
     "marchew": {
@@ -964,49 +956,49 @@
       "ilosc": 300.0,
       "do": "2027-06-26"
     },
-    "jaja": {
-      "ilosc": 7,
-      "do": "2026-12-23"
-    },
     "jogurt_grecki": {
-      "ilosc": 160,
+      "ilosc": 120,
       "do": "2026-12-23"
     },
     "ogorek_kiszony": {
-      "ilosc": 6.0,
+      "ilosc": 4.5,
       "do": "2027-06-29"
     },
     "mleko": {
-      "ilosc": 955,
+      "ilosc": 885,
       "do": "2026-12-29"
     },
     "ser": {
-      "ilosc": 172.0,
+      "ilosc": 144.0,
       "do": "2026-12-29"
     },
     "ser_zolty": {
-      "ilosc": 6,
+      "ilosc": 5,
       "do": "2026-12-29"
     },
     "twarog": {
-      "ilosc": 135,
+      "ilosc": 195,
       "do": "2026-12-29"
     },
     "smietana": {
-      "ilosc": 95.0,
+      "ilosc": 190.0,
       "do": "2026-12-29"
     },
     "cebula": {
-      "ilosc": 0.6,
+      "ilosc": 0.2,
       "do": "2027-07-05"
     },
     "pieczarki": {
-      "ilosc": 120.0,
+      "ilosc": 240.0,
       "do": "2026-12-21"
     },
     "chleb": {
-      "ilosc": 10,
+      "ilosc": 7,
       "do": "2026-12-29"
+    },
+    "mielone_wolowe": {
+      "ilosc": 50.0,
+      "do": "2026-12-24"
     }
   },
   "trening": {
@@ -10166,87 +10158,60 @@
           "ping": false,
           "opis": "Pierwszy posilek dnia.",
           "slot": "sniadanie",
-          "posilek": "Omlet na słodko z jabłkiem i kremem",
-          "posilek_id": "q_omlet_jablko",
-          "porcja": 0.5,
+          "posilek": "Twarożek na słodko z dżemem + pieczywo",
+          "posilek_id": "q_twarog",
+          "porcja": 0.6,
           "makra": {
-            "kcal": 427,
-            "bialko": 29,
-            "tluszcz": 14,
-            "wegle": 45
+            "kcal": 289,
+            "bialko": 26,
+            "tluszcz": 7,
+            "wegle": 30
           },
           "skladniki": [
             {
-              "nazwa": "Skyr naturalny (kubek 150 g)",
-              "ile": "1 kubek (150 g)",
-              "g": 150,
-              "kcal": 96,
-              "bialko": 17.2,
-              "tluszcz": 0.3,
-              "wegle": 5.7
+              "nazwa": "Twaróg półtłusty",
+              "ile": "120 g",
+              "g": 120,
+              "kcal": 160,
+              "bialko": 22.4,
+              "tluszcz": 5.6,
+              "wegle": 4.4
             },
             {
-              "nazwa": "Jaja",
-              "ile": "1 szt. (55 g)",
-              "g": 55,
-              "kcal": 79,
-              "bialko": 6.9,
-              "tluszcz": 5.2,
-              "wegle": 0.4
+              "nazwa": "Mleko 2%",
+              "ile": "12 ml",
+              "g": 12,
+              "kcal": 6,
+              "bialko": 0.4,
+              "tluszcz": 0.2,
+              "wegle": 0.6
             },
             {
-              "nazwa": "Jabłko",
-              "ile": "1 szt. (170 g)",
-              "g": 170,
-              "kcal": 85,
-              "bialko": 0.5,
-              "tluszcz": 0.3,
-              "wegle": 19.4
-            },
-            {
-              "nazwa": "Mąka pszenna",
+              "nazwa": "Dżem (np. malinowy, słoik 200 g)",
               "ile": "25 g",
               "g": 25,
-              "kcal": 86,
-              "bialko": 2.5,
-              "tluszcz": 0.3,
-              "wegle": 17.8
+              "kcal": 36,
+              "bialko": 0.1,
+              "tluszcz": 0.1,
+              "wegle": 8.5
             },
             {
-              "nazwa": "Proszek do pieczenia",
-              "ile": "1 g",
-              "g": 1,
-              "kcal": 1,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 0.1
-            },
-            {
-              "nazwa": "Krem do smarowania bez cukru",
-              "ile": "15 g",
-              "g": 15,
-              "kcal": 78,
-              "bialko": 1.8,
-              "tluszcz": 7.5,
-              "wegle": 1.2
-            },
-            {
-              "nazwa": "Przyprawa do cynamonek / cynamon",
-              "ile": "1 g",
-              "g": 1,
-              "kcal": 3,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 0.5
+              "nazwa": "Chleb pszenny (zwykły biały)",
+              "ile": "1 kromka (35 g)",
+              "g": 35,
+              "kcal": 88,
+              "bialko": 2.8,
+              "tluszcz": 1.0,
+              "wegle": 16.4
             }
           ],
           "jak": "przepis",
-          "czas_min": 14,
+          "czas_min": 4,
           "kroki": [
-            "Jabłko (1 szt., 170 g) zetrzyj na tarce grubych oczek albo pokrój w drobną kostkę.",
-            "Wymieszaj skyr (1 kubek, 150 g), jajko (1 szt., 55 g), mąkę (25 g) i proszek (1 g) na gęste ciasto. Dorzuć jabłko i cynamon (1 g).",
-            "Wylej na patelnię z odrobiną tłuszczu, smaż pod przykryciem ok. 4 minuty, przewróć i jeszcze 2-3 minuty.",
-            "Na wierzch krem do smarowania (15 g).",
+            "Twaróg (120 g) włóż do miski i dolej mleko (12 ml).",
+            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
+            "Dżem (25 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
+            "Zjedz z chlebem (1 kromka, 35 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
             "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
           ]
         },
@@ -10259,12 +10224,12 @@
           "slot": "drugi",
           "posilek": "Gofry proteinowe z kremem",
           "posilek_id": "q_gofry",
-          "porcja": 0.6,
+          "porcja": 0.5,
           "makra": {
-            "kcal": 341,
-            "bialko": 29,
-            "tluszcz": 12,
-            "wegle": 28
+            "kcal": 313,
+            "bialko": 28,
+            "tluszcz": 11,
+            "wegle": 25
           },
           "skladniki": [
             {
@@ -10287,12 +10252,12 @@
             },
             {
               "nazwa": "Mąka pszenna",
-              "ile": "30 g",
-              "g": 30,
-              "kcal": 103,
-              "bialko": 3.0,
-              "tluszcz": 0.4,
-              "wegle": 21.3
+              "ile": "25 g",
+              "g": 25,
+              "kcal": 86,
+              "bialko": 2.5,
+              "tluszcz": 0.3,
+              "wegle": 17.8
             },
             {
               "nazwa": "Proszek do pieczenia",
@@ -10314,21 +10279,21 @@
             },
             {
               "nazwa": "Krem do smarowania bez cukru",
-              "ile": "12 g",
-              "g": 12,
-              "kcal": 62,
-              "bialko": 1.4,
-              "tluszcz": 6.0,
-              "wegle": 1.0
+              "ile": "10 g",
+              "g": 10,
+              "kcal": 52,
+              "bialko": 1.2,
+              "tluszcz": 5.0,
+              "wegle": 0.8
             }
           ],
           "jak": "przepis",
           "czas_min": 12,
           "kroki": [
             "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Wymieszaj jajka (1 szt., 55 g), skyr (1 kubek, 150 g), mąkę (30 g), proszek do pieczenia (1 g) i słodzik (1 tabletka, 0 g) na gęste ciasto.",
+            "Wymieszaj jajka (1 szt., 55 g), skyr (1 kubek, 150 g), mąkę (25 g), proszek do pieczenia (1 g) i słodzik (1 tabletka, 0 g) na gęste ciasto.",
             "Nagrzej gofrownicę i piecz porcjami po ok. 4 minuty. Bez gofrownicy usmaż placki na patelni pod przykryciem.",
-            "Na wierzch krem do smarowania (12 g). Na zimno też smakują, więc idą do pojemnika.",
+            "Na wierzch krem do smarowania (10 g). Na zimno też smakują, więc idą do pojemnika.",
             "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
           ]
         },
@@ -10452,61 +10417,60 @@
           "ping": false,
           "opis": "Ostatni posilek, z bialkiem.",
           "slot": "kolacja",
-          "posilek": "Twarożek na słodko z dżemem + pieczywo",
-          "posilek_id": "q_twarog",
-          "porcja": 0.7,
+          "posilek": "Twaróg z makaronem i masłem orzechowym",
+          "posilek_id": "q_twarog_makaron",
+          "porcja": 0.6,
           "makra": {
-            "kcal": 324,
-            "bialko": 30,
-            "tluszcz": 8,
-            "wegle": 33
+            "kcal": 484,
+            "bialko": 28,
+            "tluszcz": 13,
+            "wegle": 62
           },
           "skladniki": [
             {
               "nazwa": "Twaróg półtłusty",
-              "ile": "140 g",
-              "g": 140,
-              "kcal": 186,
-              "bialko": 26.2,
-              "tluszcz": 6.6,
-              "wegle": 5.2
+              "ile": "90 g",
+              "g": 90,
+              "kcal": 120,
+              "bialko": 16.8,
+              "tluszcz": 4.2,
+              "wegle": 3.3
             },
             {
-              "nazwa": "Mleko 2%",
-              "ile": "14 ml",
-              "g": 14,
-              "kcal": 7,
-              "bialko": 0.5,
-              "tluszcz": 0.3,
-              "wegle": 0.7
+              "nazwa": "Makaron (świderki/penne)",
+              "ile": "45 g",
+              "g": 45,
+              "kcal": 160,
+              "bialko": 5.4,
+              "tluszcz": 0.7,
+              "wegle": 32.4
             },
             {
-              "nazwa": "Dżem (np. malinowy, słoik 200 g)",
-              "ile": "30 g",
-              "g": 30,
-              "kcal": 43,
-              "bialko": 0.1,
-              "tluszcz": 0.1,
-              "wegle": 10.2
+              "nazwa": "Masło orzechowe 100%",
+              "ile": "1 łyżka (16 g)",
+              "g": 16,
+              "kcal": 99,
+              "bialko": 4.2,
+              "tluszcz": 8.2,
+              "wegle": 1.8
             },
             {
-              "nazwa": "Chleb pszenny (zwykły biały)",
-              "ile": "1 kromka (35 g)",
-              "g": 35,
-              "kcal": 88,
-              "bialko": 2.8,
-              "tluszcz": 1.0,
-              "wegle": 16.4
+              "nazwa": "Banan",
+              "ile": "1 szt. (120 g)",
+              "g": 120,
+              "kcal": 106,
+              "bialko": 1.3,
+              "tluszcz": 0.4,
+              "wegle": 24.2
             }
           ],
           "jak": "przepis",
-          "czas_min": 4,
+          "czas_min": 14,
           "kroki": [
             "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Twaróg (140 g) włóż do miski i dolej mleko (14 ml).",
-            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
-            "Dżem (30 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
-            "Zjedz z chlebem (1 kromka, 35 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
+            "Ugotuj makaron (45 g), odcedź, przestudź.",
+            "Twaróg (90 g) rozgnieć widelcem z odrobiną wody, aż będzie kremowy.",
+            "Połącz z makaronem, dodaj masło orzechowe (1 łyżka, 16 g) i banana (1 szt., 120 g) w plastrach.",
             "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
           ]
         },
@@ -10515,10 +10479,10 @@
           "tytul": "KUCHNIA — 20 minut",
           "ikona": "🍳",
           "ping": false,
-          "opis": "Przygotujesz: garnek: Makaron z wołowiną i pieczarkami w sosie, Omlet na słodko z jabłkiem i kremem, Gofry proteinowe z kremem, Twarożek na słodko z dżemem + pieczywo. Potem do jutra tylko sięgasz do lodówki.",
+          "opis": "Przygotujesz: garnek: Makaron z wołowiną i pieczarkami w sosie, Twarożek na słodko z dżemem + pieczywo, Gofry proteinowe z kremem, Twaróg z makaronem i masłem orzechowym. Potem do jutra tylko sięgasz do lodówki.",
           "akcja": "kuchnia",
           "kroki": [
-            "Wyjmij wszystko na blat, zanim zaczniesz: cebula 140 g, chleb pszenny 1 kromka (35 g), przyprawa do cynamonek / cynamon 1 g, czosnek 10 g, dżem 30 g, jabłko 1 szt. (170 g), jaja 2 szt. (110 g), krem do smarowania bez cukru 27 g, mąka pszenna 55 g, makaron 170 g, wołowina świeżo mielona 350 g, mleko 2% 14 ml, olej rzepakowy 10 ml, pieczarki 280 g, proszek do pieczenia 2 g, ser żółty starty 28 g, skyr naturalny 2 kubki (300 g), słodzik w tabletkach 1 tabletka (0 g), śmietana 18% 105 ml, twaróg półtłusty 140 g.",
+            "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), cebula 140 g, chleb pszenny 1 kromka (35 g), czosnek 10 g, dżem 25 g, jaja 1 szt. (55 g), krem do smarowania bez cukru 10 g, mąka pszenna 25 g, makaron 215 g, masło orzechowe 100% 1 łyżka (16 g), wołowina świeżo mielona 350 g, mleko 2% 12 ml, olej rzepakowy 10 ml, pieczarki 280 g, proszek do pieczenia 1 g, ser żółty starty 28 g, skyr naturalny 1 kubek (150 g), słodzik w tabletkach 1 tabletka (0 g), śmietana 18% 105 ml, twaróg półtłusty 210 g.",
             "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:00 — kolacja.",
             "▸ Garnek: Makaron z wołowiną i pieczarkami w sosie — zaczynasz od niego, bo najdłużej się gotuje.",
             "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
@@ -10532,22 +10496,21 @@
             "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
             "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu.",
             "▸ Kiedy garnek się gotuje, robisz resztę — od najczystszych produktów do tych, po których myjesz nóż i deskę:",
-            "▸ Twarożek na słodko z dżemem + pieczywo",
-            "Twaróg (140 g) włóż do miski i dolej mleko (14 ml).",
-            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
-            "Dżem (30 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
-            "Zjedz z chlebem (1 kromka, 35 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
-            "Przełóż do pojemnika „dziś 19:00 — kolacja”.",
             "▸ Gofry proteinowe z kremem",
-            "Wymieszaj jajka (1 szt., 55 g), skyr (1 kubek, 150 g), mąkę (30 g), proszek do pieczenia (1 g) i słodzik (1 tabletka, 0 g) na gęste ciasto.",
+            "Wymieszaj jajka (1 szt., 55 g), skyr (1 kubek, 150 g), mąkę (25 g), proszek do pieczenia (1 g) i słodzik (1 tabletka, 0 g) na gęste ciasto.",
             "Nagrzej gofrownicę i piecz porcjami po ok. 4 minuty. Bez gofrownicy usmaż placki na patelni pod przykryciem.",
-            "Na wierzch krem do smarowania (12 g). Na zimno też smakują, więc idą do pojemnika.",
+            "Na wierzch krem do smarowania (10 g). Na zimno też smakują, więc idą do pojemnika.",
             "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
-            "▸ Omlet na słodko z jabłkiem i kremem",
-            "Jabłko (1 szt., 170 g) zetrzyj na tarce grubych oczek albo pokrój w drobną kostkę.",
-            "Wymieszaj skyr (1 kubek, 150 g), jajko (1 szt., 55 g), mąkę (25 g) i proszek (1 g) na gęste ciasto. Dorzuć jabłko i cynamon (1 g).",
-            "Wylej na patelnię z odrobiną tłuszczu, smaż pod przykryciem ok. 4 minuty, przewróć i jeszcze 2-3 minuty.",
-            "Na wierzch krem do smarowania (15 g).",
+            "▸ Twaróg z makaronem i masłem orzechowym",
+            "Ugotuj makaron (45 g), odcedź, przestudź.",
+            "Twaróg (90 g) rozgnieć widelcem z odrobiną wody, aż będzie kremowy.",
+            "Połącz z makaronem, dodaj masło orzechowe (1 łyżka, 16 g) i banana (1 szt., 120 g) w plastrach.",
+            "Przełóż do pojemnika „dziś 19:00 — kolacja”.",
+            "▸ Twarożek na słodko z dżemem + pieczywo",
+            "Twaróg (120 g) włóż do miski i dolej mleko (12 ml).",
+            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
+            "Dżem (25 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
+            "Zjedz z chlebem (1 kromka, 35 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
             "To zjadasz od razu, na koniec bloku.",
             "▸ Wróć do garnka: Makaron z wołowiną i pieczarkami w sosie",
             "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
@@ -10571,10 +10534,10 @@
         }
       ],
       "makra": {
-        "kcal": 1712,
-        "bialko": 123,
-        "tluszcz": 65,
-        "wegle": 154
+        "kcal": 1706,
+        "bialko": 117,
+        "tluszcz": 62,
+        "wegle": 165
       },
       "dobitka": 0,
       "dodatek_w": [],
@@ -10862,7 +10825,309 @@
       }
     ]
   },
-  "zakupy_zamrozone": {},
+  "zakupy_zamrozone": {
+    "kup": [
+      {
+        "klucz": "mielone_wolowe",
+        "nazwa": "Wołowina świeżo mielona (z lady)",
+        "kat": "mieso",
+        "trw": "swieze",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 400,
+        "jedn": "g",
+        "brakuje": 350.0,
+        "dokupisz": 400,
+        "cena": 18.0,
+        "szafka": false
+      },
+      {
+        "klucz": "serek_wiejski",
+        "nazwa": "Serek wiejski",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "opak",
+        "brakuje": 1,
+        "dokupisz": 1,
+        "cena": 3.5,
+        "szafka": false
+      },
+      {
+        "klucz": "skyr",
+        "nazwa": "Skyr naturalny (kubek 150 g)",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 3,
+        "opak": 1,
+        "jedn": "kubek",
+        "brakuje": 3,
+        "dokupisz": 3,
+        "cena": 11.4,
+        "szafka": false
+      },
+      {
+        "klucz": "twarog",
+        "nazwa": "Twaróg półtłusty",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 250,
+        "jedn": "g",
+        "brakuje": 205,
+        "dokupisz": 250,
+        "cena": 3.39,
+        "szafka": false
+      },
+      {
+        "klucz": "smietana",
+        "nazwa": "Śmietana 18%",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 200,
+        "jedn": "ml",
+        "brakuje": 10.0,
+        "dokupisz": 200,
+        "cena": 3.5,
+        "szafka": false
+      },
+      {
+        "klucz": "banan",
+        "nazwa": "Banan",
+        "kat": "warzywa",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 3,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 3,
+        "dokupisz": 3,
+        "cena": 1.26,
+        "szafka": false
+      },
+      {
+        "klucz": "cebula",
+        "nazwa": "Cebula",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 0.8,
+        "dokupisz": 1,
+        "cena": 0.6,
+        "szafka": false
+      },
+      {
+        "klucz": "jablko",
+        "nazwa": "Jabłko",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 1,
+        "dokupisz": 1,
+        "cena": 0.68,
+        "szafka": false
+      },
+      {
+        "klucz": "pieczarki",
+        "nazwa": "Pieczarki",
+        "kat": "warzywa",
+        "trw": "swieze",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 400,
+        "jedn": "g",
+        "brakuje": 160.0,
+        "dokupisz": 400,
+        "cena": 6.0,
+        "szafka": false
+      }
+    ],
+    "mam": [
+      {
+        "klucz": "chleb",
+        "nazwa": "Chleb pszenny (zwykły biały)",
+        "potrzeba": 3,
+        "w_domu": 10,
+        "jedn": "kromka"
+      },
+      {
+        "klucz": "cynamon",
+        "nazwa": "Przyprawa do cynamonek / cynamon",
+        "potrzeba": 2,
+        "w_domu": 9,
+        "jedn": "g"
+      },
+      {
+        "klucz": "czosnek",
+        "nazwa": "Czosnek",
+        "potrzeba": 2.1,
+        "w_domu": 6.4,
+        "jedn": "zabek"
+      },
+      {
+        "klucz": "jaja",
+        "nazwa": "Jaja",
+        "potrzeba": 7,
+        "w_domu": 7,
+        "jedn": "szt"
+      },
+      {
+        "klucz": "jogurt_grecki",
+        "nazwa": "Jogurt grecki 2%",
+        "potrzeba": 40,
+        "w_domu": 160,
+        "jedn": "g"
+      },
+      {
+        "klucz": "kakao",
+        "nazwa": "Kakao naturalne (bez cukru)",
+        "potrzeba": 0.5,
+        "w_domu": 9.0,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "krem_bez_cukru",
+        "nazwa": "Krem do smarowania bez cukru",
+        "potrzeba": 30,
+        "w_domu": 102,
+        "jedn": "g"
+      },
+      {
+        "klucz": "kukurydza",
+        "nazwa": "Kukurydza konserwowa",
+        "potrzeba": 50,
+        "w_domu": 325,
+        "jedn": "g"
+      },
+      {
+        "klucz": "maka",
+        "nazwa": "Mąka pszenna",
+        "potrzeba": 50,
+        "w_domu": 700,
+        "jedn": "g"
+      },
+      {
+        "klucz": "makaron",
+        "nazwa": "Makaron (świderki/penne)",
+        "potrzeba": 168.0,
+        "w_domu": 377.0,
+        "jedn": "g"
+      },
+      {
+        "klucz": "maslo_orzechowe",
+        "nazwa": "Masło orzechowe 100%",
+        "potrzeba": 1.5,
+        "w_domu": 1.5,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "miod",
+        "nazwa": "Miód",
+        "potrzeba": 1.5,
+        "w_domu": 9.0,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "mleko",
+        "nazwa": "Mleko 2%",
+        "potrzeba": 110,
+        "w_domu": 955,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "musztarda",
+        "nazwa": "Musztarda",
+        "potrzeba": 1.0,
+        "w_domu": 1.0,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "odzywka_wpc",
+        "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
+        "potrzeba": 35,
+        "w_domu": 35,
+        "jedn": "g"
+      },
+      {
+        "klucz": "ogorek_kiszony",
+        "nazwa": "Ogórek kiszony",
+        "potrzeba": 1.5,
+        "w_domu": 6.0,
+        "jedn": "szt"
+      },
+      {
+        "klucz": "olej",
+        "nazwa": "Olej rzepakowy",
+        "potrzeba": 10.5,
+        "w_domu": 832.0,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "orzechy",
+        "nazwa": "Orzechy / migdały",
+        "potrzeba": 29,
+        "w_domu": 185,
+        "jedn": "g"
+      },
+      {
+        "klucz": "proszek_do_pieczenia",
+        "nazwa": "Proszek do pieczenia",
+        "potrzeba": 1,
+        "w_domu": 21,
+        "jedn": "g"
+      },
+      {
+        "klucz": "przyprawy",
+        "nazwa": "Przyprawy (sól, pieprz, papryka, oregano, majeranek)",
+        "potrzeba": 5.1,
+        "w_domu": 23.4,
+        "jedn": "porcja"
+      },
+      {
+        "klucz": "ser",
+        "nazwa": "Ser żółty starty",
+        "potrzeba": 28.0,
+        "w_domu": 172.0,
+        "jedn": "g"
+      },
+      {
+        "klucz": "ser_zolty",
+        "nazwa": "Ser żółty w plastrach",
+        "potrzeba": 1,
+        "w_domu": 6,
+        "jedn": "plaster"
+      },
+      {
+        "klucz": "slodzik",
+        "nazwa": "Słodzik w tabletkach",
+        "potrzeba": 0.5,
+        "w_domu": 289.0,
+        "jedn": "tabletka"
+      }
+    ],
+    "koszt": 48.33,
+    "sklepy": {
+      "Dino": 48.33
+    },
+    "budzet": null,
+    "zjesz": 38.42,
+    "zapas": 9.91,
+    "szafka": 0,
+    "na_dni": 48.33,
+    "zrobione": true
+  },
   "repo": "jasio-cloud/trenerai",
   "galaz": "main",
   "suple": {

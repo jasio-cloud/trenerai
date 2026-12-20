@@ -1,59 +1,59 @@
 {
   "stan": {
     "makaron": {
-      "ilosc": 30.0,
+      "ilosc": 220.0,
       "do": "2027-05-15"
     },
     "maslo_orzechowe": {
-      "ilosc": 16.25,
+      "ilosc": 12.25,
       "do": "2027-05-15"
     },
     "musztarda": {
-      "ilosc": 4.0,
+      "ilosc": 2.0,
       "do": "2027-05-15"
     },
     "maka": {
-      "ilosc": 300,
+      "ilosc": 265,
       "do": "2027-05-15"
     },
     "olej": {
-      "ilosc": 736.0,
+      "ilosc": 721.0,
       "do": "2027-05-15"
     },
     "orzechy": {
-      "ilosc": 144,
+      "ilosc": 134,
       "do": "2027-05-15"
     },
     "proszek_do_pieczenia": {
-      "ilosc": 28,
+      "ilosc": 27,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 2,
+      "ilosc": 1,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 98.0,
+      "ilosc": 92.0,
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 4.0,
+      "ilosc": 3.0,
       "do": "2027-05-18"
     },
     "krem_bez_cukru": {
-      "ilosc": 51,
+      "ilosc": 37,
       "do": "2027-05-21"
     },
     "kukurydza": {
-      "ilosc": 75,
+      "ilosc": 315,
       "do": "2027-05-21"
     },
     "majonez_sriracha": {
-      "ilosc": 165,
+      "ilosc": 155,
       "do": "2027-05-21"
     },
     "slodzik": {
-      "ilosc": 285.0,
+      "ilosc": 283.5,
       "do": "2027-05-21"
     },
     "marchew": {
@@ -64,16 +64,12 @@
       "ilosc": 306.67,
       "do": "2027-05-21"
     },
-    "tortilla": {
-      "ilosc": 1,
-      "do": "2027-05-30"
-    },
     "czosnek": {
-      "ilosc": 8.0,
+      "ilosc": 5.0,
       "do": "2027-06-02"
     },
     "miod": {
-      "ilosc": 20.0,
+      "ilosc": 17.0,
       "do": "2027-06-08"
     },
     "ketchup": {
@@ -81,7 +77,7 @@
       "do": "2027-06-11"
     },
     "chleb": {
-      "ilosc": 2,
+      "ilosc": 10,
       "do": "2026-12-20"
     },
     "szynka": {
@@ -89,24 +85,36 @@
       "do": "2026-12-23"
     },
     "dzem_niskoslodzony": {
-      "ilosc": 15,
+      "ilosc": 170,
       "do": "2027-06-29"
     },
-    "twarog": {
-      "ilosc": 215,
-      "do": "2026-12-26"
-    },
     "jaja": {
-      "ilosc": 1,
+      "ilosc": 4,
       "do": "2026-12-29"
     },
     "mleko": {
-      "ilosc": 954,
+      "ilosc": 844,
       "do": "2026-12-29"
     },
     "ogorek_kiszony": {
       "ilosc": 6.0,
       "do": "2027-07-05"
+    },
+    "poledwica": {
+      "ilosc": 88,
+      "do": "2027-01-01"
+    },
+    "mielone_wolowe": {
+      "ilosc": 300.0,
+      "do": "2026-12-24"
+    },
+    "jogurt_grecki": {
+      "ilosc": 270,
+      "do": "2027-01-01"
+    },
+    "koncentrat": {
+      "ilosc": 140.0,
+      "do": "2027-07-08"
     }
   },
   "log": [
@@ -397,6 +405,12 @@
       "co": "wyrzucone",
       "produkt": "mielone_wolowe",
       "ilosc": 200.0
+    },
+    {
+      "data": "2026-12-20",
+      "co": "cykl:2026-12-20",
+      "pozycji": 16,
+      "koszt": 113.5
     }
   ]
 }
