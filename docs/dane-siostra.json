@@ -1,7 +1,7 @@
 {
-  "wygenerowano": "2026-12-21T02:21:18+01:00",
-  "dzis": "2026-12-21",
-  "typ_dzis": 0,
+  "wygenerowano": "2026-12-22T00:40:13+01:00",
+  "dzis": "2026-12-22",
+  "typ_dzis": 1,
   "typy": {
     "0": {
       "nazwa": "SILOWNIA",
@@ -180,35 +180,108 @@
   "bez_garnka": null,
   "agenda": [
     {
-      "czas": "06:45",
+      "czas": "07:30",
       "tytul": "Pobudka",
       "ikona": "⏰",
       "ping": false,
-      "opis": "Toaleta — za 5 minut waga, wiec jeszcze nic nie pij."
+      "opis": "Toaleta — za 5 minut waga."
     },
     {
-      "czas": "06:50",
+      "czas": "07:35",
       "tytul": "Waga",
       "ikona": "⚖️",
       "ping": false,
-      "opis": "Na czczo, po toalecie, w bielieznie. Liczy sie srednia z 7 dni, nie jeden dzien.",
+      "opis": "Na czczo, po toalecie. Codziennie, nawet jak liczba sie nie podoba.",
       "akcja": "waga"
     },
     {
-      "czas": "07:15",
+      "czas": "08:00",
       "tytul": "Sniadanie",
       "ikona": "🍳",
       "ping": false,
-      "opis": "Pierwszy posilek dnia, spokojnie.",
+      "opis": "Pierwszy posilek dnia.",
       "slot": "sniadanie",
-      "posilek": "Naleśniki ze skyrem i kremem",
-      "posilek_id": "q_nalesniki",
-      "porcja": 0.5,
+      "posilek": "Twaróg z bananem i miodem",
+      "posilek_id": "q_twarog_banan",
+      "porcja": 1.1,
       "makra": {
-        "kcal": 351,
-        "bialko": 29,
-        "tluszcz": 14,
-        "wegle": 26
+        "kcal": 530,
+        "bialko": 43,
+        "tluszcz": 17,
+        "wegle": 52
+      },
+      "skladniki": [
+        {
+          "nazwa": "Twaróg półtłusty",
+          "ile": "200 g",
+          "g": 200,
+          "kcal": 266,
+          "bialko": 37.4,
+          "tluszcz": 9.4,
+          "wegle": 7.4
+        },
+        {
+          "nazwa": "Banan",
+          "ile": "1 szt. (120 g)",
+          "g": 120,
+          "kcal": 106,
+          "bialko": 1.3,
+          "tluszcz": 0.4,
+          "wegle": 24.2
+        },
+        {
+          "nazwa": "Miód",
+          "ile": "1 łyżka (20 g)",
+          "g": 20,
+          "kcal": 61,
+          "bialko": 0.1,
+          "tluszcz": 0.0,
+          "wegle": 16.4
+        },
+        {
+          "nazwa": "Orzechy / migdały",
+          "ile": "11 g",
+          "g": 11,
+          "kcal": 70,
+          "bialko": 2.1,
+          "tluszcz": 6.3,
+          "wegle": 1.1
+        },
+        {
+          "nazwa": "Mleko 2%",
+          "ile": "55 ml",
+          "g": 55,
+          "kcal": 28,
+          "bialko": 1.8,
+          "tluszcz": 1.1,
+          "wegle": 2.6
+        }
+      ],
+      "jak": "przepis",
+      "czas_min": 4,
+      "kroki": [
+        "Twaróg (200 g) włóż do miski, dolej mleko (55 ml) i rozgniataj widelcem ok. minuty na krem.",
+        "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
+        "Polej miodem (1 łyżka, 20 g) i posyp orzechami (11 g).",
+        "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
+        "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+      ]
+    },
+    {
+      "czas": "11:30",
+      "tytul": "Drugi posilek",
+      "ikona": "🥪",
+      "ping": false,
+      "opis": "Zjedz zanim zglodniejesz.",
+      "slot": "drugi",
+      "posilek": "Kanapki z jajkiem na twardo i serem",
+      "posilek_id": "q_kanapki_jajko",
+      "porcja": 0.7,
+      "makra": {
+        "kcal": 248,
+        "bialko": 15,
+        "tluszcz": 12,
+        "wegle": 18
       },
       "skladniki": [
         {
@@ -221,106 +294,6 @@
           "wegle": 0.4
         },
         {
-          "nazwa": "Mleko 2%",
-          "ile": "25 ml",
-          "g": 25,
-          "kcal": 12,
-          "bialko": 0.8,
-          "tluszcz": 0.5,
-          "wegle": 1.2
-        },
-        {
-          "nazwa": "Mąka pszenna",
-          "ile": "25 g",
-          "g": 25,
-          "kcal": 86,
-          "bialko": 2.5,
-          "tluszcz": 0.3,
-          "wegle": 17.8
-        },
-        {
-          "nazwa": "Słodzik w tabletkach",
-          "ile": "0 g",
-          "g": 0,
-          "kcal": 0,
-          "bialko": 0.0,
-          "tluszcz": 0.0,
-          "wegle": 0.0
-        },
-        {
-          "nazwa": "Skyr naturalny (kubek 150 g)",
-          "ile": "1 kubek (150 g)",
-          "g": 150,
-          "kcal": 96,
-          "bialko": 17.2,
-          "tluszcz": 0.3,
-          "wegle": 5.7
-        },
-        {
-          "nazwa": "Krem do smarowania bez cukru",
-          "ile": "15 g",
-          "g": 15,
-          "kcal": 78,
-          "bialko": 1.8,
-          "tluszcz": 7.5,
-          "wegle": 1.2
-        }
-      ],
-      "jak": "przepis",
-      "czas_min": 16,
-      "kroki": [
-        "Rozkłóć jajko (1 szt., 55 g) z mlekiem (25 ml) i 150 ml wody, dosyp mąkę (25 g) i słodzik (0 g). Ciasto ma być rzadkie jak śmietanka.",
-        "Smaż cienkie naleśniki na mocno rozgrzanej patelni, po ok. minucie z każdej strony. Wyjdą 3-4 sztuki.",
-        "Skyr (1 kubek, 150 g) rozsmaruj po naleśniku, zwiń w rulon.",
-        "Na wierzch krem do smarowania (15 g).",
-        "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-      ]
-    },
-    {
-      "czas": "11:30",
-      "tytul": "Drugi posilek",
-      "ikona": "🥪",
-      "ping": false,
-      "opis": "Zjedz zanim zglodniejesz — po poludniu latwiej o podjadanie.",
-      "slot": "drugi",
-      "posilek": "Box: serek wiejski + jajka na twardo + ogórki",
-      "posilek_id": "q_serek_box",
-      "porcja": 0.6,
-      "makra": {
-        "kcal": 447,
-        "bialko": 39,
-        "tluszcz": 22,
-        "wegle": 23
-      },
-      "skladniki": [
-        {
-          "nazwa": "Serek wiejski",
-          "ile": "1 opak. (200 g)",
-          "g": 200,
-          "kcal": 194,
-          "bialko": 22.0,
-          "tluszcz": 10.0,
-          "wegle": 4.0
-        },
-        {
-          "nazwa": "Jaja",
-          "ile": "2 szt. (110 g)",
-          "g": 110,
-          "kcal": 157,
-          "bialko": 13.9,
-          "tluszcz": 10.5,
-          "wegle": 0.8
-        },
-        {
-          "nazwa": "Ogórek kiszony",
-          "ile": "1 szt. (65 g)",
-          "g": 65,
-          "kcal": 8,
-          "bialko": 0.3,
-          "tluszcz": 0.1,
-          "wegle": 1.3
-        },
-        {
           "nazwa": "Chleb pszenny (zwykły biały)",
           "ile": "1 kromka (35 g)",
           "g": 35,
@@ -328,25 +301,52 @@
           "bialko": 2.8,
           "tluszcz": 1.0,
           "wegle": 16.4
+        },
+        {
+          "nazwa": "Ser żółty w plastrach",
+          "ile": "1 plaster (20 g)",
+          "g": 20,
+          "kcal": 70,
+          "bialko": 5.1,
+          "tluszcz": 5.4,
+          "wegle": 0.1
+        },
+        {
+          "nazwa": "Musztarda",
+          "ile": "8 g",
+          "g": 8,
+          "kcal": 8,
+          "bialko": 0.4,
+          "tluszcz": 0.4,
+          "wegle": 0.6
+        },
+        {
+          "nazwa": "Ogórek kiszony",
+          "ile": "32 g",
+          "g": 32,
+          "kcal": 4,
+          "bialko": 0.2,
+          "tluszcz": 0.1,
+          "wegle": 0.7
         }
       ],
       "jak": "przepis",
       "czas_min": 12,
       "kroki": [
-        "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-        "Jajka na twardo: w małym garnku zagotuj tyle wody, żeby przykryła jajka (2 szt., 110 g). Łyżką ostrożnie włóż jajka do wrzątku i gotuj 9 minut na średnim ogniu. Odlej wrzątek, zalej zimną wodą na 3 minuty i obierz ze skorupki.",
-        "Do pojemnika przełóż serek wiejski (1 opak., 200 g). Obok ułóż jajka przekrojone na pół i posyp je szczyptą soli i pieprzu.",
-        "Dołóż ogórki kiszone (1 szt., 65 g) — w całości albo pokrojone.",
-        "Chleb (1 kromka, 35 g) zapakuj do osobnej torebki. Nic nie trzeba odgrzewać.",
+        "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+        "Jajka na twardo: w małym garnku zagotuj tyle wody, żeby przykryła jajka (1 szt., 55 g). Łyżką ostrożnie włóż jajka do wrzątku i gotuj 9 minut na średnim ogniu. Odlej wrzątek, zalej zimną wodą na 3 minuty i obierz ze skorupki.",
+        "Jajka pokrój w plastry.",
+        "Chleb (1 kromka, 35 g) posmaruj cienko musztardą (8 g), połóż ser (1 plaster, 20 g), na to plastry jajka. Posól i popieprz szczyptą.",
+        "Ogórka kiszonego (32 g) pokrój w plasterki i ułóż na wierzchu. Do boxa zawiń każdą kanapkę w folię.",
         "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
       ]
     },
     {
-      "czas": "15:30",
-      "tytul": "Posilek przed silownia",
+      "czas": "15:00",
+      "tytul": "Obiad",
       "ikona": "🍽️",
       "ping": false,
-      "opis": "Lzejszy, z weglami — ma dac energie, nie ciazyc.",
+      "opis": "Najwiekszy posilek dnia wolnego.",
       "slot": "obiad",
       "posilek": "Makaron z wołowiną i pieczarkami w sosie",
       "posilek_id": "b_pieczarkowy",
@@ -431,151 +431,162 @@
           "wegle": 0.0
         }
       ],
-      "jak": "odgrzewanie",
-      "czas_min": 4,
+      "jak": "gotowanie",
+      "czas_min": 35,
       "kroki": [
-        "Wyjmij jeden pojemnik z lodówki — to cała porcja na dziś, odważona w dniu gotowania.",
-        "Odgrzej: mikrofala 2,5 min, dolej łyżkę wody.",
-        "Przechowywanie: lodówka, 3 dni."
+        "To przepis na cały garnek — 3 porcje, obiady na 3 dni. Ilości w krokach są na cały garnek.",
+        "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
+        "Pieczarki (280 g) opłucz pod zimną wodą, odetnij końcówki nóżek i pokrój w plasterki. Obierz cebulę (140 g) i pokrój w kostkę. Obierz czosnek (10 g) i posiekaj.",
+        "Dużą patelnię postaw na dużym ogniu na 2 minuty, bez tłuszczu. Wrzuć pieczarki i smaż 6 minut, mieszając co minutę: najpierw puszczą wodę, potem woda odparuje i zaczną się rumienić. Jeszcze ich nie sól.",
+        "Zmniejsz ogień na średni, wlej olej (10 ml, ok. 2 łyżeczki), dodaj cebulę i smaż 4 minuty.",
+        "Dodaj mięso (350 g). Rozbijaj je łopatką i smaż 8 minut, aż nie będzie różowe.",
+        "Dodaj czosnek, 1 płaską łyżeczkę soli, pół łyżeczki pieprzu, śmietanę (105 ml) i 100 ml wody. Gotuj 5 minut na małym ogniu. Wsyp starty ser (28 g) i mieszaj, aż się rozpuści.",
+        "W tym czasie w dużym garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli, wsyp makaron (170 g) i gotuj tyle minut, ile podaje opakowanie. Odcedź na durszlaku i wróć makaron do tego samego garnka.",
+        "Przełóż sos z patelni do garnka z makaronem i dokładnie wymieszaj.",
+        "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
+        "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu."
       ]
     },
     {
-      "czas": "17:00",
-      "tytul": "SILOWNIA",
-      "ikona": "🏋️",
-      "ping": false,
-      "opis": "Rozgrzewka 5 minut, potem plan z panelu. Zapisuj ciezary.",
-      "akcja": "trening_glowny"
-    },
-    {
-      "czas": "18:30",
-      "tytul": "Marsz na biezni",
+      "czas": "17:30",
+      "tytul": "Spacer",
       "ikona": "🚶",
       "ping": false,
-      "opis": "20 minut spokojnego marszu po treningu — spalone kalorie bez zmeczenia."
+      "opis": "30-45 minut. Cel 9000 krokow — to robi wiecej niz cardio na maszynie."
     },
     {
-      "czas": "19:15",
+      "czas": "19:00",
       "tytul": "Kolacja",
       "ikona": "🌙",
       "ping": false,
-      "opis": "Najwiekszy posilek dnia, po treningu. Duzo bialka.",
+      "opis": "Ostatni posilek, z bialkiem.",
       "slot": "kolacja",
-      "posilek": "Box: sałatka jajeczna z kukurydzą",
-      "posilek_id": "q_jajka_kukurydza",
-      "porcja": 0.5,
+      "posilek": "Deser: twarożek kakaowy z masłem orzechowym",
+      "posilek_id": "d_twarog_kakao",
+      "porcja": 0.7,
       "makra": {
-        "kcal": 323,
-        "bialko": 22,
-        "tluszcz": 13,
-        "wegle": 26
+        "kcal": 296,
+        "bialko": 30,
+        "tluszcz": 12,
+        "wegle": 16
       },
       "skladniki": [
         {
-          "nazwa": "Jaja",
-          "ile": "2 szt. (110 g)",
-          "g": 110,
-          "kcal": 157,
-          "bialko": 13.9,
-          "tluszcz": 10.5,
-          "wegle": 0.8
+          "nazwa": "Twaróg półtłusty",
+          "ile": "140 g",
+          "g": 140,
+          "kcal": 186,
+          "bialko": 26.2,
+          "tluszcz": 6.6,
+          "wegle": 5.2
         },
         {
-          "nazwa": "Kukurydza konserwowa",
-          "ile": "50 g",
-          "g": 50,
-          "kcal": 41,
-          "bialko": 1.4,
-          "tluszcz": 0.7,
-          "wegle": 6.5
-        },
-        {
-          "nazwa": "Jogurt grecki 2%",
-          "ile": "40 g",
-          "g": 40,
-          "kcal": 29,
-          "bialko": 4.0,
+          "nazwa": "Kakao naturalne (bez cukru)",
+          "ile": "4 g",
+          "g": 4,
+          "kcal": 15,
+          "bialko": 0.9,
           "tluszcz": 0.8,
-          "wegle": 1.2
+          "wegle": 0.5
         },
         {
-          "nazwa": "Musztarda",
+          "nazwa": "Miód",
+          "ile": "10 g",
+          "g": 10,
+          "kcal": 30,
+          "bialko": 0.0,
+          "tluszcz": 0.0,
+          "wegle": 8.2
+        },
+        {
+          "nazwa": "Masło orzechowe 100%",
           "ile": "8 g",
           "g": 8,
-          "kcal": 8,
-          "bialko": 0.4,
-          "tluszcz": 0.4,
-          "wegle": 0.6
+          "kcal": 50,
+          "bialko": 2.1,
+          "tluszcz": 4.1,
+          "wegle": 0.9
         },
         {
-          "nazwa": "Chleb pszenny (zwykły biały)",
-          "ile": "1 kromka (35 g)",
-          "g": 35,
-          "kcal": 88,
-          "bialko": 2.8,
-          "tluszcz": 1.0,
-          "wegle": 16.4
+          "nazwa": "Mleko 2%",
+          "ile": "30 ml",
+          "g": 30,
+          "kcal": 15,
+          "bialko": 1.0,
+          "tluszcz": 0.6,
+          "wegle": 1.4
         }
       ],
       "jak": "przepis",
-      "czas_min": 12,
+      "czas_min": 4,
       "kroki": [
-        "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-        "Jajka na twardo: w małym garnku zagotuj tyle wody, żeby przykryła jajka (2 szt., 110 g). Łyżką ostrożnie włóż jajka do wrzątku i gotuj 9 minut na średnim ogniu. Odlej wrzątek, zalej zimną wodą na 3 minuty i obierz ze skorupki.",
-        "Jajka pokrój w kostkę ok. 1 cm. Kukurydzę (50 g) odsącz z zalewy na sitku.",
-        "W misce wymieszaj jajka, kukurydzę, jogurt (40 g) i musztardę (8 g). Dopraw szczyptą soli, pieprzu i słodkiej papryki.",
-        "Przełóż do pojemnika, chleb (1 kromka, 35 g) zapakuj osobno. W lodówce wytrzyma 2 dni.",
+        "📦 To zrobiłeś w bloku kuchni (dziś o 19:45) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+        "Twaróg (140 g) włóż do miski, dolej mleko (30 ml) i rozgniataj widelcem ok. minuty na krem.",
+        "Dodaj kakao (4 g) i miód (10 g) i mieszaj, aż kolor będzie jednolity.",
+        "Na wierzch nałóż masło orzechowe (8 g).",
         "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
       ]
     },
     {
-      "czas": "20:00",
+      "czas": "19:45",
       "tytul": "KUCHNIA — 20 minut",
       "ikona": "🍳",
       "ping": false,
-      "opis": "Przygotujesz: Naleśniki ze skyrem i kremem, Box: serek wiejski + jajka na twardo + ogórki, Box: sałatka jajeczna z kukurydzą. Potem do jutra tylko sięgasz do lodówki.",
+      "opis": "Przygotujesz: garnek: Makaron z wołowiną i pieczarkami w sosie, Twaróg z bananem i miodem, Kanapki z jajkiem na twardo i serem, Deser: twarożek kakaowy z masłem orzechowym. Potem do jutra tylko sięgasz do lodówki.",
       "akcja": "kuchnia",
       "kroki": [
-        "Wyjmij wszystko na blat, zanim zaczniesz: chleb pszenny 2 kromki (70 g), jaja 5 szt. (275 g), jogurt grecki 2% 40 g, krem do smarowania bez cukru 15 g, kukurydza konserwowa 50 g, mąka pszenna 25 g, mleko 2% 25 ml, musztarda 8 g, ogórek kiszony 1 szt. (65 g), przyprawy 2 porcje (4 g), serek wiejski 1 opak. (200 g), skyr naturalny 1 kubek (150 g), słodzik w tabletkach 0 g.",
-        "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:15 — kolacja.",
+        "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), cebula 140 g, chleb pszenny 1 kromka (35 g), czosnek 10 g, jaja 1 szt. (55 g), kakao naturalne 4 g, makaron 170 g, masło orzechowe 100% 8 g, wołowina świeżo mielona 350 g, miód 30 g, mleko 2% 85 ml, musztarda 8 g, ogórek kiszony 32 g, olej rzepakowy 10 ml, orzechy / migdały 11 g, pieczarki 280 g, przyprawy 1 porcja (2 g), ser żółty starty 28 g, ser żółty w plastrach 1 plaster (20 g), śmietana 18% 105 ml, twaróg półtłusty 340 g.",
+        "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:00 — kolacja.",
+        "▸ Garnek: Makaron z wołowiną i pieczarkami w sosie — zaczynasz od niego, bo najdłużej się gotuje.",
+        "Zanim zaczniesz: postaw na wadze kuchennej deskę do krojenia, na niej pusty duży garnek (ten do makaronu), i wpisz tę wagę w zakładce Gotuję → „Ile nałożyć na porcję” (pole „puste naczynie”). Na tej samej desce zważysz później naczynie z jedzeniem — deska chroni wagę przed gorącem.",
+        "Pieczarki (280 g) opłucz pod zimną wodą, odetnij końcówki nóżek i pokrój w plasterki. Obierz cebulę (140 g) i pokrój w kostkę. Obierz czosnek (10 g) i posiekaj.",
+        "Dużą patelnię postaw na dużym ogniu na 2 minuty, bez tłuszczu. Wrzuć pieczarki i smaż 6 minut, mieszając co minutę: najpierw puszczą wodę, potem woda odparuje i zaczną się rumienić. Jeszcze ich nie sól.",
+        "Zmniejsz ogień na średni, wlej olej (10 ml, ok. 2 łyżeczki), dodaj cebulę i smaż 4 minuty.",
+        "Dodaj mięso (350 g). Rozbijaj je łopatką i smaż 8 minut, aż nie będzie różowe.",
+        "Dodaj czosnek, 1 płaską łyżeczkę soli, pół łyżeczki pieprzu, śmietanę (105 ml) i 100 ml wody. Gotuj 5 minut na małym ogniu. Wsyp starty ser (28 g) i mieszaj, aż się rozpuści.",
+        "W tym czasie w dużym garnku zagotuj ok. 2,5 litra wody z 1 łyżką soli, wsyp makaron (170 g) i gotuj tyle minut, ile podaje opakowanie. Odcedź na durszlaku i wróć makaron do tego samego garnka.",
+        "Przełóż sos z patelni do garnka z makaronem i dokładnie wymieszaj.",
+        "Porcjowanie: zważ garnek z gotowym jedzeniem na tej samej desce i wpisz wagę w panelu — pokaże, ile gramów nałożyć do każdego z 3 pojemników.",
+        "Do każdego z 3 pojemników nałóż wyliczone gramy: postaw pusty pojemnik na wadze, wciśnij TARA (waga pokaże 0) i nakładaj, aż dojdziesz do liczby z panelu. Zostaw pojemniki otwarte na 20–30 minut, żeby wystygły, potem zamknij i wstaw do lodówki. Każdy pojemnik to dokładnie jedna porcja z Twojego planu.",
         "▸ Woda — postaw ją od razu, zanim zaczniesz resztę:",
-        "Jajka na twardo dla Box: serek wiejski + jajka na twardo + ogórki (2 szt.), Box: sałatka jajeczna z kukurydzą (2 szt.) — razem 4 szt.: w małym garnku zagotuj wodę, łyżką włóż jajka, gotuj 9 minut na średnim ogniu, odlej wrzątek i zalej zimną wodą. Obierzesz je przy daniach.",
-        "▸ Box: serek wiejski + jajka na twardo + ogórki",
-        "Weź 2 szt. ugotowanych jajek z garnka z zimną wodą.",
-        "Do pojemnika przełóż serek wiejski (1 opak., 200 g). Obok ułóż jajka przekrojone na pół i posyp je szczyptą soli i pieprzu.",
-        "Dołóż ogórki kiszone (1 szt., 65 g) — w całości albo pokrojone.",
-        "Chleb (1 kromka, 35 g) zapakuj do osobnej torebki. Nic nie trzeba odgrzewać.",
+        "Jajka na twardo dla Kanapki z jajkiem na twardo i serem (1 szt.) — razem 1 szt.: w małym garnku zagotuj wodę, łyżką włóż jajka, gotuj 9 minut na średnim ogniu, odlej wrzątek i zalej zimną wodą. Obierzesz je przy daniach.",
+        "▸ Kiedy garnek się gotuje, robisz resztę — od najczystszych produktów do tych, po których myjesz nóż i deskę:",
+        "▸ Deser: twarożek kakaowy z masłem orzechowym",
+        "Twaróg (140 g) włóż do miski, dolej mleko (30 ml) i rozgniataj widelcem ok. minuty na krem.",
+        "Dodaj kakao (4 g) i miód (10 g) i mieszaj, aż kolor będzie jednolity.",
+        "Na wierzch nałóż masło orzechowe (8 g).",
+        "Przełóż do pojemnika „dziś 19:00 — kolacja”.",
+        "▸ Kanapki z jajkiem na twardo i serem",
+        "Weź 1 szt. ugotowanych jajek z garnka z zimną wodą.",
+        "Jajka pokrój w plastry.",
+        "Chleb (1 kromka, 35 g) posmaruj cienko musztardą (8 g), połóż ser (1 plaster, 20 g), na to plastry jajka. Posól i popieprz szczyptą.",
+        "Ogórka kiszonego (32 g) pokrój w plasterki i ułóż na wierzchu. Do boxa zawiń każdą kanapkę w folię.",
         "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
-        "▸ Box: sałatka jajeczna z kukurydzą",
-        "Weź 2 szt. ugotowanych jajek z garnka z zimną wodą.",
-        "Jajka pokrój w kostkę ok. 1 cm. Kukurydzę (50 g) odsącz z zalewy na sitku.",
-        "W misce wymieszaj jajka, kukurydzę, jogurt (40 g) i musztardę (8 g). Dopraw szczyptą soli, pieprzu i słodkiej papryki.",
-        "Przełóż do pojemnika, chleb (1 kromka, 35 g) zapakuj osobno. W lodówce wytrzyma 2 dni.",
-        "Przełóż do pojemnika „dziś 19:15 — kolacja”.",
-        "▸ Naleśniki ze skyrem i kremem",
-        "Rozkłóć jajko (1 szt., 55 g) z mlekiem (25 ml) i 150 ml wody, dosyp mąkę (25 g) i słodzik (0 g). Ciasto ma być rzadkie jak śmietanka.",
-        "Smaż cienkie naleśniki na mocno rozgrzanej patelni, po ok. minucie z każdej strony. Wyjdą 3-4 sztuki.",
-        "Skyr (1 kubek, 150 g) rozsmaruj po naleśniku, zwiń w rulon.",
-        "Na wierzch krem do smarowania (15 g).",
+        "▸ Twaróg z bananem i miodem",
+        "Twaróg (200 g) włóż do miski, dolej mleko (55 ml) i rozgniataj widelcem ok. minuty na krem.",
+        "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
+        "Polej miodem (1 łyżka, 20 g) i posyp orzechami (11 g).",
+        "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
         "To zjadasz od razu, na koniec bloku.",
+        "▸ Wróć do garnka: Makaron z wołowiną i pieczarkami w sosie",
         "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
       ],
       "jak": "kuchnia",
-      "czas_min": 40
+      "czas_min": 38
     },
     {
       "czas": "22:30",
       "tytul": "Telefon w dol",
       "ikona": "📵",
       "ping": false,
-      "opis": "Ekran w dol. Sen to polowa efektu redukcji."
+      "opis": "Ekran w dol."
     },
     {
       "czas": "23:00",
       "tytul": "Sen",
       "ikona": "😴",
       "ping": false,
-      "opis": "Siedem-osiem godzin. Przy krotszym snie glod nastepnego dnia jest wyrazny."
+      "opis": "Siedem-osiem godzin."
     }
   ],
   "zakupy": {
@@ -990,10 +1001,6 @@
       "ilosc": 0.2,
       "do": "2027-07-05"
     },
-    "pieczarki": {
-      "ilosc": 240.0,
-      "do": "2026-12-21"
-    },
     "chleb": {
       "ilosc": 7,
       "do": "2026-12-29"
@@ -1004,81 +1011,15 @@
     }
   },
   "trening": {
-    "rodzaj": "glowny",
+    "rodzaj": "wolne",
     "trening": {
-      "id": "fbw_a",
-      "nazwa": "Poniedzialek — cale cialo A (posladki i gora)",
-      "czas_min": 50,
-      "blok": "Blok 2 — Fundament",
-      "blok_opis": "Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar.",
-      "zapas": "2 powtorzenia w zapasie",
-      "rozgrzewka": [
-        "5 minut marszu na biezni albo orbitreku — ma ci sie zrobic cieplo, nie masz sie zmeczyc.",
-        "Krazenia bioder, ramion i 10 przysiadow bez ciezaru.",
-        "Dwa pierwsze cwiczenia treningu: seria 30% ciezaru na 8-12 powtorzen, potem 50% na 8, potem 75% na 2-3.",
-        "Pozostale cwiczenia: jedna seria 50% ciezaru na 5-6 powtorzen i od razu seria robocza."
-      ],
-      "cwiczenia": [
-        {
-          "nazwa": "Hip thrust ze sztanga",
-          "serie": 3,
-          "powt": "8-12",
-          "przerwa": "2-3 min",
-          "wskazowka": "Plecy oparte o lawke tuz pod lopatkami, stopy na szerokosc bioder. Wypychasz biodra do gory, na gorze mocno sciskasz posladki i zatrzymujesz na sekunde. Zebra w dol, nie wyginaj pleców.",
-          "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
-        },
-        {
-          "nazwa": "Wypychanie nogami na suwnicy",
-          "serie": 3,
-          "powt": "10-12",
-          "przerwa": "2-3 min",
-          "wskazowka": "Stopy na srodku platformy na szerokosc bioder. Schodzisz, az kolana sa pod katem prostym, plecy caly czas przylegaja do oparcia. Nie prostujesz kolan do konca na gorze.",
-          "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
-        },
-        {
-          "nazwa": "Sciaganie drazka wyciagu gornego",
-          "serie": 3,
-          "powt": "10-12",
-          "przerwa": "2 min",
-          "wskazowka": "Chwyt troche szerszy niz barki. Ciagniesz drazek do gornej czesci klatki, lokcie w dol, lopatki schodza do tylu i w dol. Nie odchylaj sie mocno do tylu.",
-          "serie_wstepne": "50% × 5-6"
-        },
-        {
-          "nazwa": "Wyciskanie hantli na lawce skosnej",
-          "serie": 3,
-          "powt": "10-12",
-          "przerwa": "2 min",
-          "wskazowka": "Lawka pod katem 30 stopni, hantle schodza do poziomu klatki, lokcie ok. 45 stopni od tulowia.",
-          "serie_wstepne": "50% × 5-6"
-        },
-        {
-          "nazwa": "Wznosy bokiem hantlami",
-          "serie": 3,
-          "powt": "12-15",
-          "przerwa": "1,5 min",
-          "wskazowka": "Lekkie hantle, unosisz na boki do wysokosci barkow, lokcie lekko ugiete. Bez bujania tulowiem.",
-          "serie_wstepne": "50% × 5-6",
-          "seria_laczona": "Prostowanie ramion na wyciagu"
-        },
-        {
-          "nazwa": "Prostowanie ramion na wyciagu",
-          "serie": 3,
-          "powt": "12-15",
-          "przerwa": "1,5 min",
-          "wskazowka": "Lokcie przy tulowiu, ruszaja tylko przedramiona. Na dole przez sekunde napinasz triceps.",
-          "serie_wstepne": "50% × 5-6",
-          "seria_laczona": "Wznosy bokiem hantlami"
-        },
-        {
-          "nazwa": "Plank",
-          "serie": 3,
-          "powt": "30-45 s",
-          "przerwa": "1 min",
-          "wskazowka": "Lokcie pod barkami, posladki napiete, biodra w linii z plecami. Jak biodra opadaja — koniec serii.",
-          "serie_wstepne": "50% × 5-6"
-        }
-      ],
-      "finisz": "Każda seria kończy się z zapasem: 2 powtorzenia w zapasie. Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar."
+      "nazwa": "Dzien bez silowni",
+      "zasada": "Ruch, ktory nie meczy: marsz, rower, basen.",
+      "mikro": [
+        "Spacer 30-45 minut (cel 9000 krokow)",
+        "5 minut rozciagania bioder i plecow",
+        "Dwa litry wody"
+      ]
     }
   },
   "nawyki": [
@@ -3748,9 +3689,9 @@
     "start": "2026-10-27",
     "final": "2027-06-26",
     "final_nazwa": "Poczatek wakacji",
-    "tydzien": 8,
-    "dzien": 56,
-    "dni_do_finalu": 187,
+    "tydzien": 9,
+    "dzien": 57,
+    "dni_do_finalu": 186,
     "faza": {
       "id": "F1",
       "nazwa": "Redukcja",
@@ -3802,7 +3743,7 @@
       }
     ]
   },
-  "slowo": "Dziś forma buduje się w nocy: woda, boxy i drzemki zgodnie z planem.",
+  "slowo": "Mięśnie nie wiedzą, czy masz dobry dzień. Wiedzą tylko, czy przyszedłeś.",
   "analiza": {
     "pomiary": [],
     "sila": {
@@ -3943,7 +3884,7 @@
       "id": "pierwszy_trening",
       "nazwa": "Pierwszy trening",
       "opis": "Zapisany pierwszy trening. Najtrudniejszy za tobą.",
-      "zdobyta": "2026-12-21"
+      "zdobyta": "2026-12-22"
     },
     {
       "id": "treningi_10",
@@ -4021,13 +3962,13 @@
       "id": "wioslo_40",
       "nazwa": "Wiosłowanie 40 kg",
       "opis": "Plecy zaczynają robić szerokość.",
-      "zdobyta": "2026-12-21"
+      "zdobyta": "2026-12-22"
     },
     {
       "id": "wioslo_50",
       "nazwa": "Wiosłowanie 50 kg",
       "opis": "Poziom, którego nie ma większość ludzi na siłowni.",
-      "zdobyta": "2026-12-21"
+      "zdobyta": "2026-12-22"
     },
     {
       "id": "pompki_20",
@@ -4057,7 +3998,7 @@
       "id": "dzien_30",
       "nazwa": "Miesiąc w planie",
       "opis": "30 dni od startu.",
-      "zdobyta": "2026-12-21"
+      "zdobyta": "2026-12-22"
     },
     {
       "id": "dzien_100",
@@ -4075,499 +4016,8 @@
   "minimum": false,
   "dni": [
     {
-      "data": "2026-12-14",
-      "przesuniecie": -7,
-      "typ": 0,
-      "zrodlo": "zapis",
-      "nazwa_typu": "SILOWNIA",
-      "emoji": "🏋️",
-      "opis_typu": "Trening po pracy. Przed nim lzejszy posilek, po nim najwiekszy.",
-      "agenda": [
-        {
-          "czas": "06:45",
-          "tytul": "Pobudka",
-          "ikona": "⏰",
-          "ping": false,
-          "opis": "Toaleta — za 5 minut waga, wiec jeszcze nic nie pij."
-        },
-        {
-          "czas": "06:50",
-          "tytul": "Waga",
-          "ikona": "⚖️",
-          "ping": false,
-          "opis": "Na czczo, po toalecie, w bielieznie. Liczy sie srednia z 7 dni, nie jeden dzien.",
-          "akcja": "waga"
-        },
-        {
-          "czas": "07:15",
-          "tytul": "Sniadanie",
-          "ikona": "🍳",
-          "ping": false,
-          "opis": "Pierwszy posilek dnia, spokojnie.",
-          "slot": "sniadanie",
-          "posilek": "Shake białkowy z bananem",
-          "posilek_id": "q_shake",
-          "porcja": 1.0,
-          "makra": {
-            "kcal": 383,
-            "bialko": 38,
-            "tluszcz": 14,
-            "wegle": 27
-          },
-          "skladniki": [
-            {
-              "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
-              "ile": "40 g",
-              "g": 40,
-              "kcal": 149,
-              "bialko": 32.8,
-              "tluszcz": 1.9,
-              "wegle": 0.7
-            },
-            {
-              "nazwa": "Banan",
-              "ile": "1 szt. (120 g)",
-              "g": 120,
-              "kcal": 106,
-              "bialko": 1.3,
-              "tluszcz": 0.4,
-              "wegle": 24.2
-            },
-            {
-              "nazwa": "Orzechy / migdały",
-              "ile": "20 g",
-              "g": 20,
-              "kcal": 128,
-              "bialko": 3.8,
-              "tluszcz": 11.4,
-              "wegle": 2.0
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 2,
-          "kroki": [
-            "Do shakera wsyp odżywkę (40 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
-            "Banana (1 szt., 120 g) i orzechy (20 g) weź osobno — zjadasz obok shake'a.",
-            "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "11:30",
-          "tytul": "Drugi posilek",
-          "ikona": "🥪",
-          "ping": false,
-          "opis": "Zjedz zanim zglodniejesz — po poludniu latwiej o podjadanie.",
-          "slot": "drugi",
-          "posilek": "Twaróg z bananem i miodem",
-          "posilek_id": "q_twarog_banan",
-          "porcja": 0.6,
-          "makra": {
-            "kcal": 336,
-            "bialko": 24,
-            "tluszcz": 10,
-            "wegle": 39
-          },
-          "skladniki": [
-            {
-              "nazwa": "Twaróg półtłusty",
-              "ile": "110 g",
-              "g": 110,
-              "kcal": 146,
-              "bialko": 20.6,
-              "tluszcz": 5.2,
-              "wegle": 4.1
-            },
-            {
-              "nazwa": "Banan",
-              "ile": "1 szt. (120 g)",
-              "g": 120,
-              "kcal": 106,
-              "bialko": 1.3,
-              "tluszcz": 0.4,
-              "wegle": 24.2
-            },
-            {
-              "nazwa": "Miód",
-              "ile": "10 g",
-              "g": 10,
-              "kcal": 30,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 8.2
-            },
-            {
-              "nazwa": "Orzechy / migdały",
-              "ile": "6 g",
-              "g": 6,
-              "kcal": 38,
-              "bialko": 1.1,
-              "tluszcz": 3.4,
-              "wegle": 0.6
-            },
-            {
-              "nazwa": "Mleko 2%",
-              "ile": "30 ml",
-              "g": 30,
-              "kcal": 15,
-              "bialko": 1.0,
-              "tluszcz": 0.6,
-              "wegle": 1.4
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 4,
-          "kroki": [
-            "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Twaróg (110 g) włóż do miski, dolej mleko (30 ml) i rozgniataj widelcem ok. minuty na krem.",
-            "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
-            "Polej miodem (10 g) i posyp orzechami (6 g).",
-            "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "15:30",
-          "tytul": "Posilek przed silownia",
-          "ikona": "🍽️",
-          "ping": false,
-          "opis": "Lzejszy, z weglami — ma dac energie, nie ciazyc.",
-          "slot": "obiad",
-          "posilek": "Makaron bolognese na wołowinie",
-          "posilek_id": "b_bolo",
-          "porcja": 1.0,
-          "makra": {
-            "kcal": 567,
-            "bialko": 32,
-            "tluszcz": 22,
-            "wegle": 56
-          },
-          "skladniki": [
-            {
-              "nazwa": "Wołowina świeżo mielona (z lady)",
-              "ile": "115 g",
-              "g": 117,
-              "kcal": 251,
-              "bialko": 21.7,
-              "tluszcz": 17.5,
-              "wegle": 0.0
-            },
-            {
-              "nazwa": "Makaron (świderki/penne)",
-              "ile": "55 g",
-              "g": 56,
-              "kcal": 199,
-              "bialko": 6.7,
-              "tluszcz": 0.8,
-              "wegle": 40.3
-            },
-            {
-              "nazwa": "Passata pomidorowa",
-              "ile": "115 g",
-              "g": 117,
-              "kcal": 36,
-              "bialko": 1.6,
-              "tluszcz": 0.2,
-              "wegle": 6.5
-            },
-            {
-              "nazwa": "Koncentrat pomidorowy",
-              "ile": "14 g",
-              "g": 14,
-              "kcal": 13,
-              "bialko": 0.6,
-              "tluszcz": 0.1,
-              "wegle": 2.4
-            },
-            {
-              "nazwa": "Cebula",
-              "ile": "47 g",
-              "g": 47,
-              "kcal": 19,
-              "bialko": 0.5,
-              "tluszcz": 0.0,
-              "wegle": 3.5
-            },
-            {
-              "nazwa": "Marchew",
-              "ile": "37 g",
-              "g": 37,
-              "kcal": 15,
-              "bialko": 0.3,
-              "tluszcz": 0.1,
-              "wegle": 2.6
-            },
-            {
-              "nazwa": "Czosnek",
-              "ile": "4 g",
-              "g": 4,
-              "kcal": 5,
-              "bialko": 0.2,
-              "tluszcz": 0.0,
-              "wegle": 1.1
-            },
-            {
-              "nazwa": "Olej rzepakowy",
-              "ile": "4 ml",
-              "g": 4,
-              "kcal": 29,
-              "bialko": 0.0,
-              "tluszcz": 3.2,
-              "wegle": 0.0
-            }
-          ],
-          "jak": "odgrzewanie",
-          "czas_min": 4,
-          "kroki": [
-            "Wyjmij jeden pojemnik z lodówki — to cała porcja na dziś, odważona w dniu gotowania.",
-            "Odgrzej: mikrofala 2,5 min, wymieszać w połowie.",
-            "Przechowywanie: lodówka, 3 dni w pojemnikach."
-          ]
-        },
-        {
-          "czas": "17:00",
-          "tytul": "SILOWNIA",
-          "ikona": "🏋️",
-          "ping": false,
-          "opis": "Rozgrzewka 5 minut, potem plan z panelu. Zapisuj ciezary.",
-          "akcja": "trening_glowny"
-        },
-        {
-          "czas": "18:30",
-          "tytul": "Marsz na biezni",
-          "ikona": "🚶",
-          "ping": false,
-          "opis": "20 minut spokojnego marszu po treningu — spalone kalorie bez zmeczenia."
-        },
-        {
-          "czas": "19:15",
-          "tytul": "Kolacja",
-          "ikona": "🌙",
-          "ping": false,
-          "opis": "Najwiekszy posilek dnia, po treningu. Duzo bialka.",
-          "slot": "kolacja",
-          "posilek": "Deser: sernik na zimno w kubku (bez pieczenia)",
-          "posilek_id": "d_sernik",
-          "porcja": 0.6,
-          "makra": {
-            "kcal": 409,
-            "bialko": 41,
-            "tluszcz": 10,
-            "wegle": 38
-          },
-          "skladniki": [
-            {
-              "nazwa": "Twaróg półtłusty",
-              "ile": "120 g",
-              "g": 120,
-              "kcal": 160,
-              "bialko": 22.4,
-              "tluszcz": 5.6,
-              "wegle": 4.4
-            },
-            {
-              "nazwa": "Skyr naturalny (kubek 150 g)",
-              "ile": "1 kubek (150 g)",
-              "g": 150,
-              "kcal": 96,
-              "bialko": 17.2,
-              "tluszcz": 0.3,
-              "wegle": 5.7
-            },
-            {
-              "nazwa": "Miód",
-              "ile": "10 g",
-              "g": 10,
-              "kcal": 30,
-              "bialko": 0.0,
-              "tluszcz": 0.0,
-              "wegle": 8.2
-            },
-            {
-              "nazwa": "Jabłko",
-              "ile": "1 szt. (170 g)",
-              "g": 170,
-              "kcal": 85,
-              "bialko": 0.5,
-              "tluszcz": 0.3,
-              "wegle": 19.4
-            },
-            {
-              "nazwa": "Orzechy / migdały",
-              "ile": "6 g",
-              "g": 6,
-              "kcal": 38,
-              "bialko": 1.1,
-              "tluszcz": 3.4,
-              "wegle": 0.6
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 6,
-          "kroki": [
-            "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Twaróg (120 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-            "Dodaj miód (10 g) i wymieszaj.",
-            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (6 g).",
-            "Wstaw na co najmniej godzinę do lodówki.",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "20:00",
-          "tytul": "KUCHNIA — 20 minut",
-          "ikona": "🍳",
-          "ping": false,
-          "opis": "Przygotujesz: Shake białkowy z bananem, Twaróg z bananem i miodem, Deser: sernik na zimno w kubku (bez pieczenia). Potem do jutra tylko sięgasz do lodówki.",
-          "akcja": "kuchnia",
-          "kroki": [
-            "Wyjmij wszystko na blat, zanim zaczniesz: banan 2 szt. (240 g), jabłko 1 szt. (170 g), miód 1 łyżka (20 g), mleko 2% 30 ml, odżywka białkowa wpc 80 40 g, orzechy / migdały 32 g, skyr naturalny 1 kubek (150 g), twaróg półtłusty 230 g.",
-            "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:15 — kolacja.",
-            "▸ Twaróg z bananem i miodem",
-            "Twaróg (110 g) włóż do miski, dolej mleko (30 ml) i rozgniataj widelcem ok. minuty na krem.",
-            "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
-            "Polej miodem (10 g) i posyp orzechami (6 g).",
-            "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
-            "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
-            "▸ Deser: sernik na zimno w kubku (bez pieczenia)",
-            "Twaróg (120 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-            "Dodaj miód (10 g) i wymieszaj.",
-            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (6 g).",
-            "Wstaw na co najmniej godzinę do lodówki.",
-            "Przełóż do pojemnika „dziś 19:15 — kolacja”.",
-            "▸ Shake białkowy z bananem",
-            "Do shakera wsyp odżywkę (40 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
-            "Banana (1 szt., 120 g) i orzechy (20 g) weź osobno — zjadasz obok shake'a.",
-            "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
-            "To zjadasz od razu, na koniec bloku.",
-            "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
-          ],
-          "jak": "kuchnia",
-          "czas_min": 12
-        },
-        {
-          "czas": "22:30",
-          "tytul": "Telefon w dol",
-          "ikona": "📵",
-          "ping": false,
-          "opis": "Ekran w dol. Sen to polowa efektu redukcji."
-        },
-        {
-          "czas": "23:00",
-          "tytul": "Sen",
-          "ikona": "😴",
-          "ping": false,
-          "opis": "Siedem-osiem godzin. Przy krotszym snie glod nastepnego dnia jest wyrazny."
-        }
-      ],
-      "makra": {
-        "kcal": 1695,
-        "bialko": 135,
-        "tluszcz": 56,
-        "wegle": 160
-      },
-      "dobitka": 0,
-      "dodatek_w": [],
-      "poza_planem": [],
-      "lzejszy": false,
-      "cel": {
-        "kcal": 1700,
-        "bialko": 130,
-        "tluszcz": 60,
-        "wegle": 160
-      },
-      "slowo": "Najlepsza pora na trening była rano. Druga najlepsza jest teraz.",
-      "faza": "Redukcja",
-      "tydzien": 7,
-      "nadwyzka": 0,
-      "odhaczone": {},
-      "waga": null,
-      "kroki": null,
-      "serie": [],
-      "trening": {
-        "rodzaj": "glowny",
-        "trening": {
-          "id": "fbw_a",
-          "nazwa": "Poniedzialek — cale cialo A (posladki i gora)",
-          "czas_min": 50,
-          "blok": "Blok 2 — Fundament",
-          "blok_opis": "Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar.",
-          "zapas": "2 powtorzenia w zapasie",
-          "rozgrzewka": [
-            "5 minut marszu na biezni albo orbitreku — ma ci sie zrobic cieplo, nie masz sie zmeczyc.",
-            "Krazenia bioder, ramion i 10 przysiadow bez ciezaru.",
-            "Dwa pierwsze cwiczenia treningu: seria 30% ciezaru na 8-12 powtorzen, potem 50% na 8, potem 75% na 2-3.",
-            "Pozostale cwiczenia: jedna seria 50% ciezaru na 5-6 powtorzen i od razu seria robocza."
-          ],
-          "cwiczenia": [
-            {
-              "nazwa": "Hip thrust ze sztanga",
-              "serie": 3,
-              "powt": "8-12",
-              "przerwa": "2-3 min",
-              "wskazowka": "Plecy oparte o lawke tuz pod lopatkami, stopy na szerokosc bioder. Wypychasz biodra do gory, na gorze mocno sciskasz posladki i zatrzymujesz na sekunde. Zebra w dol, nie wyginaj pleców.",
-              "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
-            },
-            {
-              "nazwa": "Wypychanie nogami na suwnicy",
-              "serie": 3,
-              "powt": "10-12",
-              "przerwa": "2-3 min",
-              "wskazowka": "Stopy na srodku platformy na szerokosc bioder. Schodzisz, az kolana sa pod katem prostym, plecy caly czas przylegaja do oparcia. Nie prostujesz kolan do konca na gorze.",
-              "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
-            },
-            {
-              "nazwa": "Sciaganie drazka wyciagu gornego",
-              "serie": 3,
-              "powt": "10-12",
-              "przerwa": "2 min",
-              "wskazowka": "Chwyt troche szerszy niz barki. Ciagniesz drazek do gornej czesci klatki, lokcie w dol, lopatki schodza do tylu i w dol. Nie odchylaj sie mocno do tylu.",
-              "serie_wstepne": "50% × 5-6"
-            },
-            {
-              "nazwa": "Wyciskanie hantli na lawce skosnej",
-              "serie": 3,
-              "powt": "10-12",
-              "przerwa": "2 min",
-              "wskazowka": "Lawka pod katem 30 stopni, hantle schodza do poziomu klatki, lokcie ok. 45 stopni od tulowia.",
-              "serie_wstepne": "50% × 5-6"
-            },
-            {
-              "nazwa": "Wznosy bokiem hantlami",
-              "serie": 3,
-              "powt": "12-15",
-              "przerwa": "1,5 min",
-              "wskazowka": "Lekkie hantle, unosisz na boki do wysokosci barkow, lokcie lekko ugiete. Bez bujania tulowiem.",
-              "serie_wstepne": "50% × 5-6",
-              "seria_laczona": "Prostowanie ramion na wyciagu"
-            },
-            {
-              "nazwa": "Prostowanie ramion na wyciagu",
-              "serie": 3,
-              "powt": "12-15",
-              "przerwa": "1,5 min",
-              "wskazowka": "Lokcie przy tulowiu, ruszaja tylko przedramiona. Na dole przez sekunde napinasz triceps.",
-              "serie_wstepne": "50% × 5-6",
-              "seria_laczona": "Wznosy bokiem hantlami"
-            },
-            {
-              "nazwa": "Plank",
-              "serie": 3,
-              "powt": "30-45 s",
-              "przerwa": "1 min",
-              "wskazowka": "Lokcie pod barkami, posladki napiete, biodra w linii z plecami. Jak biodra opadaja — koniec serii.",
-              "serie_wstepne": "50% × 5-6"
-            }
-          ],
-          "finisz": "Każda seria kończy się z zapasem: 2 powtorzenia w zapasie. Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar."
-        }
-      }
-    },
-    {
       "data": "2026-12-15",
-      "przesuniecie": -6,
+      "przesuniecie": -7,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -5050,7 +4500,7 @@
     },
     {
       "data": "2026-12-16",
-      "przesuniecie": -5,
+      "przesuniecie": -6,
       "typ": 0,
       "zrodlo": "zapis",
       "nazwa_typu": "SILOWNIA",
@@ -5532,7 +4982,7 @@
     },
     {
       "data": "2026-12-17",
-      "przesuniecie": -4,
+      "przesuniecie": -5,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -5979,7 +5429,7 @@
     },
     {
       "data": "2026-12-18",
-      "przesuniecie": -3,
+      "przesuniecie": -4,
       "typ": 0,
       "zrodlo": "zapis",
       "nazwa_typu": "SILOWNIA",
@@ -6472,7 +5922,7 @@
     },
     {
       "data": "2026-12-19",
-      "przesuniecie": -2,
+      "przesuniecie": -3,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -6913,7 +6363,7 @@
     },
     {
       "data": "2026-12-20",
-      "przesuniecie": -1,
+      "przesuniecie": -2,
       "typ": 1,
       "zrodlo": "zapis",
       "nazwa_typu": "WOLNE",
@@ -7356,9 +6806,9 @@
     },
     {
       "data": "2026-12-21",
-      "przesuniecie": 0,
+      "przesuniecie": -1,
       "typ": 0,
-      "zrodlo": "dzis",
+      "zrodlo": "zapis",
       "nazwa_typu": "SILOWNIA",
       "emoji": "🏋️",
       "opis_typu": "Trening po pracy. Przed nim lzejszy posilek, po nim najwiekszy.",
@@ -7867,9 +7317,9 @@
     },
     {
       "data": "2026-12-22",
-      "przesuniecie": 1,
+      "przesuniecie": 0,
       "typ": 1,
-      "zrodlo": "plan",
+      "zrodlo": "dzis",
       "nazwa_typu": "WOLNE",
       "emoji": "🚶",
       "opis_typu": "Bez silowni. Spacer 30-45 minut i spokojny dzien.",
@@ -8323,7 +7773,7 @@
     },
     {
       "data": "2026-12-23",
-      "przesuniecie": 2,
+      "przesuniecie": 1,
       "typ": 0,
       "zrodlo": "prognoza",
       "nazwa_typu": "SILOWNIA",
@@ -8823,7 +8273,7 @@
     },
     {
       "data": "2026-12-24",
-      "przesuniecie": 3,
+      "przesuniecie": 2,
       "typ": 1,
       "zrodlo": "prognoza",
       "nazwa_typu": "WOLNE",
@@ -9254,7 +8704,7 @@
     },
     {
       "data": "2026-12-25",
-      "przesuniecie": 4,
+      "przesuniecie": 3,
       "typ": 0,
       "zrodlo": "prognoza",
       "nazwa_typu": "SILOWNIA",
@@ -9768,7 +9218,7 @@
     },
     {
       "data": "2026-12-26",
-      "przesuniecie": 5,
+      "przesuniecie": 4,
       "typ": 1,
       "zrodlo": "prognoza",
       "nazwa_typu": "WOLNE",
@@ -10211,7 +9661,7 @@
     },
     {
       "data": "2026-12-27",
-      "przesuniecie": 6,
+      "przesuniecie": 5,
       "typ": 1,
       "zrodlo": "prognoza",
       "nazwa_typu": "WOLNE",
@@ -10620,6 +10070,519 @@
             "5 minut rozciagania bioder i plecow",
             "Dwa litry wody"
           ]
+        }
+      }
+    },
+    {
+      "data": "2026-12-28",
+      "przesuniecie": 6,
+      "typ": 0,
+      "zrodlo": "prognoza",
+      "nazwa_typu": "SILOWNIA",
+      "emoji": "🏋️",
+      "opis_typu": "Trening po pracy. Przed nim lzejszy posilek, po nim najwiekszy.",
+      "agenda": [
+        {
+          "czas": "06:45",
+          "tytul": "Pobudka",
+          "ikona": "⏰",
+          "ping": false,
+          "opis": "Toaleta — za 5 minut waga, wiec jeszcze nic nie pij."
+        },
+        {
+          "czas": "06:50",
+          "tytul": "Waga",
+          "ikona": "⚖️",
+          "ping": false,
+          "opis": "Na czczo, po toalecie, w bielieznie. Liczy sie srednia z 7 dni, nie jeden dzien.",
+          "akcja": "waga"
+        },
+        {
+          "czas": "07:15",
+          "tytul": "Sniadanie",
+          "ikona": "🍳",
+          "ping": false,
+          "opis": "Pierwszy posilek dnia, spokojnie.",
+          "slot": "sniadanie",
+          "posilek": "Twaróg z bananem i miodem",
+          "posilek_id": "q_twarog_banan",
+          "porcja": 0.5,
+          "makra": {
+            "kcal": 300,
+            "bialko": 20,
+            "tluszcz": 8,
+            "wegle": 37
+          },
+          "skladniki": [
+            {
+              "nazwa": "Twaróg półtłusty",
+              "ile": "90 g",
+              "g": 90,
+              "kcal": 120,
+              "bialko": 16.8,
+              "tluszcz": 4.2,
+              "wegle": 3.3
+            },
+            {
+              "nazwa": "Banan",
+              "ile": "1 szt. (120 g)",
+              "g": 120,
+              "kcal": 106,
+              "bialko": 1.3,
+              "tluszcz": 0.4,
+              "wegle": 24.2
+            },
+            {
+              "nazwa": "Miód",
+              "ile": "10 g",
+              "g": 10,
+              "kcal": 30,
+              "bialko": 0.0,
+              "tluszcz": 0.0,
+              "wegle": 8.2
+            },
+            {
+              "nazwa": "Orzechy / migdały",
+              "ile": "5 g",
+              "g": 5,
+              "kcal": 32,
+              "bialko": 1.0,
+              "tluszcz": 2.9,
+              "wegle": 0.5
+            },
+            {
+              "nazwa": "Mleko 2%",
+              "ile": "25 ml",
+              "g": 25,
+              "kcal": 12,
+              "bialko": 0.8,
+              "tluszcz": 0.5,
+              "wegle": 1.2
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 4,
+          "kroki": [
+            "Twaróg (90 g) włóż do miski, dolej mleko (25 ml) i rozgniataj widelcem ok. minuty na krem.",
+            "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
+            "Polej miodem (10 g) i posyp orzechami (5 g).",
+            "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "11:30",
+          "tytul": "Drugi posilek",
+          "ikona": "🥪",
+          "ping": false,
+          "opis": "Zjedz zanim zglodniejesz — po poludniu latwiej o podjadanie.",
+          "slot": "drugi",
+          "posilek": "Deser: sernik na zimno w kubku (bez pieczenia)",
+          "posilek_id": "d_sernik",
+          "porcja": 0.7,
+          "makra": {
+            "kcal": 442,
+            "bialko": 45,
+            "tluszcz": 11,
+            "wegle": 39
+          },
+          "skladniki": [
+            {
+              "nazwa": "Twaróg półtłusty",
+              "ile": "140 g",
+              "g": 140,
+              "kcal": 186,
+              "bialko": 26.2,
+              "tluszcz": 6.6,
+              "wegle": 5.2
+            },
+            {
+              "nazwa": "Skyr naturalny (kubek 150 g)",
+              "ile": "1 kubek (150 g)",
+              "g": 150,
+              "kcal": 96,
+              "bialko": 17.2,
+              "tluszcz": 0.3,
+              "wegle": 5.7
+            },
+            {
+              "nazwa": "Miód",
+              "ile": "10 g",
+              "g": 10,
+              "kcal": 30,
+              "bialko": 0.0,
+              "tluszcz": 0.0,
+              "wegle": 8.2
+            },
+            {
+              "nazwa": "Jabłko",
+              "ile": "1 szt. (170 g)",
+              "g": 170,
+              "kcal": 85,
+              "bialko": 0.5,
+              "tluszcz": 0.3,
+              "wegle": 19.4
+            },
+            {
+              "nazwa": "Orzechy / migdały",
+              "ile": "7 g",
+              "g": 7,
+              "kcal": 45,
+              "bialko": 1.3,
+              "tluszcz": 4.0,
+              "wegle": 0.7
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 6,
+          "kroki": [
+            "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+            "Twaróg (140 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
+            "Dodaj miód (10 g) i wymieszaj.",
+            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
+            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (7 g).",
+            "Wstaw na co najmniej godzinę do lodówki.",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "15:30",
+          "tytul": "Posilek przed silownia",
+          "ikona": "🍽️",
+          "ping": false,
+          "opis": "Lzejszy, z weglami — ma dac energie, nie ciazyc.",
+          "slot": "obiad",
+          "posilek": "Makaron z wołowiną i pieczarkami w sosie",
+          "posilek_id": "b_pieczarkowy",
+          "porcja": 1.0,
+          "makra": {
+            "kcal": 620,
+            "bialko": 35,
+            "tluszcz": 31,
+            "wegle": 48
+          },
+          "skladniki": [
+            {
+              "nazwa": "Wołowina świeżo mielona (z lady)",
+              "ile": "115 g",
+              "g": 117,
+              "kcal": 251,
+              "bialko": 21.7,
+              "tluszcz": 17.5,
+              "wegle": 0.0
+            },
+            {
+              "nazwa": "Pieczarki",
+              "ile": "95 g",
+              "g": 93,
+              "kcal": 21,
+              "bialko": 2.9,
+              "tluszcz": 0.3,
+              "wegle": 2.1
+            },
+            {
+              "nazwa": "Śmietana 18%",
+              "ile": "35 ml",
+              "g": 35,
+              "kcal": 64,
+              "bialko": 0.9,
+              "tluszcz": 6.3,
+              "wegle": 1.2
+            },
+            {
+              "nazwa": "Makaron (świderki/penne)",
+              "ile": "55 g",
+              "g": 56,
+              "kcal": 199,
+              "bialko": 6.7,
+              "tluszcz": 0.8,
+              "wegle": 40.3
+            },
+            {
+              "nazwa": "Cebula",
+              "ile": "47 g",
+              "g": 47,
+              "kcal": 19,
+              "bialko": 0.5,
+              "tluszcz": 0.0,
+              "wegle": 3.5
+            },
+            {
+              "nazwa": "Czosnek",
+              "ile": "4 g",
+              "g": 4,
+              "kcal": 5,
+              "bialko": 0.2,
+              "tluszcz": 0.0,
+              "wegle": 1.1
+            },
+            {
+              "nazwa": "Ser żółty starty",
+              "ile": "9 g",
+              "g": 9,
+              "kcal": 33,
+              "bialko": 2.4,
+              "tluszcz": 2.5,
+              "wegle": 0.0
+            },
+            {
+              "nazwa": "Olej rzepakowy",
+              "ile": "4 ml",
+              "g": 4,
+              "kcal": 29,
+              "bialko": 0.0,
+              "tluszcz": 3.2,
+              "wegle": 0.0
+            }
+          ],
+          "jak": "odgrzewanie",
+          "czas_min": 4,
+          "kroki": [
+            "Wyjmij jeden pojemnik z lodówki — to cała porcja na dziś, odważona w dniu gotowania.",
+            "Odgrzej: mikrofala 2,5 min, dolej łyżkę wody.",
+            "Przechowywanie: lodówka, 3 dni."
+          ]
+        },
+        {
+          "czas": "17:00",
+          "tytul": "SILOWNIA",
+          "ikona": "🏋️",
+          "ping": false,
+          "opis": "Rozgrzewka 5 minut, potem plan z panelu. Zapisuj ciezary.",
+          "akcja": "trening_glowny"
+        },
+        {
+          "czas": "18:30",
+          "tytul": "Marsz na biezni",
+          "ikona": "🚶",
+          "ping": false,
+          "opis": "20 minut spokojnego marszu po treningu — spalone kalorie bez zmeczenia."
+        },
+        {
+          "czas": "19:15",
+          "tytul": "Kolacja",
+          "ikona": "🌙",
+          "ping": false,
+          "opis": "Najwiekszy posilek dnia, po treningu. Duzo bialka.",
+          "slot": "kolacja",
+          "posilek": "Sałatka jajeczna z kukurydzą i majonezem",
+          "posilek_id": "q_jajka_majonez",
+          "porcja": 0.5,
+          "makra": {
+            "kcal": 362,
+            "bialko": 19,
+            "tluszcz": 18,
+            "wegle": 29
+          },
+          "skladniki": [
+            {
+              "nazwa": "Jaja",
+              "ile": "2 szt. (110 g)",
+              "g": 110,
+              "kcal": 157,
+              "bialko": 13.9,
+              "tluszcz": 10.5,
+              "wegle": 0.8
+            },
+            {
+              "nazwa": "Kukurydza konserwowa",
+              "ile": "75 g",
+              "g": 75,
+              "kcal": 62,
+              "bialko": 2.0,
+              "tluszcz": 1.0,
+              "wegle": 9.8
+            },
+            {
+              "nazwa": "Majonez sriracha",
+              "ile": "10 ml",
+              "g": 10,
+              "kcal": 52,
+              "bialko": 0.1,
+              "tluszcz": 5.3,
+              "wegle": 1.0
+            },
+            {
+              "nazwa": "Ogórek kiszony",
+              "ile": "32 g",
+              "g": 32,
+              "kcal": 4,
+              "bialko": 0.2,
+              "tluszcz": 0.1,
+              "wegle": 0.7
+            },
+            {
+              "nazwa": "Chleb pszenny (zwykły biały)",
+              "ile": "1 kromka (35 g)",
+              "g": 35,
+              "kcal": 88,
+              "bialko": 2.8,
+              "tluszcz": 1.0,
+              "wegle": 16.4
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 12,
+          "kroki": [
+            "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
+            "Jajka na twardo: 9 minut od wrzenia, potem zimna woda i obierz. Pokrój w kostkę.",
+            "Kukurydzę (75 g) odsącz na sitku, ogórki kiszone (32 g) pokrój w kostkę.",
+            "Wymieszaj z majonezem (10 ml), posól i popieprz.",
+            "Do pojemnika, chleb (1 kromka, 35 g) osobno.",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "20:00",
+          "tytul": "KUCHNIA — 20 minut",
+          "ikona": "🍳",
+          "ping": false,
+          "opis": "Przygotujesz: Twaróg z bananem i miodem, Deser: sernik na zimno w kubku (bez pieczenia), Sałatka jajeczna z kukurydzą i majonezem. Potem do jutra tylko sięgasz do lodówki.",
+          "akcja": "kuchnia",
+          "kroki": [
+            "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), chleb pszenny 1 kromka (35 g), jabłko 1 szt. (170 g), jaja 2 szt. (110 g), kukurydza konserwowa 75 g, majonez sriracha 10 ml, miód 1 łyżka (20 g), mleko 2% 25 ml, ogórek kiszony 32 g, orzechy / migdały 12 g, przyprawy 1 porcja (2 g), skyr naturalny 1 kubek (150 g), twaróg półtłusty 230 g.",
+            "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:15 — kolacja.",
+            "▸ Woda — postaw ją od razu, zanim zaczniesz resztę:",
+            "Jajka na twardo dla Sałatka jajeczna z kukurydzą i majonezem (2 szt.) — razem 2 szt.: w małym garnku zagotuj wodę, łyżką włóż jajka, gotuj 9 minut na średnim ogniu, odlej wrzątek i zalej zimną wodą. Obierzesz je przy daniach.",
+            "▸ Deser: sernik na zimno w kubku (bez pieczenia)",
+            "Twaróg (140 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
+            "Dodaj miód (10 g) i wymieszaj.",
+            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
+            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (7 g).",
+            "Wstaw na co najmniej godzinę do lodówki.",
+            "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
+            "▸ Sałatka jajeczna z kukurydzą i majonezem",
+            "Weź 2 szt. ugotowanych jajek z garnka z zimną wodą.",
+            "Kukurydzę (75 g) odsącz na sitku, ogórki kiszone (32 g) pokrój w kostkę.",
+            "Wymieszaj z majonezem (10 ml), posól i popieprz.",
+            "Do pojemnika, chleb (1 kromka, 35 g) osobno.",
+            "Przełóż do pojemnika „dziś 19:15 — kolacja”.",
+            "▸ Twaróg z bananem i miodem",
+            "Twaróg (90 g) włóż do miski, dolej mleko (25 ml) i rozgniataj widelcem ok. minuty na krem.",
+            "Banana (1 szt., 120 g) obierz i pokrój w plasterki na wierzch.",
+            "Polej miodem (10 g) i posyp orzechami (5 g).",
+            "Na zmianę: wszystko do zakręcanego pojemnika, banana weź w całości i pokrój przy jedzeniu.",
+            "To zjadasz od razu, na koniec bloku.",
+            "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
+          ],
+          "jak": "kuchnia",
+          "czas_min": 22
+        },
+        {
+          "czas": "22:30",
+          "tytul": "Telefon w dol",
+          "ikona": "📵",
+          "ping": false,
+          "opis": "Ekran w dol. Sen to polowa efektu redukcji."
+        },
+        {
+          "czas": "23:00",
+          "tytul": "Sen",
+          "ikona": "😴",
+          "ping": false,
+          "opis": "Siedem-osiem godzin. Przy krotszym snie glod nastepnego dnia jest wyrazny."
+        }
+      ],
+      "makra": {
+        "kcal": 1724,
+        "bialko": 119,
+        "tluszcz": 68,
+        "wegle": 153
+      },
+      "dobitka": 0,
+      "dodatek_w": [],
+      "poza_planem": [],
+      "lzejszy": false,
+      "cel": {
+        "kcal": 1700,
+        "bialko": 130,
+        "tluszcz": 60,
+        "wegle": 160
+      },
+      "slowo": "Nie porównuj swojego rozdziału 2 z czyimś rozdziałem 20.",
+      "faza": "Redukcja",
+      "tydzien": 9,
+      "nadwyzka": 0,
+      "odhaczone": {},
+      "waga": null,
+      "kroki": null,
+      "serie": [],
+      "trening": {
+        "rodzaj": "glowny",
+        "trening": {
+          "id": "fbw_a",
+          "nazwa": "Poniedzialek — cale cialo A (posladki i gora)",
+          "czas_min": 50,
+          "blok": "Blok 2 — Fundament",
+          "blok_opis": "Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar.",
+          "zapas": "2 powtorzenia w zapasie",
+          "rozgrzewka": [
+            "5 minut marszu na biezni albo orbitreku — ma ci sie zrobic cieplo, nie masz sie zmeczyc.",
+            "Krazenia bioder, ramion i 10 przysiadow bez ciezaru.",
+            "Dwa pierwsze cwiczenia treningu: seria 30% ciezaru na 8-12 powtorzen, potem 50% na 8, potem 75% na 2-3.",
+            "Pozostale cwiczenia: jedna seria 50% ciezaru na 5-6 powtorzen i od razu seria robocza."
+          ],
+          "cwiczenia": [
+            {
+              "nazwa": "Hip thrust ze sztanga",
+              "serie": 3,
+              "powt": "8-12",
+              "przerwa": "2-3 min",
+              "wskazowka": "Plecy oparte o lawke tuz pod lopatkami, stopy na szerokosc bioder. Wypychasz biodra do gory, na gorze mocno sciskasz posladki i zatrzymujesz na sekunde. Zebra w dol, nie wyginaj pleców.",
+              "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
+            },
+            {
+              "nazwa": "Wypychanie nogami na suwnicy",
+              "serie": 3,
+              "powt": "10-12",
+              "przerwa": "2-3 min",
+              "wskazowka": "Stopy na srodku platformy na szerokosc bioder. Schodzisz, az kolana sa pod katem prostym, plecy caly czas przylegaja do oparcia. Nie prostujesz kolan do konca na gorze.",
+              "serie_wstepne": "30% × 8-12, 50% × 8, 75% × 2-3"
+            },
+            {
+              "nazwa": "Sciaganie drazka wyciagu gornego",
+              "serie": 3,
+              "powt": "10-12",
+              "przerwa": "2 min",
+              "wskazowka": "Chwyt troche szerszy niz barki. Ciagniesz drazek do gornej czesci klatki, lokcie w dol, lopatki schodza do tylu i w dol. Nie odchylaj sie mocno do tylu.",
+              "serie_wstepne": "50% × 5-6"
+            },
+            {
+              "nazwa": "Wyciskanie hantli na lawce skosnej",
+              "serie": 3,
+              "powt": "10-12",
+              "przerwa": "2 min",
+              "wskazowka": "Lawka pod katem 30 stopni, hantle schodza do poziomu klatki, lokcie ok. 45 stopni od tulowia.",
+              "serie_wstepne": "50% × 5-6"
+            },
+            {
+              "nazwa": "Wznosy bokiem hantlami",
+              "serie": 3,
+              "powt": "12-15",
+              "przerwa": "1,5 min",
+              "wskazowka": "Lekkie hantle, unosisz na boki do wysokosci barkow, lokcie lekko ugiete. Bez bujania tulowiem.",
+              "serie_wstepne": "50% × 5-6",
+              "seria_laczona": "Prostowanie ramion na wyciagu"
+            },
+            {
+              "nazwa": "Prostowanie ramion na wyciagu",
+              "serie": 3,
+              "powt": "12-15",
+              "przerwa": "1,5 min",
+              "wskazowka": "Lokcie przy tulowiu, ruszaja tylko przedramiona. Na dole przez sekunde napinasz triceps.",
+              "serie_wstepne": "50% × 5-6",
+              "seria_laczona": "Wznosy bokiem hantlami"
+            },
+            {
+              "nazwa": "Plank",
+              "serie": 3,
+              "powt": "30-45 s",
+              "przerwa": "1 min",
+              "wskazowka": "Lokcie pod barkami, posladki napiete, biodra w linii z plecami. Jak biodra opadaja — koniec serii.",
+              "serie_wstepne": "50% × 5-6"
+            }
+          ],
+          "finisz": "Każda seria kończy się z zapasem: 2 powtorzenia w zapasie. Trzy serie i pierwsza progresja. Gdy zrobisz gore zakresu we wszystkich seriach, system podniesie ciezar."
         }
       }
     }
@@ -11240,61 +11203,19 @@
   "alternatywy": {
     "sniadanie": [
       {
-        "id": "q_tosty_skyr",
-        "nazwa": "Tosty z szynką i serem + skyr z masłem orzechowym",
-        "kcal": 589,
-        "bialko": 40,
-        "czas": 10,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_omlet_jablko",
-        "nazwa": "Omlet na słodko z jabłkiem i kremem",
-        "kcal": 576,
-        "bialko": 37,
-        "czas": 14,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_skyr_orzechy_xl",
-        "nazwa": "Duży skyr z bananem i masłem orzechowym",
-        "kcal": 520,
-        "bialko": 41,
-        "czas": 3,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_omlet_slony",
-        "nazwa": "Omlet na słono z cheddarem",
-        "kcal": 539,
+        "id": "q_jaja_szynka_grahamka",
+        "nazwa": "Jajka na twardo z szynką i grahamką",
+        "kcal": 500,
         "bialko": 36,
         "czas": 12,
         "bez_gotowania": false
-      }
-    ],
-    "drugi": [
+      },
       {
         "id": "q_skyr_orzechy_xl",
         "nazwa": "Duży skyr z bananem i masłem orzechowym",
         "kcal": 520,
         "bialko": 41,
         "czas": 3,
-        "bez_gotowania": false
-      },
-      {
-        "id": "d_twarog_kakao",
-        "nazwa": "Deser: twarożek kakaowy z masłem orzechowym",
-        "kcal": 476,
-        "bialko": 45,
-        "czas": 4,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_twarog_banan",
-        "nazwa": "Twaróg z bananem i miodem",
-        "kcal": 495,
-        "bialko": 39,
-        "czas": 4,
         "bez_gotowania": false
       },
       {
@@ -11303,6 +11224,48 @@
         "kcal": 511,
         "bialko": 35,
         "czas": 12,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_twarog",
+        "nazwa": "Twarożek na słodko z dżemem + pieczywo",
+        "kcal": 509,
+        "bialko": 44,
+        "czas": 4,
+        "bez_gotowania": false
+      }
+    ],
+    "drugi": [
+      {
+        "id": "q_jaja_szynka_grahamka",
+        "nazwa": "Jajka na twardo z szynką i grahamką",
+        "kcal": 500,
+        "bialko": 36,
+        "czas": 12,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_gofry",
+        "nazwa": "Gofry proteinowe z kremem",
+        "kcal": 511,
+        "bialko": 35,
+        "czas": 12,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_jajka_kukurydza",
+        "nazwa": "Box: sałatka jajeczna z kukurydzą",
+        "kcal": 480,
+        "bialko": 35,
+        "czas": 12,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_jogurt_orzechy",
+        "nazwa": "Jogurt grecki z orzechami i miodem",
+        "kcal": 461,
+        "bialko": 33,
+        "czas": 3,
         "bez_gotowania": false
       }
     ],
@@ -11342,35 +11305,35 @@
     ],
     "kolacja": [
       {
+        "id": "q_twarog",
+        "nazwa": "Twarożek na słodko z dżemem + pieczywo",
+        "kcal": 509,
+        "bialko": 44,
+        "czas": 4,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_serek_box",
+        "nazwa": "Box: serek wiejski + jajka na twardo + ogórki",
+        "kcal": 533,
+        "bialko": 46,
+        "czas": 12,
+        "bez_gotowania": false
+      },
+      {
+        "id": "q_jajka_kukurydza",
+        "nazwa": "Box: sałatka jajeczna z kukurydzą",
+        "kcal": 480,
+        "bialko": 35,
+        "czas": 12,
+        "bez_gotowania": false
+      },
+      {
         "id": "q_jaja_szynka_grahamka",
         "nazwa": "Jajka na twardo z szynką i grahamką",
         "kcal": 500,
         "bialko": 36,
         "czas": 12,
-        "bez_gotowania": false
-      },
-      {
-        "id": "q_kanapki_jajko",
-        "nazwa": "Kanapki z jajkiem na twardo i serem",
-        "kcal": 497,
-        "bialko": 31,
-        "czas": 12,
-        "bez_gotowania": false
-      },
-      {
-        "id": "d_twarog_kakao",
-        "nazwa": "Deser: twarożek kakaowy z masłem orzechowym",
-        "kcal": 476,
-        "bialko": 45,
-        "czas": 4,
-        "bez_gotowania": false
-      },
-      {
-        "id": "d_pudding",
-        "nazwa": "Deser: czekoladowy pudding ze skyru z bananem",
-        "kcal": 419,
-        "bialko": 39,
-        "czas": 4,
         "bez_gotowania": false
       }
     ]
