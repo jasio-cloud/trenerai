@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-23T00:27:31+01:00",
+  "wygenerowano": "2026-12-23T11:53:25+01:00",
   "dzis": "2026-12-23",
   "typ_dzis": 0,
   "typy": {
@@ -898,59 +898,59 @@
     "zapas": 38.42,
     "szafka": 29.18,
     "na_dni": 48.62,
-    "zrobione": false
+    "zrobione": true
   },
   "lodowka": {
     "czosnek": {
-      "ilosc": 4.3,
+      "ilosc": 2.2,
       "do": "2027-05-15"
     },
     "makaron": {
-      "ilosc": 209.0,
+      "ilosc": 41.0,
       "do": "2027-05-15"
     },
     "dzem_niskoslodzony": {
-      "ilosc": 10,
+      "ilosc": 170,
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 8.5,
-      "do": "2027-05-15"
-    },
-    "ketchup": {
-      "ilosc": 15.0,
-      "do": "2027-05-15"
-    },
-    "koncentrat": {
-      "ilosc": 96.0,
-      "do": "2027-05-15"
-    },
-    "kukurydza": {
-      "ilosc": 275,
-      "do": "2027-05-15"
-    },
-    "miod": {
       "ilosc": 8.0,
       "do": "2027-05-15"
     },
+    "ketchup": {
+      "ilosc": 14.5,
+      "do": "2027-05-15"
+    },
+    "koncentrat": {
+      "ilosc": 54.0,
+      "do": "2027-05-15"
+    },
+    "kukurydza": {
+      "ilosc": 140,
+      "do": "2027-05-15"
+    },
+    "miod": {
+      "ilosc": 6.5,
+      "do": "2027-05-15"
+    },
     "olej": {
-      "ilosc": 821.5,
+      "ilosc": 811.0,
       "do": "2027-05-15"
     },
     "orzechy": {
-      "ilosc": 168,
+      "ilosc": 142,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 7,
+      "ilosc": 6,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 18.3,
+      "ilosc": 12.2,
       "do": "2027-05-15"
     },
     "majonez_sriracha": {
-      "ilosc": 193,
+      "ilosc": 183,
       "do": "2027-05-21"
     },
     "krem_bez_cukru": {
@@ -970,23 +970,23 @@
       "do": "2027-05-24"
     },
     "marchew": {
-      "ilosc": 0.2,
+      "ilosc": 0.8,
       "do": "2027-06-26"
     },
     "passata": {
-      "ilosc": 300.0,
+      "ilosc": 450.0,
       "do": "2027-06-26"
     },
     "jogurt_grecki": {
-      "ilosc": 120,
+      "ilosc": 200,
       "do": "2026-12-23"
     },
     "ogorek_kiszony": {
-      "ilosc": 4.5,
+      "ilosc": 3.5,
       "do": "2027-06-29"
     },
     "mleko": {
-      "ilosc": 885,
+      "ilosc": 835,
       "do": "2026-12-29"
     },
     "ser": {
@@ -994,11 +994,11 @@
       "do": "2026-12-29"
     },
     "ser_zolty": {
-      "ilosc": 5,
+      "ilosc": 3,
       "do": "2026-12-29"
     },
     "twarog": {
-      "ilosc": 195,
+      "ilosc": 105,
       "do": "2026-12-29"
     },
     "smietana": {
@@ -1006,16 +1006,32 @@
       "do": "2026-12-29"
     },
     "cebula": {
-      "ilosc": 0.2,
+      "ilosc": 0.8,
       "do": "2027-07-05"
     },
     "chleb": {
-      "ilosc": 7,
+      "ilosc": 1,
       "do": "2026-12-29"
     },
     "mielone_wolowe": {
-      "ilosc": 50.0,
+      "ilosc": 100.0,
       "do": "2026-12-24"
+    },
+    "jaja": {
+      "ilosc": 4,
+      "do": "2027-01-04"
+    },
+    "pomidor": {
+      "ilosc": 0.5,
+      "do": "2026-12-27"
+    },
+    "maslo_orzechowe": {
+      "ilosc": 20.5,
+      "do": "2027-07-11"
+    },
+    "musztarda": {
+      "ilosc": 11.0,
+      "do": "2027-07-11"
     }
   },
   "trening": {
@@ -10885,7 +10901,337 @@
       }
     ]
   },
-  "zakupy_zamrozone": {},
+  "zakupy_zamrozone": {
+    "kup": [
+      {
+        "klucz": "mielone_wolowe",
+        "nazwa": "Wołowina świeżo mielona (z lady)",
+        "kat": "mieso",
+        "trw": "swieze",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 400,
+        "jedn": "g",
+        "brakuje": 300.0,
+        "dokupisz": 400,
+        "cena": 18.0,
+        "szafka": false
+      },
+      {
+        "klucz": "jaja",
+        "nazwa": "Jaja",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 10,
+        "jedn": "szt",
+        "brakuje": 7,
+        "dokupisz": 10,
+        "cena": 12.0,
+        "szafka": false
+      },
+      {
+        "klucz": "jogurt_grecki",
+        "nazwa": "Jogurt grecki 2%",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 400,
+        "jedn": "g",
+        "brakuje": 170,
+        "dokupisz": 400,
+        "cena": 3.99,
+        "szafka": false
+      },
+      {
+        "klucz": "skyr",
+        "nazwa": "Skyr naturalny (kubek 150 g)",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 2,
+        "opak": 1,
+        "jedn": "kubek",
+        "brakuje": 2,
+        "dokupisz": 2,
+        "cena": 7.6,
+        "szafka": false
+      },
+      {
+        "klucz": "twarog",
+        "nazwa": "Twaróg półtłusty",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 250,
+        "jedn": "g",
+        "brakuje": 145,
+        "dokupisz": 250,
+        "cena": 3.39,
+        "szafka": false
+      },
+      {
+        "klucz": "banan",
+        "nazwa": "Banan",
+        "kat": "warzywa",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 2,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 2,
+        "dokupisz": 2,
+        "cena": 0.84,
+        "szafka": false
+      },
+      {
+        "klucz": "cebula",
+        "nazwa": "Cebula",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 2,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 1.2,
+        "dokupisz": 2,
+        "cena": 1.2,
+        "szafka": false
+      },
+      {
+        "klucz": "jablko",
+        "nazwa": "Jabłko",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 1,
+        "dokupisz": 1,
+        "cena": 0.68,
+        "szafka": false
+      },
+      {
+        "klucz": "marchew",
+        "nazwa": "Marchew",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 2,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 1.2,
+        "dokupisz": 2,
+        "cena": 0.32,
+        "szafka": false
+      },
+      {
+        "klucz": "pomidor",
+        "nazwa": "Pomidor",
+        "kat": "warzywa",
+        "trw": "swieze",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 0.5,
+        "dokupisz": 1,
+        "cena": 0.6,
+        "szafka": false
+      },
+      {
+        "klucz": "dzem_niskoslodzony",
+        "nazwa": "Dżem (np. malinowy, słoik 200 g)",
+        "kat": "spizarnia",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 200,
+        "jedn": "g",
+        "brakuje": 30,
+        "dokupisz": 200,
+        "cena": 5.49,
+        "szafka": true
+      },
+      {
+        "klucz": "maslo_orzechowe",
+        "nazwa": "Masło orzechowe 100%",
+        "kat": "spizarnia",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 22,
+        "jedn": "lyzka",
+        "brakuje": 2.5,
+        "dokupisz": 22,
+        "cena": 15.0,
+        "szafka": true
+      },
+      {
+        "klucz": "musztarda",
+        "nazwa": "Musztarda",
+        "kat": "spizarnia",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 12,
+        "jedn": "lyzka",
+        "brakuje": 1.5,
+        "dokupisz": 12,
+        "cena": 3.69,
+        "szafka": true
+      },
+      {
+        "klucz": "passata",
+        "nazwa": "Passata pomidorowa",
+        "kat": "spizarnia",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 500,
+        "jedn": "g",
+        "brakuje": 50.0,
+        "dokupisz": 500,
+        "cena": 5.0,
+        "szafka": true
+      }
+    ],
+    "mam": [
+      {
+        "klucz": "chleb",
+        "nazwa": "Chleb pszenny (zwykły biały)",
+        "potrzeba": 7,
+        "w_domu": 7,
+        "jedn": "kromka"
+      },
+      {
+        "klucz": "cynamon",
+        "nazwa": "Przyprawa do cynamonek / cynamon",
+        "potrzeba": 1,
+        "w_domu": 7,
+        "jedn": "g"
+      },
+      {
+        "klucz": "czosnek",
+        "nazwa": "Czosnek",
+        "potrzeba": 2.1,
+        "w_domu": 4.3,
+        "jedn": "zabek"
+      },
+      {
+        "klucz": "kakao",
+        "nazwa": "Kakao naturalne (bez cukru)",
+        "potrzeba": 0.5,
+        "w_domu": 8.5,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "ketchup",
+        "nazwa": "Ketchup",
+        "potrzeba": 0.5,
+        "w_domu": 15.0,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "koncentrat",
+        "nazwa": "Koncentrat pomidorowy",
+        "potrzeba": 42.0,
+        "w_domu": 96.0,
+        "jedn": "g"
+      },
+      {
+        "klucz": "kukurydza",
+        "nazwa": "Kukurydza konserwowa",
+        "potrzeba": 135,
+        "w_domu": 275,
+        "jedn": "g"
+      },
+      {
+        "klucz": "majonez_sriracha",
+        "nazwa": "Majonez sriracha",
+        "potrzeba": 10,
+        "w_domu": 193,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "makaron",
+        "nazwa": "Makaron (świderki/penne)",
+        "potrzeba": 168.0,
+        "w_domu": 209.0,
+        "jedn": "g"
+      },
+      {
+        "klucz": "miod",
+        "nazwa": "Miód",
+        "potrzeba": 1.5,
+        "w_domu": 8.0,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "mleko",
+        "nazwa": "Mleko 2%",
+        "potrzeba": 50,
+        "w_domu": 885,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "odzywka_wpc",
+        "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
+        "potrzeba": 25,
+        "w_domu": 25,
+        "jedn": "g"
+      },
+      {
+        "klucz": "ogorek_kiszony",
+        "nazwa": "Ogórek kiszony",
+        "potrzeba": 1.5,
+        "w_domu": 4.5,
+        "jedn": "szt"
+      },
+      {
+        "klucz": "olej",
+        "nazwa": "Olej rzepakowy",
+        "potrzeba": 10.5,
+        "w_domu": 821.5,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "orzechy",
+        "nazwa": "Orzechy / migdały",
+        "potrzeba": 24,
+        "w_domu": 168,
+        "jedn": "g"
+      },
+      {
+        "klucz": "przyprawy",
+        "nazwa": "Przyprawy (sól, pieprz, papryka, oregano, majeranek)",
+        "potrzeba": 6.1,
+        "w_domu": 18.3,
+        "jedn": "porcja"
+      },
+      {
+        "klucz": "ser_zolty",
+        "nazwa": "Ser żółty w plastrach",
+        "potrzeba": 3,
+        "w_domu": 5,
+        "jedn": "plaster"
+      }
+    ],
+    "koszt": 77.8,
+    "sklepy": {
+      "Dino": 77.8
+    },
+    "budzet": null,
+    "zjesz": 39.38,
+    "zapas": 38.42,
+    "szafka": 29.18,
+    "na_dni": 48.62,
+    "zrobione": true
+  },
   "repo": "jasio-cloud/trenerai",
   "galaz": "main",
   "suple": {
