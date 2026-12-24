@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-24T03:46:59+01:00",
+  "wygenerowano": "2026-12-24T20:00:18+01:00",
   "dzis": "2026-12-24",
   "typ_dzis": 1,
   "typy": {
@@ -8489,7 +8489,12 @@
       "nadwyzka": 0,
       "odhaczone": {},
       "waga": null,
-      "kroki": null,
+      "kroki": {
+        "data": "2026-12-24",
+        "kroki": 5291,
+        "cel": 8000,
+        "status": "malo"
+      },
       "serie": [],
       "trening": {
         "rodzaj": "wolne",
@@ -13916,10 +13921,24 @@
         "kroki": 2782,
         "cel": 8000,
         "status": "malo"
+      },
+      {
+        "data": "2026-12-24",
+        "kroki": 5291,
+        "cel": 8000,
+        "status": "malo"
       }
     ]
   },
-  "kroki": null,
+  "kroki": {
+    "kroki": 5291,
+    "cel": 8000,
+    "brakuje": 2709,
+    "status": "malo",
+    "sugestia": "20 minut spaceru wieczorem. Po dobie na służbie to bardziej rozprostowanie niż wysiłek.",
+    "komentarz": "Cel 8000 kroków dziennie. Spacer po południu robi większość z tego.",
+    "procent": 66
+  },
   "kroki_cel": {
     "cel": 8000,
     "komentarz": "Cel 8000 kroków dziennie. Spacer po południu robi większość z tego."
