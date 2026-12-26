@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2026-12-26T02:48:07+01:00",
+  "wygenerowano": "2026-12-26T08:51:58+01:00",
   "dzis": "2026-12-26",
   "typ_dzis": 1,
   "typy": {
@@ -863,23 +863,23 @@
     "zapas": 14.25,
     "szafka": 4.99,
     "na_dni": 57.95,
-    "zrobione": false
+    "zrobione": true
   },
   "lodowka": {
     "czosnek": {
-      "ilosc": 2.2,
+      "ilosc": 0.1,
       "do": "2027-05-15"
     },
     "makaron": {
-      "ilosc": 41.0,
+      "ilosc": 333.0,
       "do": "2027-05-15"
     },
     "dzem_niskoslodzony": {
-      "ilosc": 170,
+      "ilosc": 145,
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 8.0,
+      "ilosc": 6.0,
       "do": "2027-05-15"
     },
     "ketchup": {
@@ -891,47 +891,47 @@
       "do": "2027-05-15"
     },
     "kukurydza": {
-      "ilosc": 140,
+      "ilosc": 65,
       "do": "2027-05-15"
     },
     "miod": {
-      "ilosc": 6.5,
+      "ilosc": 4.5,
       "do": "2027-05-15"
     },
     "olej": {
-      "ilosc": 811.0,
+      "ilosc": 800.5,
       "do": "2027-05-15"
     },
     "orzechy": {
-      "ilosc": 142,
+      "ilosc": 114,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 6,
+      "ilosc": 5,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 12.2,
+      "ilosc": 9.1,
       "do": "2027-05-15"
     },
     "majonez_sriracha": {
-      "ilosc": 183,
+      "ilosc": 173,
       "do": "2027-05-21"
     },
     "krem_bez_cukru": {
-      "ilosc": 72,
+      "ilosc": 62,
       "do": "2027-05-24"
     },
     "maka": {
-      "ilosc": 650,
+      "ilosc": 625,
       "do": "2027-05-24"
     },
     "proszek_do_pieczenia": {
-      "ilosc": 20,
+      "ilosc": 19,
       "do": "2027-05-24"
     },
     "slodzik": {
-      "ilosc": 288.5,
+      "ilosc": 287.5,
       "do": "2027-05-24"
     },
     "marchew": {
@@ -943,15 +943,15 @@
       "do": "2027-06-26"
     },
     "ogorek_kiszony": {
-      "ilosc": 3.5,
+      "ilosc": 3.0,
       "do": "2027-06-29"
     },
     "mleko": {
-      "ilosc": 835,
+      "ilosc": 798,
       "do": "2026-12-29"
     },
     "ser": {
-      "ilosc": 144.0,
+      "ilosc": 116.0,
       "do": "2026-12-29"
     },
     "ser_zolty": {
@@ -959,23 +959,23 @@
       "do": "2026-12-29"
     },
     "twarog": {
-      "ilosc": 105,
+      "ilosc": 220,
       "do": "2026-12-29"
     },
     "smietana": {
-      "ilosc": 190.0,
+      "ilosc": 85.0,
       "do": "2026-12-29"
     },
     "cebula": {
-      "ilosc": 0.8,
+      "ilosc": 0.4,
       "do": "2027-07-05"
     },
     "chleb": {
-      "ilosc": 1,
+      "ilosc": 13,
       "do": "2026-12-29"
     },
     "jaja": {
-      "ilosc": 4,
+      "ilosc": 1,
       "do": "2027-01-04"
     },
     "pomidor": {
@@ -983,12 +983,20 @@
       "do": "2026-12-27"
     },
     "maslo_orzechowe": {
-      "ilosc": 20.5,
+      "ilosc": 19.0,
       "do": "2027-07-11"
     },
     "musztarda": {
       "ilosc": 11.0,
       "do": "2027-07-11"
+    },
+    "mielone_wolowe": {
+      "ilosc": 50.0,
+      "do": "2026-12-30"
+    },
+    "pieczarki": {
+      "ilosc": 120.0,
+      "do": "2026-12-30"
     }
   },
   "trening": {
@@ -10106,42 +10114,125 @@
           "ping": false,
           "opis": "Pierwszy posilek dnia, spokojnie.",
           "slot": "sniadanie",
-          "posilek": "Twarożek na słodko z dżemem + pieczywo",
-          "posilek_id": "q_twarog",
-          "porcja": 0.5,
+          "posilek": "Grzanki z serem, jajkiem i pomidorem",
+          "posilek_id": "q_grzanki",
+          "porcja": 0.7,
           "makra": {
-            "kcal": 254,
-            "bialko": 22,
-            "tluszcz": 6,
-            "wegle": 27
+            "kcal": 255,
+            "bialko": 15,
+            "tluszcz": 12,
+            "wegle": 21
           },
           "skladniki": [
             {
-              "nazwa": "Twaróg półtłusty",
-              "ile": "100 g",
-              "g": 100,
-              "kcal": 133,
-              "bialko": 18.7,
-              "tluszcz": 4.7,
-              "wegle": 3.7
+              "nazwa": "Chleb pszenny (zwykły biały)",
+              "ile": "1 kromka (35 g)",
+              "g": 35,
+              "kcal": 88,
+              "bialko": 2.8,
+              "tluszcz": 1.0,
+              "wegle": 16.4
             },
             {
-              "nazwa": "Mleko 2%",
-              "ile": "10 ml",
-              "g": 10,
-              "kcal": 5,
-              "bialko": 0.3,
-              "tluszcz": 0.2,
-              "wegle": 0.5
-            },
-            {
-              "nazwa": "Dżem (np. malinowy, słoik 200 g)",
-              "ile": "20 g",
+              "nazwa": "Ser żółty w plastrach",
+              "ile": "1 plaster (20 g)",
               "g": 20,
-              "kcal": 29,
-              "bialko": 0.1,
+              "kcal": 70,
+              "bialko": 5.1,
+              "tluszcz": 5.4,
+              "wegle": 0.1
+            },
+            {
+              "nazwa": "Jaja",
+              "ile": "1 szt. (55 g)",
+              "g": 55,
+              "kcal": 79,
+              "bialko": 6.9,
+              "tluszcz": 5.2,
+              "wegle": 0.4
+            },
+            {
+              "nazwa": "Pomidor",
+              "ile": "60 g",
+              "g": 60,
+              "kcal": 11,
+              "bialko": 0.5,
               "tluszcz": 0.1,
-              "wegle": 6.8
+              "wegle": 1.6
+            },
+            {
+              "nazwa": "Ketchup",
+              "ile": "8 g",
+              "g": 8,
+              "kcal": 8,
+              "bialko": 0.1,
+              "tluszcz": 0.0,
+              "wegle": 2.0
+            }
+          ],
+          "jak": "przepis",
+          "czas_min": 10,
+          "kroki": [
+            "Włącz piekarnik na 220°C z opcją grill (albo nagrzej opiekacz). Blachę wyłóż papierem do pieczenia.",
+            "Na kromki chleba (1 kromka, 35 g) połóż ser (1 plaster, 20 g), na to pomidora (60 g) pokrojonego w plastry i posól szczyptą.",
+            "Połóż kromki na blasze i piecz 6 minut na środkowej półce, aż ser się roztopi.",
+            "W tym czasie postaw patelnię z powłoką na średnim ogniu, bez tłuszczu. Wbij jajka (1 szt., 55 g) obok siebie i smaż 3–4 minuty, aż białko będzie całe białe.",
+            "Połóż jajka na grzankach i dodaj ketchup (8 g).",
+            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
+          ]
+        },
+        {
+          "czas": "11:30",
+          "tytul": "Drugi posilek",
+          "ikona": "🥪",
+          "ping": false,
+          "opis": "Zjedz zanim zglodniejesz — po poludniu latwiej o podjadanie.",
+          "slot": "drugi",
+          "posilek": "Box: sałatka jajeczna z kukurydzą",
+          "posilek_id": "q_jajka_kukurydza",
+          "porcja": 0.8,
+          "makra": {
+            "kcal": 374,
+            "bialko": 26,
+            "tluszcz": 15,
+            "wegle": 31
+          },
+          "skladniki": [
+            {
+              "nazwa": "Jaja",
+              "ile": "2 szt. (110 g)",
+              "g": 110,
+              "kcal": 157,
+              "bialko": 13.9,
+              "tluszcz": 10.5,
+              "wegle": 0.8
+            },
+            {
+              "nazwa": "Kukurydza konserwowa",
+              "ile": "80 g",
+              "g": 80,
+              "kcal": 66,
+              "bialko": 2.2,
+              "tluszcz": 1.0,
+              "wegle": 10.4
+            },
+            {
+              "nazwa": "Jogurt grecki 2%",
+              "ile": "65 g",
+              "g": 65,
+              "kcal": 47,
+              "bialko": 6.4,
+              "tluszcz": 1.3,
+              "wegle": 2.0
+            },
+            {
+              "nazwa": "Musztarda",
+              "ile": "1 łyżka (15 g)",
+              "g": 15,
+              "kcal": 16,
+              "bialko": 0.8,
+              "tluszcz": 0.9,
+              "wegle": 1.2
             },
             {
               "nazwa": "Chleb pszenny (zwykły biały)",
@@ -10154,67 +10245,13 @@
             }
           ],
           "jak": "przepis",
-          "czas_min": 4,
-          "kroki": [
-            "Twaróg (100 g) włóż do miski i dolej mleko (10 ml).",
-            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
-            "Dżem (20 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
-            "Zjedz z chlebem (1 kromka, 35 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
-            "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
-          ]
-        },
-        {
-          "czas": "11:30",
-          "tytul": "Drugi posilek",
-          "ikona": "🥪",
-          "ping": false,
-          "opis": "Zjedz zanim zglodniejesz — po poludniu latwiej o podjadanie.",
-          "slot": "drugi",
-          "posilek": "Shake białkowy z bananem",
-          "posilek_id": "q_shake",
-          "porcja": 0.8,
-          "makra": {
-            "kcal": 320,
-            "bialko": 29,
-            "tluszcz": 11,
-            "wegle": 26
-          },
-          "skladniki": [
-            {
-              "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
-              "ile": "30 g",
-              "g": 30,
-              "kcal": 112,
-              "bialko": 24.6,
-              "tluszcz": 1.4,
-              "wegle": 0.5
-            },
-            {
-              "nazwa": "Banan",
-              "ile": "1 szt. (120 g)",
-              "g": 120,
-              "kcal": 106,
-              "bialko": 1.3,
-              "tluszcz": 0.4,
-              "wegle": 24.2
-            },
-            {
-              "nazwa": "Orzechy / migdały",
-              "ile": "16 g",
-              "g": 16,
-              "kcal": 102,
-              "bialko": 3.0,
-              "tluszcz": 9.1,
-              "wegle": 1.6
-            }
-          ],
-          "jak": "przepis",
-          "czas_min": 2,
+          "czas_min": 12,
           "kroki": [
             "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Do shakera wsyp odżywkę (30 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
-            "Banana (1 szt., 120 g) i orzechy (16 g) weź osobno — zjadasz obok shake'a.",
-            "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
+            "Jajka na twardo: w małym garnku zagotuj tyle wody, żeby przykryła jajka (2 szt., 110 g). Łyżką ostrożnie włóż jajka do wrzątku i gotuj 9 minut na średnim ogniu. Odlej wrzątek, zalej zimną wodą na 3 minuty i obierz ze skorupki.",
+            "Jajka pokrój w kostkę ok. 1 cm. Kukurydzę (80 g) odsącz z zalewy na sitku.",
+            "W misce wymieszaj jajka, kukurydzę, jogurt (65 g) i musztardę (1 łyżka, 15 g). Dopraw szczyptą soli, pieprzu i słodkiej papryki.",
+            "Przełóż do pojemnika, chleb (1 kromka, 35 g) zapakuj osobno. W lodówce wytrzyma 2 dni.",
             "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
           ]
         },
@@ -10338,71 +10375,51 @@
           "ping": false,
           "opis": "Najwiekszy posilek dnia, po treningu. Duzo bialka.",
           "slot": "kolacja",
-          "posilek": "Deser: sernik na zimno w kubku (bez pieczenia)",
-          "posilek_id": "d_sernik",
-          "porcja": 0.8,
+          "posilek": "Shake białkowy z bananem",
+          "posilek_id": "q_shake",
+          "porcja": 1.2,
           "makra": {
-            "kcal": 506,
-            "bialko": 49,
-            "tluszcz": 13,
-            "wegle": 48
+            "kcal": 452,
+            "bialko": 47,
+            "tluszcz": 17,
+            "wegle": 28
           },
           "skladniki": [
             {
-              "nazwa": "Twaróg półtłusty",
-              "ile": "160 g",
-              "g": 160,
-              "kcal": 213,
-              "bialko": 29.9,
-              "tluszcz": 7.5,
-              "wegle": 5.9
+              "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
+              "ile": "50 g",
+              "g": 50,
+              "kcal": 186,
+              "bialko": 41.0,
+              "tluszcz": 2.4,
+              "wegle": 0.8
             },
             {
-              "nazwa": "Skyr naturalny (kubek 150 g)",
-              "ile": "1 kubek (150 g)",
-              "g": 150,
-              "kcal": 96,
-              "bialko": 17.2,
-              "tluszcz": 0.3,
-              "wegle": 5.7
-            },
-            {
-              "nazwa": "Miód",
-              "ile": "1 łyżka (20 g)",
-              "g": 20,
-              "kcal": 61,
-              "bialko": 0.1,
-              "tluszcz": 0.0,
-              "wegle": 16.4
-            },
-            {
-              "nazwa": "Jabłko",
-              "ile": "1 szt. (170 g)",
-              "g": 170,
-              "kcal": 85,
-              "bialko": 0.5,
-              "tluszcz": 0.3,
-              "wegle": 19.4
+              "nazwa": "Banan",
+              "ile": "1 szt. (120 g)",
+              "g": 120,
+              "kcal": 106,
+              "bialko": 1.3,
+              "tluszcz": 0.4,
+              "wegle": 24.2
             },
             {
               "nazwa": "Orzechy / migdały",
-              "ile": "8 g",
-              "g": 8,
-              "kcal": 51,
-              "bialko": 1.5,
-              "tluszcz": 4.6,
-              "wegle": 0.8
+              "ile": "25 g",
+              "g": 25,
+              "kcal": 160,
+              "bialko": 4.8,
+              "tluszcz": 14.2,
+              "wegle": 2.5
             }
           ],
           "jak": "przepis",
-          "czas_min": 6,
+          "czas_min": 2,
           "kroki": [
             "📦 To zrobiłeś w bloku kuchni (dziś o 20:00) — teraz tylko wyjmij pojemnik z lodówki. Przepis niżej, gdybyś robił na świeżo.",
-            "Twaróg (160 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-            "Dodaj miód (1 łyżka, 20 g) i wymieszaj.",
-            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (8 g).",
-            "Wstaw na co najmniej godzinę do lodówki.",
+            "Do shakera wsyp odżywkę (50 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
+            "Banana (1 szt., 120 g) i orzechy (25 g) weź osobno — zjadasz obok shake'a.",
+            "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
             "Wszystkie ilości w krokach są już przeliczone na Twoją porcję na dziś — nic nie musisz dzielić."
           ]
         },
@@ -10411,33 +10428,36 @@
           "tytul": "KUCHNIA — 20 minut",
           "ikona": "🍳",
           "ping": false,
-          "opis": "Przygotujesz: Twarożek na słodko z dżemem + pieczywo, Shake białkowy z bananem, Deser: sernik na zimno w kubku (bez pieczenia). Potem do jutra tylko sięgasz do lodówki.",
+          "opis": "Przygotujesz: Grzanki z serem, jajkiem i pomidorem, Box: sałatka jajeczna z kukurydzą, Shake białkowy z bananem. Potem do jutra tylko sięgasz do lodówki.",
           "akcja": "kuchnia",
           "kroki": [
-            "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), chleb pszenny 1 kromka (35 g), dżem 20 g, jabłko 1 szt. (170 g), miód 1 łyżka (20 g), mleko 2% 10 ml, odżywka białkowa wpc 80 30 g, orzechy / migdały 24 g, skyr naturalny 1 kubek (150 g), twaróg półtłusty 260 g.",
+            "Wyjmij wszystko na blat, zanim zaczniesz: banan 1 szt. (120 g), chleb pszenny 2 kromki (70 g), jaja 3 szt. (165 g), jogurt grecki 2% 65 g, ketchup 8 g, kukurydza konserwowa 80 g, musztarda 1 łyżka (15 g), odżywka białkowa wpc 80 50 g, orzechy / migdały 25 g, pomidor 60 g, przyprawy 2 porcje (4 g), ser żółty w plastrach 1 plaster (20 g).",
             "Przygotuj 2 pojemniki i opisz je karteczką: dziś 11:30 — drugi posilek; dziś 19:15 — kolacja.",
+            "Włącz piekarnik na 200°C, grzanie góra-dół — nagrzewa się ok. 10 minut, w tym czasie robisz resztę.",
+            "▸ Woda — postaw ją od razu, zanim zaczniesz resztę:",
+            "Jajka na twardo dla Box: sałatka jajeczna z kukurydzą (2 szt.) — razem 2 szt.: w małym garnku zagotuj wodę, łyżką włóż jajka, gotuj 9 minut na średnim ogniu, odlej wrzątek i zalej zimną wodą. Obierzesz je przy daniach.",
             "▸ Shake białkowy z bananem",
-            "Do shakera wsyp odżywkę (30 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
-            "Banana (1 szt., 120 g) i orzechy (16 g) weź osobno — zjadasz obok shake'a.",
+            "Do shakera wsyp odżywkę (50 g) i wlej ok. 350 ml zimnej wody. Zakręć i potrząsaj 20 sekund.",
+            "Banana (1 szt., 120 g) i orzechy (25 g) weź osobno — zjadasz obok shake'a.",
             "Na zmianę: odżywkę wsyp do shakera już w domu, wodę dolejesz na miejscu. Nic się nie zepsuje.",
-            "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
-            "▸ Deser: sernik na zimno w kubku (bez pieczenia)",
-            "Twaróg (160 g) i skyr (1 kubek, 150 g) przełóż do miski i rozgniataj widelcem ok. 2 minuty, aż masa będzie gładka.",
-            "Dodaj miód (1 łyżka, 20 g) i wymieszaj.",
-            "Jabłko (1 szt., 170 g) umyj i zetrzyj na tarce na grubych oczkach (bez gniazda z pestkami) na dno kubka lub pojemnika.",
-            "Na jabłko nałóż masę serową i posyp pokruszonymi orzechami (8 g).",
-            "Wstaw na co najmniej godzinę do lodówki.",
             "Przełóż do pojemnika „dziś 19:15 — kolacja”.",
-            "▸ Twarożek na słodko z dżemem + pieczywo",
-            "Twaróg (100 g) włóż do miski i dolej mleko (10 ml).",
-            "Rozgniataj widelcem ok. minuty, aż twaróg będzie gładki i kremowy.",
-            "Dżem (20 g): połowę wmieszaj w twaróg, resztę połóż na wierzch.",
-            "Zjedz z chlebem (1 kromka, 35 g) albo posmaruj nim kromki. Do boxa: twarożek w zakręcanym pojemniku, chleb w osobnej torebce.",
+            "▸ Box: sałatka jajeczna z kukurydzą",
+            "Weź 2 szt. ugotowanych jajek z garnka z zimną wodą.",
+            "Jajka pokrój w kostkę ok. 1 cm. Kukurydzę (80 g) odsącz z zalewy na sitku.",
+            "W misce wymieszaj jajka, kukurydzę, jogurt (65 g) i musztardę (1 łyżka, 15 g). Dopraw szczyptą soli, pieprzu i słodkiej papryki.",
+            "Przełóż do pojemnika, chleb (1 kromka, 35 g) zapakuj osobno. W lodówce wytrzyma 2 dni.",
+            "Przełóż do pojemnika „dziś 11:30 — drugi posilek”.",
+            "▸ Grzanki z serem, jajkiem i pomidorem",
+            "Blachę wyłóż papierem do pieczenia.",
+            "Na kromki chleba (1 kromka, 35 g) połóż ser (1 plaster, 20 g), na to pomidora (60 g) pokrojonego w plastry i posól szczyptą.",
+            "Połóż kromki na blasze i piecz 6 minut na środkowej półce, aż ser się roztopi.",
+            "W tym czasie postaw patelnię z powłoką na średnim ogniu, bez tłuszczu. Wbij jajka (1 szt., 55 g) obok siebie i smaż 3–4 minuty, aż białko będzie całe białe.",
+            "Połóż jajka na grzankach i dodaj ketchup (8 g).",
             "To zjadasz od razu, na koniec bloku.",
             "▸ Na koniec: ciepłe pojemniki wystudź 20–30 minut bez pokrywki, potem wszystkie do lodówki na jedną półkę. Naczynia do zlewu, przetrzyj blat — 5 minut teraz oszczędza 20 jutro."
           ],
           "jak": "kuchnia",
-          "czas_min": 12
+          "czas_min": 24
         },
         {
           "czas": "22:30",
@@ -10455,10 +10475,10 @@
         }
       ],
       "makra": {
-        "kcal": 1700,
-        "bialko": 135,
-        "tluszcz": 61,
-        "wegle": 149
+        "kcal": 1701,
+        "bialko": 123,
+        "tluszcz": 75,
+        "wegle": 128
       },
       "dobitka": 0,
       "dodatek_w": [],
@@ -10823,7 +10843,295 @@
       }
     ]
   },
-  "zakupy_zamrozone": {},
+  "zakupy_zamrozone": {
+    "kup": [
+      {
+        "klucz": "mielone_wolowe",
+        "nazwa": "Wołowina świeżo mielona (z lady)",
+        "kat": "mieso",
+        "trw": "swieze",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 400,
+        "jedn": "g",
+        "brakuje": 350.0,
+        "dokupisz": 400,
+        "cena": 18.0,
+        "szafka": false
+      },
+      {
+        "klucz": "skyr",
+        "nazwa": "Skyr naturalny (kubek 150 g)",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 5,
+        "opak": 1,
+        "jedn": "kubek",
+        "brakuje": 5,
+        "dokupisz": 5,
+        "cena": 19.0,
+        "szafka": false
+      },
+      {
+        "klucz": "twarog",
+        "nazwa": "Twaróg półtłusty",
+        "kat": "nabial",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 2,
+        "opak": 250,
+        "jedn": "g",
+        "brakuje": 335,
+        "dokupisz": 500,
+        "cena": 6.78,
+        "szafka": false
+      },
+      {
+        "klucz": "banan",
+        "nazwa": "Banan",
+        "kat": "warzywa",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 5,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 5,
+        "dokupisz": 5,
+        "cena": 2.1,
+        "szafka": false
+      },
+      {
+        "klucz": "cebula",
+        "nazwa": "Cebula",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 0.6,
+        "dokupisz": 1,
+        "cena": 0.6,
+        "szafka": false
+      },
+      {
+        "klucz": "jablko",
+        "nazwa": "Jabłko",
+        "kat": "warzywa",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 1,
+        "jedn": "szt",
+        "brakuje": 1,
+        "dokupisz": 1,
+        "cena": 0.68,
+        "szafka": false
+      },
+      {
+        "klucz": "pieczarki",
+        "nazwa": "Pieczarki",
+        "kat": "warzywa",
+        "trw": "swieze",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 400,
+        "jedn": "g",
+        "brakuje": 280.0,
+        "dokupisz": 400,
+        "cena": 6.0,
+        "szafka": false
+      },
+      {
+        "klucz": "chleb",
+        "nazwa": "Chleb pszenny (zwykły biały)",
+        "kat": "pieczywo",
+        "trw": "chlodnia",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 14,
+        "jedn": "kromka",
+        "brakuje": 1,
+        "dokupisz": 14,
+        "cena": 4.79,
+        "szafka": false
+      },
+      {
+        "klucz": "makaron",
+        "nazwa": "Makaron (świderki/penne)",
+        "kat": "pieczywo",
+        "trw": "trwale",
+        "sklep": "Dino",
+        "opakowan": 1,
+        "opak": 500,
+        "jedn": "g",
+        "brakuje": 172.0,
+        "dokupisz": 500,
+        "cena": 4.99,
+        "szafka": true
+      }
+    ],
+    "mam": [
+      {
+        "klucz": "cynamon",
+        "nazwa": "Przyprawa do cynamonek / cynamon",
+        "potrzeba": 1,
+        "w_domu": 6,
+        "jedn": "g"
+      },
+      {
+        "klucz": "czosnek",
+        "nazwa": "Czosnek",
+        "potrzeba": 2.1,
+        "w_domu": 2.2,
+        "jedn": "zabek"
+      },
+      {
+        "klucz": "dzem_niskoslodzony",
+        "nazwa": "Dżem (np. malinowy, słoik 200 g)",
+        "potrzeba": 25,
+        "w_domu": 170,
+        "jedn": "g"
+      },
+      {
+        "klucz": "jaja",
+        "nazwa": "Jaja",
+        "potrzeba": 3,
+        "w_domu": 4,
+        "jedn": "szt"
+      },
+      {
+        "klucz": "kakao",
+        "nazwa": "Kakao naturalne (bez cukru)",
+        "potrzeba": 2,
+        "w_domu": 8.0,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "krem_bez_cukru",
+        "nazwa": "Krem do smarowania bez cukru",
+        "potrzeba": 10,
+        "w_domu": 72,
+        "jedn": "g"
+      },
+      {
+        "klucz": "kukurydza",
+        "nazwa": "Kukurydza konserwowa",
+        "potrzeba": 75,
+        "w_domu": 140,
+        "jedn": "g"
+      },
+      {
+        "klucz": "majonez_sriracha",
+        "nazwa": "Majonez sriracha",
+        "potrzeba": 10,
+        "w_domu": 183,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "maka",
+        "nazwa": "Mąka pszenna",
+        "potrzeba": 25,
+        "w_domu": 650,
+        "jedn": "g"
+      },
+      {
+        "klucz": "maslo_orzechowe",
+        "nazwa": "Masło orzechowe 100%",
+        "potrzeba": 2.0,
+        "w_domu": 20.5,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "miod",
+        "nazwa": "Miód",
+        "potrzeba": 2.0,
+        "w_domu": 6.5,
+        "jedn": "lyzka"
+      },
+      {
+        "klucz": "mleko",
+        "nazwa": "Mleko 2%",
+        "potrzeba": 37,
+        "w_domu": 835,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "odzywka_wpc",
+        "nazwa": "Odżywka białkowa WPC 80 (czekoladowa) — zapas, kupujesz osobno",
+        "potrzeba": 35,
+        "w_domu": 35,
+        "jedn": "g"
+      },
+      {
+        "klucz": "ogorek_kiszony",
+        "nazwa": "Ogórek kiszony",
+        "potrzeba": 0.5,
+        "w_domu": 3.5,
+        "jedn": "szt"
+      },
+      {
+        "klucz": "olej",
+        "nazwa": "Olej rzepakowy",
+        "potrzeba": 10.5,
+        "w_domu": 811.0,
+        "jedn": "ml"
+      },
+      {
+        "klucz": "orzechy",
+        "nazwa": "Orzechy / migdały",
+        "potrzeba": 30,
+        "w_domu": 142,
+        "jedn": "g"
+      },
+      {
+        "klucz": "proszek_do_pieczenia",
+        "nazwa": "Proszek do pieczenia",
+        "potrzeba": 1,
+        "w_domu": 20,
+        "jedn": "g"
+      },
+      {
+        "klucz": "przyprawy",
+        "nazwa": "Przyprawy (sól, pieprz, papryka, oregano, majeranek)",
+        "potrzeba": 3.1,
+        "w_domu": 12.2,
+        "jedn": "porcja"
+      },
+      {
+        "klucz": "ser",
+        "nazwa": "Ser żółty starty",
+        "potrzeba": 28.0,
+        "w_domu": 144.0,
+        "jedn": "g"
+      },
+      {
+        "klucz": "slodzik",
+        "nazwa": "Słodzik w tabletkach",
+        "potrzeba": 1.0,
+        "w_domu": 288.5,
+        "jedn": "tabletka"
+      },
+      {
+        "klucz": "smietana",
+        "nazwa": "Śmietana 18%",
+        "potrzeba": 105.0,
+        "w_domu": 190.0,
+        "jedn": "ml"
+      }
+    ],
+    "koszt": 62.94,
+    "sklepy": {
+      "Dino": 62.94
+    },
+    "budzet": null,
+    "zjesz": 48.69,
+    "zapas": 14.25,
+    "szafka": 4.99,
+    "na_dni": 57.95,
+    "zrobione": true
+  },
   "repo": "jasio-cloud/trenerai",
   "galaz": "main",
   "suple": {
