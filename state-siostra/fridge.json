@@ -1,19 +1,19 @@
 {
   "stan": {
     "czosnek": {
-      "ilosc": 0.1,
+      "ilosc": 8.0,
       "do": "2027-05-15"
     },
     "makaron": {
-      "ilosc": 333.0,
+      "ilosc": 165.0,
       "do": "2027-05-15"
     },
     "dzem_niskoslodzony": {
-      "ilosc": 145,
+      "ilosc": 120,
       "do": "2027-05-15"
     },
     "kakao": {
-      "ilosc": 6.0,
+      "ilosc": 5.0,
       "do": "2027-05-15"
     },
     "ketchup": {
@@ -21,7 +21,7 @@
       "do": "2027-05-15"
     },
     "koncentrat": {
-      "ilosc": 54.0,
+      "ilosc": 12.0,
       "do": "2027-05-15"
     },
     "kukurydza": {
@@ -29,23 +29,23 @@
       "do": "2027-05-15"
     },
     "miod": {
-      "ilosc": 4.5,
+      "ilosc": 2.5,
       "do": "2027-05-15"
     },
     "olej": {
-      "ilosc": 800.5,
+      "ilosc": 790.0,
       "do": "2027-05-15"
     },
     "orzechy": {
-      "ilosc": 114,
+      "ilosc": 84,
       "do": "2027-05-15"
     },
     "cynamon": {
-      "ilosc": 5,
+      "ilosc": 4,
       "do": "2027-05-15"
     },
     "przyprawy": {
-      "ilosc": 9.1,
+      "ilosc": 5.0,
       "do": "2027-05-15"
     },
     "majonez_sriracha": {
@@ -53,35 +53,35 @@
       "do": "2027-05-21"
     },
     "krem_bez_cukru": {
-      "ilosc": 62,
+      "ilosc": 27,
       "do": "2027-05-24"
     },
     "maka": {
-      "ilosc": 625,
+      "ilosc": 565,
       "do": "2027-05-24"
     },
     "proszek_do_pieczenia": {
-      "ilosc": 19,
+      "ilosc": 18,
       "do": "2027-05-24"
     },
     "slodzik": {
-      "ilosc": 287.5,
+      "ilosc": 287.0,
       "do": "2027-05-24"
     },
     "marchew": {
-      "ilosc": 0.8,
+      "ilosc": 0.4,
       "do": "2027-06-26"
     },
     "passata": {
-      "ilosc": 450.0,
+      "ilosc": 100.0,
       "do": "2027-06-26"
     },
     "ogorek_kiszony": {
-      "ilosc": 3.0,
+      "ilosc": 1.5,
       "do": "2027-06-29"
     },
     "mleko": {
-      "ilosc": 798,
+      "ilosc": 701,
       "do": "2026-12-29"
     },
     "ser": {
@@ -89,27 +89,23 @@
       "do": "2026-12-29"
     },
     "ser_zolty": {
-      "ilosc": 3,
+      "ilosc": 2,
       "do": "2026-12-29"
     },
     "twarog": {
-      "ilosc": 220,
+      "ilosc": 300,
       "do": "2026-12-29"
     },
     "smietana": {
       "ilosc": 85.0,
       "do": "2026-12-29"
     },
-    "cebula": {
-      "ilosc": 0.4,
-      "do": "2027-07-05"
-    },
     "chleb": {
-      "ilosc": 13,
+      "ilosc": 10,
       "do": "2026-12-29"
     },
     "jaja": {
-      "ilosc": 1,
+      "ilosc": 6,
       "do": "2027-01-04"
     },
     "maslo_orzechowe": {
@@ -117,11 +113,11 @@
       "do": "2027-07-11"
     },
     "musztarda": {
-      "ilosc": 11.0,
+      "ilosc": 10.5,
       "do": "2027-07-11"
     },
     "mielone_wolowe": {
-      "ilosc": 50.0,
+      "ilosc": 100.0,
       "do": "2026-12-30"
     },
     "pieczarki": {
@@ -495,6 +491,12 @@
       "co": "wyrzucone",
       "produkt": "pomidor",
       "ilosc": 0.5
+    },
+    {
+      "data": "2026-12-29",
+      "co": "cykl:2026-12-29",
+      "pozycji": 10,
+      "koszt": 61.86
     }
   ]
 }
