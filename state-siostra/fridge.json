@@ -91,14 +91,6 @@
     "musztarda": {
       "ilosc": 10.5,
       "do": "2027-07-11"
-    },
-    "mielone_wolowe": {
-      "ilosc": 100.0,
-      "do": "2026-12-30"
-    },
-    "pieczarki": {
-      "ilosc": 120.0,
-      "do": "2026-12-30"
     }
   },
   "log": [
@@ -509,6 +501,18 @@
       "co": "wyrzucone",
       "produkt": "chleb",
       "ilosc": 10
+    },
+    {
+      "data": "2026-12-31",
+      "co": "wyrzucone",
+      "produkt": "mielone_wolowe",
+      "ilosc": 100.0
+    },
+    {
+      "data": "2026-12-31",
+      "co": "wyrzucone",
+      "produkt": "pieczarki",
+      "ilosc": 120.0
     }
   ]
 }
