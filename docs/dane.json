@@ -1,5 +1,5 @@
 {
-  "wygenerowano": "2027-01-01T08:17:34+01:00",
+  "wygenerowano": "2027-01-01T20:00:12+01:00",
   "dzis": "2027-01-01",
   "typ_dzis": 0,
   "typy": {
@@ -8410,7 +8410,12 @@
       "nadwyzka": 0,
       "odhaczone": {},
       "waga": null,
-      "kroki": null,
+      "kroki": {
+        "data": "2027-01-01",
+        "kroki": 3985,
+        "cel": 8000,
+        "status": "malo"
+      },
       "serie": [],
       "trening": {
         "rodzaj": "glowny",
@@ -13812,10 +13817,24 @@
         "kroki": 5291,
         "cel": 8000,
         "status": "malo"
+      },
+      {
+        "data": "2027-01-01",
+        "kroki": 3985,
+        "cel": 8000,
+        "status": "malo"
       }
     ]
   },
-  "kroki": null,
+  "kroki": {
+    "kroki": 3985,
+    "cel": 8000,
+    "brakuje": 4015,
+    "status": "malo",
+    "sugestia": "Dziś siedziałeś prawie całą dobę. Nie nadrobisz tego w nocy i nie ma sensu próbować — zrób 10 minut chodzenia teraz i rozciągnij plecy, żeby jutro nie bolały.",
+    "komentarz": "Cel 8000 kroków dziennie. Spacer po południu robi większość z tego.",
+    "procent": 50
+  },
   "kroki_cel": {
     "cel": 8000,
     "komentarz": "Cel 8000 kroków dziennie. Spacer po południu robi większość z tego."
