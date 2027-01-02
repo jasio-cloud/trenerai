@@ -76,14 +76,6 @@
       "ilosc": 175,
       "do": "2027-06-29"
     },
-    "poledwica": {
-      "ilosc": 13,
-      "do": "2027-01-01"
-    },
-    "jogurt_grecki": {
-      "ilosc": 190,
-      "do": "2027-01-01"
-    },
     "koncentrat": {
       "ilosc": 100.0,
       "do": "2027-07-08"
@@ -491,6 +483,18 @@
       "co": "cykl:2027-01-01",
       "pozycji": 21,
       "koszt": 130.26
+    },
+    {
+      "data": "2027-01-02",
+      "co": "wyrzucone",
+      "produkt": "poledwica",
+      "ilosc": 13
+    },
+    {
+      "data": "2027-01-02",
+      "co": "wyrzucone",
+      "produkt": "jogurt_grecki",
+      "ilosc": 190
     }
   ]
 }
